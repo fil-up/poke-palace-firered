@@ -1,0 +1,7 @@
+[submodule "pokefirered"]
+	path = pokefirered
+	url = https://github.com/fil-up/pokefirered.git
+	branch = main
+[submodule "agbcc"]
+	path = agbcc
+	url = https://github.com/pret/agbcc.git

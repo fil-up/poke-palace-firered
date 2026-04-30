@@ -1,0 +1,2250 @@
+Pokemon,Location,Encounter Type,Level Range
+ABRA,Route24,Land,10
+ABRA,Route24,Land,12
+ABRA,Route24,Land,8
+ABRA,Route25,Land,11
+ABRA,Route25,Land,13
+ABRA,Route25,Land,9
+AIPOM,Six Island Altering Cave,Land,18
+AIPOM,Six Island Altering Cave,Land,20
+AIPOM,Six Island Altering Cave,Land,22
+AIPOM,Six Island Altering Cave,Land,24
+AIPOM,Six Island Altering Cave,Land,26
+AIPOM,Six Island Altering Cave,Land,28
+ARBOK,Route23,Land,44
+ARBOK,Victory Road 1F,Land,42
+ARBOK,Victory Road 1F,Land,44
+ARBOK,Victory Road 2F,Land,46
+ARBOK,Victory Road 3F,Land,44
+BEEDRILL,Route6,Land,13
+BEEDRILL,Route6,Land,14
+BEEDRILL,Route6,Land,15
+BEEDRILL,Route6,Land,16
+BEEDRILL,Route6,Land,17
+BELLSPROUT,Route12,Land,22
+BELLSPROUT,Route12,Land,24
+BELLSPROUT,Route12,Land,26
+BELLSPROUT,Route13,Land,22
+BELLSPROUT,Route13,Land,24
+BELLSPROUT,Route13,Land,26
+BELLSPROUT,Route14,Land,22
+BELLSPROUT,Route14,Land,24
+BELLSPROUT,Route14,Land,26
+BELLSPROUT,Route15,Land,22
+BELLSPROUT,Route15,Land,24
+BELLSPROUT,Route15,Land,26
+BELLSPROUT,Route24,Land,12
+BELLSPROUT,Route24,Land,13
+BELLSPROUT,Route24,Land,14
+BELLSPROUT,Route25,Land,12
+BELLSPROUT,Route25,Land,13
+BELLSPROUT,Route25,Land,14
+BELLSPROUT,Route5,Land,13
+BELLSPROUT,Route5,Land,15
+BELLSPROUT,Route5,Land,16
+BELLSPROUT,Route6,Land,13
+BELLSPROUT,Route6,Land,15
+BELLSPROUT,Route6,Land,16
+BELLSPROUT,Route7,Land,19
+BELLSPROUT,Route7,Land,22
+BELLSPROUT,Six Island Water Path,Land,44
+BELLSPROUT,Three Island Berry Forest,Land,30
+BELLSPROUT,Three Island Bond Bridge,Land,31
+BELLSPROUT,Two Island Cape Brink,Land,30
+BELLSPROUT,Two Island Cape Brink,Land,32
+BUTTERFREE,Route6,Land,13
+BUTTERFREE,Route6,Land,14
+BUTTERFREE,Route6,Land,15
+BUTTERFREE,Route6,Land,16
+BUTTERFREE,Route6,Land,17
+CATERPIE,Route2,Land,2
+CATERPIE,Route2,Land,3
+CATERPIE,Route2,Land,4
+CATERPIE,Route2,Land,5
+CATERPIE,Route24,Land,7
+CATERPIE,Route25,Land,8
+CATERPIE,Six Island Pattern Bush,Land,6
+CHANSEY,Safari Zone Center,Land,23
+CHANSEY,Safari Zone Center,Land,25
+CHANSEY,Safari Zone Center,Land,26
+CHANSEY,Safari Zone Center,Land,28
+CHANSEY,Safari Zone Center,Land,29
+CHANSEY,Safari Zone North,Land,26
+CLEFAIRY,Mt Moon 1F,Land,8
+CLEFAIRY,Mt Moon B2F,Land,10
+CLEFAIRY,Mt Moon B2F,Land,12
+CUBONE,Pokemon Tower 3F,Land,15
+CUBONE,Pokemon Tower 3F,Land,17
+CUBONE,Pokemon Tower 4F,Land,15
+CUBONE,Pokemon Tower 4F,Land,17
+CUBONE,Pokemon Tower 5F,Land,15
+CUBONE,Pokemon Tower 5F,Land,17
+CUBONE,Pokemon Tower 6F,Land,17
+CUBONE,Pokemon Tower 6F,Land,19
+CUBONE,Pokemon Tower 7F,Land,17
+CUBONE,Pokemon Tower 7F,Land,19
+CUBONE,Seven Island Sevault Canyon,Land,46
+DELIBIRD,Four Island Icefall Cave 1F,Land,30
+DELIBIRD,Four Island Icefall Cave B1F,Land,30
+DEWGONG,Four Island Icefall Cave Back,Land,49
+DEWGONG,Four Island Icefall Cave Back,Land,51
+DEWGONG,Four Island Icefall Cave Back,Land,53
+DEWGONG,Four Island Icefall Cave Entrance,Land,49
+DEWGONG,Four Island Icefall Cave Entrance,Land,51
+DEWGONG,Four Island Icefall Cave Entrance,Land,53
+DEWGONG,Four Island Icefall Cave Entrance,Water,35-40
+DEWGONG,Seafoam Islands B3F,Land,32
+DEWGONG,Seafoam Islands B3F,Land,34
+DEWGONG,Seafoam Islands B3F,Water,35-40
+DEWGONG,Seafoam Islands B4F,Land,34
+DEWGONG,Seafoam Islands B4F,Land,36
+DEWGONG,Seafoam Islands B4F,Water,35-40
+DIGLETT,Digletts Cave B1F,Land,15
+DIGLETT,Digletts Cave B1F,Land,16
+DIGLETT,Digletts Cave B1F,Land,17
+DIGLETT,Digletts Cave B1F,Land,18
+DIGLETT,Digletts Cave B1F,Land,19
+DIGLETT,Digletts Cave B1F,Land,20
+DIGLETT,Digletts Cave B1F,Land,21
+DIGLETT,Digletts Cave B1F,Land,22
+DITTO,Cerulean Cave 1F,Land,52
+DITTO,Cerulean Cave 1F,Land,61
+DITTO,Cerulean Cave 2F,Land,55
+DITTO,Cerulean Cave 2F,Land,64
+DITTO,Cerulean Cave B1F,Land,58
+DITTO,Cerulean Cave B1F,Land,67
+DITTO,Pokemon Mansion B1F,Land,30
+DITTO,Route13,Land,25
+DITTO,Route14,Land,23
+DITTO,Route15,Land,25
+DODUO,Route16,Land,18
+DODUO,Route16,Land,20
+DODUO,Route16,Land,22
+DODUO,Route17,Land,24
+DODUO,Route17,Land,26
+DODUO,Route17,Land,28
+DODUO,Route18,Land,24
+DODUO,Route18,Land,26
+DODUO,Route18,Land,28
+DODUO,Safari Zone East,Land,26
+DODUO,Safari Zone West,Land,26
+DRAGONAIR,Safari Zone Center,Fishing,25-35
+DRAGONAIR,Safari Zone East,Fishing,25-35
+DRAGONAIR,Safari Zone North,Fishing,25-35
+DRAGONAIR,Safari Zone West,Fishing,25-35
+DRATINI,Safari Zone Center,Fishing,15-25
+DRATINI,Safari Zone East,Fishing,15-25
+DRATINI,Safari Zone North,Fishing,15-25
+DRATINI,Safari Zone West,Fishing,15-25
+DRATINI,Safari Zone West,Land,25
+DRATINI,Safari Zone West,Land,26
+DRATINI,Safari Zone West,Land,27
+DRATINI,Safari Zone West,Land,28
+DRATINI,Safari Zone West,Land,29
+DRATINI,Safari Zone West,Land,30
+DROWZEE,Route11,Land,11
+DROWZEE,Route11,Land,13
+DROWZEE,Route11,Land,14
+DROWZEE,Route11,Land,15
+DROWZEE,Route11,Land,16
+DROWZEE,Route11,Land,17
+DROWZEE,Route11,Land,18
+DROWZEE,Three Island Berry Forest,Land,34
+DUGTRIO,Digletts Cave B1F,Land,29
+DUGTRIO,Digletts Cave B1F,Land,31
+DUNSPARCE,Three Island Port,Land,10
+DUNSPARCE,Three Island Port,Land,15
+DUNSPARCE,Three Island Port,Land,20
+DUNSPARCE,Three Island Port,Land,25
+DUNSPARCE,Three Island Port,Land,30
+DUNSPARCE,Three Island Port,Land,35
+DUNSPARCE,Three Island Port,Land,5
+EKANS,Route10,Land,11
+EKANS,Route10,Land,13
+EKANS,Route10,Land,15
+EKANS,Route10,Land,17
+EKANS,Route23,Land,32
+EKANS,Route23,Land,34
+EKANS,Route4,Land,10
+EKANS,Route4,Land,12
+EKANS,Route4,Land,6
+EKANS,Route4,Land,8
+ELECTRODE,Cerulean Cave 1F,Land,58
+ELECTRODE,Cerulean Cave 2F,Land,61
+ELECTRODE,Cerulean Cave B1F,Land,64
+EXEGGCUTE,Safari Zone Center,Land,24
+EXEGGCUTE,Safari Zone Center,Land,25
+EXEGGCUTE,Safari Zone East,Land,23
+EXEGGCUTE,Safari Zone East,Land,25
+EXEGGCUTE,Safari Zone East,Land,26
+EXEGGCUTE,Safari Zone East,Land,27
+EXEGGCUTE,Safari Zone East,Land,29
+EXEGGCUTE,Safari Zone East,Land,30
+EXEGGCUTE,Safari Zone North,Land,25
+EXEGGCUTE,Safari Zone North,Land,27
+EXEGGCUTE,Safari Zone West,Land,25
+EXEGGCUTE,Safari Zone West,Land,27
+EXEGGCUTE,Three Island Berry Forest,Land,35
+FEAROW,Mt Ember Exterior,Land,38
+FEAROW,Mt Ember Exterior,Land,40
+FEAROW,One Island Kindle Road,Land,36
+FEAROW,One Island Treasure Beach,Land,36
+FEAROW,One Island Treasure Beach,Land,38
+FEAROW,One Island Treasure Beach,Land,40
+FEAROW,Route17,Land,25
+FEAROW,Route17,Land,27
+FEAROW,Route18,Land,25
+FEAROW,Route18,Land,27
+FEAROW,Route18,Land,29
+FEAROW,Route23,Land,40
+FEAROW,Route23,Land,42
+FEAROW,Route23,Land,44
+FEAROW,Route9,Land,20
+FEAROW,Route9,Land,21
+FEAROW,Route9,Land,22
+FEAROW,Route9,Land,23
+FEAROW,Seven Island Sevault Canyon,Land,50
+FEAROW,Seven Island Sevault Canyon Entrance,Land,48
+FEAROW,Seven Island Sevault Canyon Entrance,Land,50
+FEAROW,Six Island Ruin Valley,Land,49
+FEAROW,Six Island Water Path,Land,48
+FEAROW,Six Island Water Path,Land,50
+FEAROW,Two Island Cape Brink,Land,36
+GASTLY,Five Island Lost Cave Room1,Land,38
+GASTLY,Five Island Lost Cave Room1,Land,40
+GASTLY,Five Island Lost Cave Room10,Land,38
+GASTLY,Five Island Lost Cave Room10,Land,40
+GASTLY,Five Island Lost Cave Room11,Land,40
+GASTLY,Five Island Lost Cave Room12,Land,40
+GASTLY,Five Island Lost Cave Room13,Land,40
+GASTLY,Five Island Lost Cave Room14,Land,40
+GASTLY,Five Island Lost Cave Room2,Land,38
+GASTLY,Five Island Lost Cave Room2,Land,40
+GASTLY,Five Island Lost Cave Room3,Land,38
+GASTLY,Five Island Lost Cave Room3,Land,40
+GASTLY,Five Island Lost Cave Room4,Land,38
+GASTLY,Five Island Lost Cave Room4,Land,40
+GASTLY,Five Island Lost Cave Room5,Land,38
+GASTLY,Five Island Lost Cave Room5,Land,40
+GASTLY,Five Island Lost Cave Room6,Land,38
+GASTLY,Five Island Lost Cave Room6,Land,40
+GASTLY,Five Island Lost Cave Room7,Land,38
+GASTLY,Five Island Lost Cave Room7,Land,40
+GASTLY,Five Island Lost Cave Room8,Land,38
+GASTLY,Five Island Lost Cave Room8,Land,40
+GASTLY,Five Island Lost Cave Room9,Land,38
+GASTLY,Five Island Lost Cave Room9,Land,40
+GASTLY,Pokemon Tower 3F,Land,13
+GASTLY,Pokemon Tower 3F,Land,14
+GASTLY,Pokemon Tower 3F,Land,15
+GASTLY,Pokemon Tower 3F,Land,16
+GASTLY,Pokemon Tower 3F,Land,17
+GASTLY,Pokemon Tower 3F,Land,18
+GASTLY,Pokemon Tower 3F,Land,19
+GASTLY,Pokemon Tower 4F,Land,13
+GASTLY,Pokemon Tower 4F,Land,14
+GASTLY,Pokemon Tower 4F,Land,15
+GASTLY,Pokemon Tower 4F,Land,16
+GASTLY,Pokemon Tower 4F,Land,17
+GASTLY,Pokemon Tower 4F,Land,18
+GASTLY,Pokemon Tower 4F,Land,19
+GASTLY,Pokemon Tower 5F,Land,13
+GASTLY,Pokemon Tower 5F,Land,14
+GASTLY,Pokemon Tower 5F,Land,15
+GASTLY,Pokemon Tower 5F,Land,16
+GASTLY,Pokemon Tower 5F,Land,17
+GASTLY,Pokemon Tower 5F,Land,18
+GASTLY,Pokemon Tower 5F,Land,19
+GASTLY,Pokemon Tower 6F,Land,14
+GASTLY,Pokemon Tower 6F,Land,15
+GASTLY,Pokemon Tower 6F,Land,16
+GASTLY,Pokemon Tower 6F,Land,17
+GASTLY,Pokemon Tower 6F,Land,18
+GASTLY,Pokemon Tower 6F,Land,19
+GASTLY,Pokemon Tower 7F,Land,15
+GASTLY,Pokemon Tower 7F,Land,16
+GASTLY,Pokemon Tower 7F,Land,17
+GASTLY,Pokemon Tower 7F,Land,18
+GASTLY,Pokemon Tower 7F,Land,19
+GEODUDE,Cerulean Cave 1F,Rock Smash,30-40
+GEODUDE,Cerulean Cave 1F,Rock Smash,40-50
+GEODUDE,Cerulean Cave 2F,Rock Smash,35-45
+GEODUDE,Cerulean Cave 2F,Rock Smash,45-55
+GEODUDE,Cerulean Cave B1F,Rock Smash,40-50
+GEODUDE,Cerulean Cave B1F,Rock Smash,50-60
+GEODUDE,Mt Ember Exterior,Land,33
+GEODUDE,Mt Ember Exterior,Rock Smash,10-20
+GEODUDE,Mt Ember Exterior,Rock Smash,15-30
+GEODUDE,Mt Ember Exterior,Rock Smash,5-20
+GEODUDE,Mt Ember Ruby Path 1F,Land,32
+GEODUDE,Mt Ember Ruby Path 1F,Land,34
+GEODUDE,Mt Ember Ruby Path 1F,Land,36
+GEODUDE,Mt Ember Ruby Path 1F,Land,38
+GEODUDE,Mt Ember Ruby Path 1F,Land,40
+GEODUDE,Mt Ember Ruby Path 1F,Rock Smash,25-35
+GEODUDE,Mt Ember Ruby Path 1F,Rock Smash,30-40
+GEODUDE,Mt Ember Ruby Path B1F,Land,34
+GEODUDE,Mt Ember Ruby Path B1F,Land,36
+GEODUDE,Mt Ember Ruby Path B1F,Land,38
+GEODUDE,Mt Ember Ruby Path B1F,Land,40
+GEODUDE,Mt Ember Ruby Path B1F,Land,42
+GEODUDE,Mt Ember Ruby Path B1F,Rock Smash,25-35
+GEODUDE,Mt Ember Ruby Path B1F,Rock Smash,30-40
+GEODUDE,Mt Ember Ruby Path B1F Stairs,Land,40
+GEODUDE,Mt Ember Ruby Path B1F Stairs,Land,42
+GEODUDE,Mt Ember Ruby Path B1F Stairs,Land,44
+GEODUDE,Mt Ember Ruby Path B1F Stairs,Rock Smash,25-35
+GEODUDE,Mt Ember Ruby Path B1F Stairs,Rock Smash,30-40
+GEODUDE,Mt Ember Ruby Path B2F,Land,40
+GEODUDE,Mt Ember Ruby Path B2F,Land,42
+GEODUDE,Mt Ember Ruby Path B2F,Land,44
+GEODUDE,Mt Ember Ruby Path B2F,Rock Smash,25-35
+GEODUDE,Mt Ember Ruby Path B2F,Rock Smash,30-40
+GEODUDE,Mt Ember Ruby Path B2F Stairs,Land,34
+GEODUDE,Mt Ember Ruby Path B2F Stairs,Land,36
+GEODUDE,Mt Ember Ruby Path B2F Stairs,Land,38
+GEODUDE,Mt Ember Ruby Path B2F Stairs,Land,40
+GEODUDE,Mt Ember Ruby Path B2F Stairs,Land,42
+GEODUDE,Mt Ember Ruby Path B2F Stairs,Rock Smash,25-35
+GEODUDE,Mt Ember Ruby Path B2F Stairs,Rock Smash,30-40
+GEODUDE,Mt Ember Summit Path 1F,Land,29
+GEODUDE,Mt Ember Summit Path 1F,Land,31
+GEODUDE,Mt Ember Summit Path 1F,Land,33
+GEODUDE,Mt Ember Summit Path 1F,Land,35
+GEODUDE,Mt Ember Summit Path 1F,Land,37
+GEODUDE,Mt Ember Summit Path 2F,Land,30
+GEODUDE,Mt Ember Summit Path 2F,Land,32
+GEODUDE,Mt Ember Summit Path 2F,Land,34
+GEODUDE,Mt Ember Summit Path 2F,Rock Smash,10-20
+GEODUDE,Mt Ember Summit Path 2F,Rock Smash,15-30
+GEODUDE,Mt Ember Summit Path 2F,Rock Smash,5-20
+GEODUDE,Mt Ember Summit Path 3F,Land,29
+GEODUDE,Mt Ember Summit Path 3F,Land,31
+GEODUDE,Mt Ember Summit Path 3F,Land,33
+GEODUDE,Mt Ember Summit Path 3F,Land,35
+GEODUDE,Mt Ember Summit Path 3F,Land,37
+GEODUDE,Mt Moon 1F,Land,7
+GEODUDE,Mt Moon 1F,Land,8
+GEODUDE,Mt Moon 1F,Land,9
+GEODUDE,Mt Moon B2F,Land,10
+GEODUDE,Mt Moon B2F,Land,9
+GEODUDE,One Island Kindle Road,Land,31
+GEODUDE,One Island Kindle Road,Rock Smash,10-20
+GEODUDE,One Island Kindle Road,Rock Smash,15-30
+GEODUDE,One Island Kindle Road,Rock Smash,5-20
+GEODUDE,Rock Tunnel 1F,Land,15
+GEODUDE,Rock Tunnel 1F,Land,16
+GEODUDE,Rock Tunnel 1F,Land,17
+GEODUDE,Rock Tunnel B1F,Land,15
+GEODUDE,Rock Tunnel B1F,Land,16
+GEODUDE,Rock Tunnel B1F,Land,17
+GEODUDE,Rock Tunnel B1F,Rock Smash,10-20
+GEODUDE,Rock Tunnel B1F,Rock Smash,15-30
+GEODUDE,Rock Tunnel B1F,Rock Smash,5-20
+GEODUDE,Seven Island Sevault Canyon,Land,46
+GEODUDE,Seven Island Sevault Canyon,Rock Smash,25-35
+GEODUDE,Seven Island Sevault Canyon,Rock Smash,30-40
+GEODUDE,Victory Road 1F,Land,32
+GEODUDE,Victory Road 2F,Land,34
+GEODUDE,Victory Road 3F,Land,32
+GLOOM,Route12,Land,28
+GLOOM,Route12,Land,30
+GLOOM,Route13,Land,28
+GLOOM,Route13,Land,30
+GLOOM,Route14,Land,30
+GLOOM,Route15,Land,28
+GLOOM,Route15,Land,30
+GLOOM,Six Island Water Path,Land,48
+GLOOM,Three Island Berry Forest,Land,35
+GLOOM,Three Island Bond Bridge,Land,36
+GLOOM,Two Island Cape Brink,Land,36
+GLOOM,Two Island Cape Brink,Land,38
+GOLBAT,Cerulean Cave 1F,Land,46
+GOLBAT,Cerulean Cave 1F,Land,55
+GOLBAT,Cerulean Cave 2F,Land,49
+GOLBAT,Cerulean Cave 2F,Land,58
+GOLBAT,Cerulean Cave B1F,Land,52
+GOLBAT,Cerulean Cave B1F,Land,61
+GOLBAT,Five Island Lost Cave Room1,Land,41
+GOLBAT,Five Island Lost Cave Room1,Land,43
+GOLBAT,Five Island Lost Cave Room10,Land,41
+GOLBAT,Five Island Lost Cave Room10,Land,43
+GOLBAT,Five Island Lost Cave Room11,Land,41
+GOLBAT,Five Island Lost Cave Room12,Land,41
+GOLBAT,Five Island Lost Cave Room13,Land,41
+GOLBAT,Five Island Lost Cave Room14,Land,41
+GOLBAT,Five Island Lost Cave Room2,Land,41
+GOLBAT,Five Island Lost Cave Room2,Land,43
+GOLBAT,Five Island Lost Cave Room3,Land,41
+GOLBAT,Five Island Lost Cave Room3,Land,43
+GOLBAT,Five Island Lost Cave Room4,Land,41
+GOLBAT,Five Island Lost Cave Room4,Land,43
+GOLBAT,Five Island Lost Cave Room5,Land,41
+GOLBAT,Five Island Lost Cave Room5,Land,43
+GOLBAT,Five Island Lost Cave Room6,Land,41
+GOLBAT,Five Island Lost Cave Room6,Land,43
+GOLBAT,Five Island Lost Cave Room7,Land,41
+GOLBAT,Five Island Lost Cave Room7,Land,43
+GOLBAT,Five Island Lost Cave Room8,Land,41
+GOLBAT,Five Island Lost Cave Room8,Land,43
+GOLBAT,Five Island Lost Cave Room9,Land,41
+GOLBAT,Five Island Lost Cave Room9,Land,43
+GOLBAT,Four Island Icefall Cave 1F,Land,45
+GOLBAT,Four Island Icefall Cave 1F,Land,48
+GOLBAT,Four Island Icefall Cave B1F,Land,45
+GOLBAT,Four Island Icefall Cave B1F,Land,48
+GOLBAT,Four Island Icefall Cave Back,Land,45
+GOLBAT,Four Island Icefall Cave Back,Land,48
+GOLBAT,Four Island Icefall Cave Entrance,Land,45
+GOLBAT,Four Island Icefall Cave Entrance,Land,48
+GOLBAT,Seafoam Islands 1F,Land,26
+GOLBAT,Seafoam Islands 1F,Land,28
+GOLBAT,Seafoam Islands 1F,Land,30
+GOLBAT,Seafoam Islands B1F,Land,26
+GOLBAT,Seafoam Islands B1F,Land,28
+GOLBAT,Seafoam Islands B1F,Land,30
+GOLBAT,Seafoam Islands B2F,Land,26
+GOLBAT,Seafoam Islands B2F,Land,28
+GOLBAT,Seafoam Islands B2F,Land,30
+GOLBAT,Seafoam Islands B3F,Land,26
+GOLBAT,Seafoam Islands B3F,Land,28
+GOLBAT,Seafoam Islands B3F,Land,30
+GOLBAT,Seafoam Islands B4F,Land,26
+GOLBAT,Seafoam Islands B4F,Land,28
+GOLBAT,Seafoam Islands B4F,Land,30
+GOLBAT,Victory Road 1F,Land,40
+GOLBAT,Victory Road 1F,Land,43
+GOLBAT,Victory Road 1F,Land,44
+GOLBAT,Victory Road 1F,Land,45
+GOLBAT,Victory Road 2F,Land,46
+GOLBAT,Victory Road 3F,Land,44
+GOLDEEN,Cerulean Cave 1F,Fishing,5-15
+GOLDEEN,Cerulean Cave B1F,Fishing,5-15
+GOLDEEN,Four Island,Fishing,5-15
+GOLDEEN,Four Island Icefall Cave Entrance,Fishing,5-15
+GOLDEEN,Fuchsia City,Fishing,15-25
+GOLDEEN,Fuchsia City,Fishing,5-15
+GOLDEEN,Route22,Fishing,5-15
+GOLDEEN,Route23,Fishing,5-15
+GOLDEEN,Route25,Fishing,5-15
+GOLDEEN,Route6,Fishing,5-15
+GOLDEEN,Safari Zone Center,Fishing,15-25
+GOLDEEN,Safari Zone Center,Fishing,5-15
+GOLDEEN,Safari Zone East,Fishing,15-25
+GOLDEEN,Safari Zone East,Fishing,5-15
+GOLDEEN,Safari Zone North,Fishing,15-25
+GOLDEEN,Safari Zone North,Fishing,5-15
+GOLDEEN,Safari Zone West,Fishing,15-25
+GOLDEEN,Safari Zone West,Fishing,5-15
+GOLDEEN,Six Island Ruin Valley,Fishing,5-15
+GOLDEEN,Three Island Berry Forest,Fishing,15-25
+GOLDEEN,Three Island Berry Forest,Fishing,5-15
+GOLDEEN,Two Island Cape Brink,Fishing,5-15
+GOLDEEN,Viridian City,Fishing,5-15
+GOLDUCK,Cerulean Cave 1F,Water,40-50
+GOLDUCK,Cerulean Cave 1F,Water,45-55
+GOLDUCK,Cerulean Cave B1F,Water,50-60
+GOLDUCK,Cerulean Cave B1F,Water,55-65
+GOLDUCK,Seafoam Islands B1F,Land,33
+GOLDUCK,Seafoam Islands B1F,Land,35
+GOLDUCK,Seafoam Islands B2F,Land,32
+GOLDUCK,Seafoam Islands B2F,Land,34
+GOLDUCK,Seafoam Islands B3F,Land,32
+GOLDUCK,Seafoam Islands B3F,Land,34
+GOLDUCK,Seafoam Islands B3F,Water,35-40
+GOLDUCK,Seafoam Islands B4F,Land,32
+GOLDUCK,Seafoam Islands B4F,Land,34
+GOLDUCK,Seafoam Islands B4F,Water,35-40
+GOLDUCK,Three Island Berry Forest,Water,35-40
+GOLDUCK,Two Island Cape Brink,Land,37
+GOLDUCK,Two Island Cape Brink,Land,40
+GOLDUCK,Two Island Cape Brink,Water,35-40
+GOLEM,Victory Road 1F,Land,41
+GOLEM,Victory Road 1F,Land,44
+GRAVELER,Cerulean Cave 1F,Rock Smash,40-50
+GRAVELER,Cerulean Cave 1F,Rock Smash,45-55
+GRAVELER,Cerulean Cave 2F,Rock Smash,45-55
+GRAVELER,Cerulean Cave 2F,Rock Smash,50-60
+GRAVELER,Cerulean Cave B1F,Rock Smash,50-60
+GRAVELER,Cerulean Cave B1F,Rock Smash,55-65
+GRAVELER,Mt Ember Exterior,Rock Smash,25-40
+GRAVELER,Mt Ember Exterior,Rock Smash,30-40
+GRAVELER,Mt Ember Ruby Path 1F,Rock Smash,30-45
+GRAVELER,Mt Ember Ruby Path 1F,Rock Smash,35-50
+GRAVELER,Mt Ember Ruby Path B1F,Rock Smash,30-45
+GRAVELER,Mt Ember Ruby Path B1F,Rock Smash,35-50
+GRAVELER,Mt Ember Ruby Path B1F Stairs,Rock Smash,30-45
+GRAVELER,Mt Ember Ruby Path B1F Stairs,Rock Smash,35-50
+GRAVELER,Mt Ember Ruby Path B2F,Rock Smash,30-45
+GRAVELER,Mt Ember Ruby Path B2F,Rock Smash,35-50
+GRAVELER,Mt Ember Ruby Path B2F Stairs,Rock Smash,30-45
+GRAVELER,Mt Ember Ruby Path B2F Stairs,Rock Smash,35-50
+GRAVELER,Mt Ember Summit Path 2F,Rock Smash,25-40
+GRAVELER,Mt Ember Summit Path 2F,Rock Smash,30-40
+GRAVELER,One Island Kindle Road,Rock Smash,25-40
+GRAVELER,One Island Kindle Road,Rock Smash,30-40
+GRAVELER,Rock Tunnel B1F,Rock Smash,25-40
+GRAVELER,Rock Tunnel B1F,Rock Smash,30-40
+GRAVELER,Seven Island Sevault Canyon,Rock Smash,30-45
+GRAVELER,Seven Island Sevault Canyon,Rock Smash,35-50
+GRIMER,Celadon City,Fishing,30-40
+GRIMER,Pokemon Mansion 1F,Land,28
+GRIMER,Pokemon Mansion 1F,Land,30
+GRIMER,Pokemon Mansion 2F,Land,28
+GRIMER,Pokemon Mansion 2F,Land,30
+GRIMER,Pokemon Mansion 3F,Land,28
+GRIMER,Pokemon Mansion 3F,Land,30
+GRIMER,Pokemon Mansion B1F,Land,28
+GRIMER,Pokemon Mansion B1F,Land,30
+GROWLITHE,Pokemon Mansion 1F,Land,30
+GROWLITHE,Pokemon Mansion 1F,Land,32
+GROWLITHE,Pokemon Mansion 2F,Land,30
+GROWLITHE,Pokemon Mansion 2F,Land,32
+GROWLITHE,Pokemon Mansion 3F,Land,30
+GROWLITHE,Pokemon Mansion 3F,Land,32
+GROWLITHE,Pokemon Mansion B1F,Land,30
+GROWLITHE,Pokemon Mansion B1F,Land,32
+GROWLITHE,Route7,Land,18
+GROWLITHE,Route7,Land,19
+GROWLITHE,Route7,Land,20
+GROWLITHE,Route7,Land,21
+GROWLITHE,Route7,Land,22
+GROWLITHE,Route7,Land,23
+GYARADOS,Cerulean Cave 1F,Fishing,15-25
+GYARADOS,Cerulean Cave B1F,Fishing,15-25
+GYARADOS,Cerulean Cave B1F,Fishing,25-35
+GYARADOS,Cerulean City,Fishing,15-25
+GYARADOS,Cinnabar Island,Fishing,15-25
+GYARADOS,Five Island,Fishing,15-25
+GYARADOS,Five Island Meadow,Fishing,15-25
+GYARADOS,Five Island Memorial Pillar,Fishing,15-25
+GYARADOS,Five Island Resort Gorgeous,Fishing,15-25
+GYARADOS,Five Island Water Labyrinth,Fishing,15-25
+GYARADOS,Four Island,Fishing,15-25
+GYARADOS,Four Island Icefall Cave Back,Fishing,15-25
+GYARADOS,Four Island Icefall Cave Entrance,Fishing,15-25
+GYARADOS,Fuchsia City,Fishing,15-25
+GYARADOS,One Island,Fishing,15-25
+GYARADOS,One Island Kindle Road,Fishing,15-25
+GYARADOS,One Island Treasure Beach,Fishing,15-25
+GYARADOS,Pallet Town,Fishing,15-25
+GYARADOS,Route10,Fishing,15-25
+GYARADOS,Route11,Fishing,15-25
+GYARADOS,Route12,Fishing,15-25
+GYARADOS,Route13,Fishing,15-25
+GYARADOS,Route19,Fishing,15-25
+GYARADOS,Route20,Fishing,15-25
+GYARADOS,Route21 North,Fishing,15-25
+GYARADOS,Route21 South,Fishing,15-25
+GYARADOS,Route22,Fishing,15-25
+GYARADOS,Route23,Fishing,15-25
+GYARADOS,Route24,Fishing,15-25
+GYARADOS,Route25,Fishing,15-25
+GYARADOS,Route4,Fishing,15-25
+GYARADOS,Route6,Fishing,15-25
+GYARADOS,Seafoam Islands B3F,Fishing,15-25
+GYARADOS,Seafoam Islands B3F,Fishing,25-35
+GYARADOS,Seafoam Islands B4F,Fishing,15-25
+GYARADOS,Seafoam Islands B4F,Fishing,25-35
+GYARADOS,Seven Island Tanoby Ruins,Fishing,15-25
+GYARADOS,Seven Island Trainer Tower,Fishing,15-25
+GYARADOS,Six Island Green Path,Fishing,15-25
+GYARADOS,Six Island Outcast Island,Fishing,15-25
+GYARADOS,Six Island Ruin Valley,Fishing,15-25
+GYARADOS,Six Island Water Path,Fishing,15-25
+GYARADOS,Ssanne Exterior,Fishing,15-25
+GYARADOS,Three Island Berry Forest,Fishing,15-25
+GYARADOS,Three Island Bond Bridge,Fishing,15-25
+GYARADOS,Two Island Cape Brink,Fishing,15-25
+GYARADOS,Vermilion City,Fishing,15-25
+GYARADOS,Viridian City,Fishing,15-25
+HAUNTER,Five Island Lost Cave Room1,Land,44
+HAUNTER,Five Island Lost Cave Room1,Land,46
+HAUNTER,Five Island Lost Cave Room1,Land,48
+HAUNTER,Five Island Lost Cave Room1,Land,50
+HAUNTER,Five Island Lost Cave Room1,Land,52
+HAUNTER,Five Island Lost Cave Room10,Land,44
+HAUNTER,Five Island Lost Cave Room10,Land,46
+HAUNTER,Five Island Lost Cave Room10,Land,48
+HAUNTER,Five Island Lost Cave Room10,Land,50
+HAUNTER,Five Island Lost Cave Room10,Land,52
+HAUNTER,Five Island Lost Cave Room11,Land,44
+HAUNTER,Five Island Lost Cave Room11,Land,46
+HAUNTER,Five Island Lost Cave Room11,Land,48
+HAUNTER,Five Island Lost Cave Room11,Land,50
+HAUNTER,Five Island Lost Cave Room11,Land,52
+HAUNTER,Five Island Lost Cave Room12,Land,44
+HAUNTER,Five Island Lost Cave Room12,Land,46
+HAUNTER,Five Island Lost Cave Room12,Land,48
+HAUNTER,Five Island Lost Cave Room12,Land,50
+HAUNTER,Five Island Lost Cave Room12,Land,52
+HAUNTER,Five Island Lost Cave Room13,Land,44
+HAUNTER,Five Island Lost Cave Room13,Land,46
+HAUNTER,Five Island Lost Cave Room13,Land,48
+HAUNTER,Five Island Lost Cave Room13,Land,50
+HAUNTER,Five Island Lost Cave Room13,Land,52
+HAUNTER,Five Island Lost Cave Room14,Land,44
+HAUNTER,Five Island Lost Cave Room14,Land,46
+HAUNTER,Five Island Lost Cave Room14,Land,48
+HAUNTER,Five Island Lost Cave Room14,Land,50
+HAUNTER,Five Island Lost Cave Room14,Land,52
+HAUNTER,Five Island Lost Cave Room2,Land,44
+HAUNTER,Five Island Lost Cave Room2,Land,46
+HAUNTER,Five Island Lost Cave Room2,Land,48
+HAUNTER,Five Island Lost Cave Room2,Land,50
+HAUNTER,Five Island Lost Cave Room2,Land,52
+HAUNTER,Five Island Lost Cave Room3,Land,44
+HAUNTER,Five Island Lost Cave Room3,Land,46
+HAUNTER,Five Island Lost Cave Room3,Land,48
+HAUNTER,Five Island Lost Cave Room3,Land,50
+HAUNTER,Five Island Lost Cave Room3,Land,52
+HAUNTER,Five Island Lost Cave Room4,Land,44
+HAUNTER,Five Island Lost Cave Room4,Land,46
+HAUNTER,Five Island Lost Cave Room4,Land,48
+HAUNTER,Five Island Lost Cave Room4,Land,50
+HAUNTER,Five Island Lost Cave Room4,Land,52
+HAUNTER,Five Island Lost Cave Room5,Land,44
+HAUNTER,Five Island Lost Cave Room5,Land,46
+HAUNTER,Five Island Lost Cave Room5,Land,48
+HAUNTER,Five Island Lost Cave Room5,Land,50
+HAUNTER,Five Island Lost Cave Room5,Land,52
+HAUNTER,Five Island Lost Cave Room6,Land,44
+HAUNTER,Five Island Lost Cave Room6,Land,46
+HAUNTER,Five Island Lost Cave Room6,Land,48
+HAUNTER,Five Island Lost Cave Room6,Land,50
+HAUNTER,Five Island Lost Cave Room6,Land,52
+HAUNTER,Five Island Lost Cave Room7,Land,44
+HAUNTER,Five Island Lost Cave Room7,Land,46
+HAUNTER,Five Island Lost Cave Room7,Land,48
+HAUNTER,Five Island Lost Cave Room7,Land,50
+HAUNTER,Five Island Lost Cave Room7,Land,52
+HAUNTER,Five Island Lost Cave Room8,Land,44
+HAUNTER,Five Island Lost Cave Room8,Land,46
+HAUNTER,Five Island Lost Cave Room8,Land,48
+HAUNTER,Five Island Lost Cave Room8,Land,50
+HAUNTER,Five Island Lost Cave Room8,Land,52
+HAUNTER,Five Island Lost Cave Room9,Land,44
+HAUNTER,Five Island Lost Cave Room9,Land,46
+HAUNTER,Five Island Lost Cave Room9,Land,48
+HAUNTER,Five Island Lost Cave Room9,Land,50
+HAUNTER,Five Island Lost Cave Room9,Land,52
+HAUNTER,Pokemon Tower 3F,Land,20
+HAUNTER,Pokemon Tower 4F,Land,20
+HAUNTER,Pokemon Tower 5F,Land,20
+HAUNTER,Pokemon Tower 6F,Land,21
+HAUNTER,Pokemon Tower 6F,Land,23
+HAUNTER,Pokemon Tower 7F,Land,23
+HAUNTER,Pokemon Tower 7F,Land,25
+HERACROSS,Six Island Pattern Bush,Land,15
+HERACROSS,Six Island Pattern Bush,Land,20
+HERACROSS,Six Island Pattern Bush,Land,25
+HERACROSS,Six Island Pattern Bush,Land,30
+HOPPIP,Five Island,Water,5-15
+HOPPIP,Five Island Meadow,Land,10
+HOPPIP,Five Island Meadow,Land,15
+HOPPIP,Five Island Meadow,Water,5-15
+HOPPIP,Five Island Memorial Pillar,Land,10
+HOPPIP,Five Island Memorial Pillar,Land,12
+HOPPIP,Five Island Memorial Pillar,Land,14
+HOPPIP,Five Island Memorial Pillar,Land,16
+HOPPIP,Five Island Memorial Pillar,Land,6
+HOPPIP,Five Island Memorial Pillar,Land,8
+HOPPIP,Five Island Memorial Pillar,Water,5-15
+HOPPIP,Five Island Resort Gorgeous,Water,5-15
+HOPPIP,Five Island Water Labyrinth,Water,5-15
+HORSEA,Cerulean City,Fishing,15-25
+HORSEA,Cerulean City,Fishing,25-35
+HORSEA,Cerulean City,Fishing,5-15
+HORSEA,Cinnabar Island,Fishing,15-25
+HORSEA,Cinnabar Island,Fishing,5-15
+HORSEA,Five Island,Fishing,15-25
+HORSEA,Five Island,Fishing,5-15
+HORSEA,Five Island Meadow,Fishing,15-25
+HORSEA,Five Island Meadow,Fishing,5-15
+HORSEA,Five Island Memorial Pillar,Fishing,15-25
+HORSEA,Five Island Memorial Pillar,Fishing,5-15
+HORSEA,Five Island Resort Gorgeous,Fishing,15-25
+HORSEA,Five Island Resort Gorgeous,Fishing,5-15
+HORSEA,Five Island Water Labyrinth,Fishing,15-25
+HORSEA,Five Island Water Labyrinth,Fishing,5-15
+HORSEA,Four Island Icefall Cave Back,Fishing,15-25
+HORSEA,Four Island Icefall Cave Back,Fishing,5-15
+HORSEA,One Island,Fishing,15-25
+HORSEA,One Island,Fishing,5-15
+HORSEA,One Island Kindle Road,Fishing,15-25
+HORSEA,One Island Kindle Road,Fishing,5-15
+HORSEA,One Island Treasure Beach,Fishing,15-25
+HORSEA,One Island Treasure Beach,Fishing,5-15
+HORSEA,Pallet Town,Fishing,15-25
+HORSEA,Pallet Town,Fishing,5-15
+HORSEA,Route10,Fishing,15-25
+HORSEA,Route10,Fishing,25-35
+HORSEA,Route10,Fishing,5-15
+HORSEA,Route11,Fishing,15-25
+HORSEA,Route11,Fishing,25-35
+HORSEA,Route11,Fishing,5-15
+HORSEA,Route12,Fishing,15-25
+HORSEA,Route12,Fishing,25-35
+HORSEA,Route12,Fishing,5-15
+HORSEA,Route13,Fishing,15-25
+HORSEA,Route13,Fishing,25-35
+HORSEA,Route13,Fishing,5-15
+HORSEA,Route19,Fishing,15-25
+HORSEA,Route19,Fishing,5-15
+HORSEA,Route20,Fishing,15-25
+HORSEA,Route20,Fishing,5-15
+HORSEA,Route21 North,Fishing,15-25
+HORSEA,Route21 North,Fishing,5-15
+HORSEA,Route21 South,Fishing,15-25
+HORSEA,Route21 South,Fishing,5-15
+HORSEA,Route24,Fishing,15-25
+HORSEA,Route24,Fishing,25-35
+HORSEA,Route24,Fishing,5-15
+HORSEA,Route4,Fishing,15-25
+HORSEA,Route4,Fishing,25-35
+HORSEA,Route4,Fishing,5-15
+HORSEA,Seafoam Islands B3F,Fishing,15-25
+HORSEA,Seafoam Islands B3F,Fishing,20-30
+HORSEA,Seafoam Islands B3F,Fishing,5-15
+HORSEA,Seafoam Islands B3F,Water,25-30
+HORSEA,Seafoam Islands B4F,Fishing,15-25
+HORSEA,Seafoam Islands B4F,Fishing,20-30
+HORSEA,Seafoam Islands B4F,Fishing,5-15
+HORSEA,Seafoam Islands B4F,Water,25-30
+HORSEA,Seven Island Tanoby Ruins,Fishing,15-25
+HORSEA,Seven Island Tanoby Ruins,Fishing,5-15
+HORSEA,Seven Island Trainer Tower,Fishing,15-25
+HORSEA,Seven Island Trainer Tower,Fishing,5-15
+HORSEA,Six Island Green Path,Fishing,15-25
+HORSEA,Six Island Green Path,Fishing,5-15
+HORSEA,Six Island Outcast Island,Fishing,15-25
+HORSEA,Six Island Outcast Island,Fishing,5-15
+HORSEA,Six Island Water Path,Fishing,15-25
+HORSEA,Six Island Water Path,Fishing,5-15
+HORSEA,Ssanne Exterior,Fishing,15-25
+HORSEA,Ssanne Exterior,Fishing,25-35
+HORSEA,Ssanne Exterior,Fishing,5-15
+HORSEA,Three Island Bond Bridge,Fishing,15-25
+HORSEA,Three Island Bond Bridge,Fishing,5-15
+HORSEA,Vermilion City,Fishing,25-35
+HORSEA,Vermilion City,Fishing,5-15
+HOUNDOUR,Six Island Altering Cave,Land,12
+HOUNDOUR,Six Island Altering Cave,Land,14
+HOUNDOUR,Six Island Altering Cave,Land,16
+HOUNDOUR,Six Island Altering Cave,Land,18
+HOUNDOUR,Six Island Altering Cave,Land,20
+HOUNDOUR,Six Island Altering Cave,Land,22
+HYPNO,Three Island Berry Forest,Land,37
+HYPNO,Three Island Berry Forest,Land,40
+JIGGLYPUFF,Route3,Land,5
+JIGGLYPUFF,Route3,Land,6
+JIGGLYPUFF,Route3,Land,7
+JOLTEON,Power Plant,Land,38
+JOLTEON,Power Plant,Land,39
+JOLTEON,Power Plant,Land,42
+KADABRA,Cerulean Cave 2F,Land,55
+KADABRA,Cerulean Cave 2F,Land,64
+KADABRA,Cerulean Cave B1F,Land,58
+KADABRA,Cerulean Cave B1F,Land,67
+KADABRA,Route8,Land,20
+KADABRA,Route8,Land,21
+KADABRA,Route8,Land,22
+KADABRA,Route8,Land,23
+KADABRA,Route8,Land,24
+KADABRA,Route8,Land,25
+KAKUNA,Route24,Land,8
+KAKUNA,Route25,Land,9
+KAKUNA,Six Island Pattern Bush,Land,9
+KAKUNA,Viridian Forest,Land,3
+KAKUNA,Viridian Forest,Land,4
+KAKUNA,Viridian Forest,Land,5
+KANGASKHAN,Safari Zone Center,Land,25
+KANGASKHAN,Safari Zone Center,Land,27
+KANGASKHAN,Safari Zone Center,Land,28
+KANGASKHAN,Safari Zone Center,Land,30
+KANGASKHAN,Safari Zone East,Land,25
+KANGASKHAN,Safari Zone West,Land,28
+KINGLER,Five Island,Fishing,25-35
+KINGLER,Five Island Meadow,Fishing,25-35
+KINGLER,Five Island Memorial Pillar,Fishing,25-35
+KINGLER,Five Island Resort Gorgeous,Fishing,25-35
+KINGLER,Five Island Water Labyrinth,Fishing,25-35
+KINGLER,Four Island Icefall Cave Back,Fishing,25-35
+KINGLER,One Island,Fishing,25-35
+KINGLER,One Island Kindle Road,Fishing,25-35
+KINGLER,One Island Treasure Beach,Fishing,25-35
+KINGLER,Pallet Town,Fishing,25-35
+KINGLER,Route19,Fishing,25-35
+KINGLER,Route20,Fishing,25-35
+KINGLER,Route21 North,Fishing,25-35
+KINGLER,Route21 South,Fishing,25-35
+KINGLER,Seven Island Tanoby Ruins,Fishing,25-35
+KINGLER,Seven Island Trainer Tower,Fishing,25-35
+KINGLER,Six Island Green Path,Fishing,25-35
+KINGLER,Six Island Outcast Island,Fishing,25-35
+KINGLER,Six Island Water Path,Fishing,25-35
+KINGLER,Three Island Bond Bridge,Fishing,25-35
+KOFFING,Celadon City,Water,30-40
+KOFFING,Pokemon Mansion 1F,Land,28
+KOFFING,Pokemon Mansion 1F,Land,30
+KOFFING,Pokemon Mansion 2F,Land,28
+KOFFING,Pokemon Mansion 2F,Land,30
+KOFFING,Pokemon Mansion 3F,Land,28
+KOFFING,Pokemon Mansion 3F,Land,30
+KOFFING,Pokemon Mansion B1F,Land,28
+KOFFING,Pokemon Mansion B1F,Land,30
+KRABBY,Cerulean City,Fishing,15-25
+KRABBY,Cerulean City,Fishing,25-35
+KRABBY,Cerulean City,Fishing,5-15
+KRABBY,Cinnabar Island,Fishing,15-25
+KRABBY,Cinnabar Island,Fishing,5-15
+KRABBY,Five Island,Fishing,15-25
+KRABBY,Five Island,Fishing,5-15
+KRABBY,Five Island Meadow,Fishing,15-25
+KRABBY,Five Island Meadow,Fishing,5-15
+KRABBY,Five Island Memorial Pillar,Fishing,15-25
+KRABBY,Five Island Memorial Pillar,Fishing,5-15
+KRABBY,Five Island Resort Gorgeous,Fishing,15-25
+KRABBY,Five Island Resort Gorgeous,Fishing,5-15
+KRABBY,Five Island Water Labyrinth,Fishing,15-25
+KRABBY,Five Island Water Labyrinth,Fishing,5-15
+KRABBY,Four Island Icefall Cave Back,Fishing,15-25
+KRABBY,Four Island Icefall Cave Back,Fishing,5-15
+KRABBY,One Island,Fishing,15-25
+KRABBY,One Island,Fishing,5-15
+KRABBY,One Island Kindle Road,Fishing,15-25
+KRABBY,One Island Kindle Road,Fishing,5-15
+KRABBY,One Island Treasure Beach,Fishing,15-25
+KRABBY,One Island Treasure Beach,Fishing,5-15
+KRABBY,Pallet Town,Fishing,15-25
+KRABBY,Pallet Town,Fishing,5-15
+KRABBY,Route10,Fishing,15-25
+KRABBY,Route10,Fishing,25-35
+KRABBY,Route10,Fishing,5-15
+KRABBY,Route11,Fishing,15-25
+KRABBY,Route11,Fishing,25-35
+KRABBY,Route11,Fishing,5-15
+KRABBY,Route12,Fishing,15-25
+KRABBY,Route12,Fishing,25-35
+KRABBY,Route12,Fishing,5-15
+KRABBY,Route13,Fishing,15-25
+KRABBY,Route13,Fishing,25-35
+KRABBY,Route13,Fishing,5-15
+KRABBY,Route19,Fishing,15-25
+KRABBY,Route19,Fishing,5-15
+KRABBY,Route20,Fishing,15-25
+KRABBY,Route20,Fishing,5-15
+KRABBY,Route21 North,Fishing,15-25
+KRABBY,Route21 North,Fishing,5-15
+KRABBY,Route21 South,Fishing,15-25
+KRABBY,Route21 South,Fishing,5-15
+KRABBY,Route24,Fishing,15-25
+KRABBY,Route24,Fishing,25-35
+KRABBY,Route24,Fishing,5-15
+KRABBY,Route4,Fishing,15-25
+KRABBY,Route4,Fishing,25-35
+KRABBY,Route4,Fishing,5-15
+KRABBY,Seafoam Islands B3F,Fishing,15-25
+KRABBY,Seafoam Islands B3F,Fishing,20-30
+KRABBY,Seafoam Islands B3F,Fishing,5-15
+KRABBY,Seafoam Islands B3F,Water,25-30
+KRABBY,Seafoam Islands B4F,Fishing,15-25
+KRABBY,Seafoam Islands B4F,Fishing,20-30
+KRABBY,Seafoam Islands B4F,Fishing,5-15
+KRABBY,Seafoam Islands B4F,Water,25-30
+KRABBY,Seven Island Tanoby Ruins,Fishing,15-25
+KRABBY,Seven Island Tanoby Ruins,Fishing,5-15
+KRABBY,Seven Island Trainer Tower,Fishing,15-25
+KRABBY,Seven Island Trainer Tower,Fishing,5-15
+KRABBY,Six Island Green Path,Fishing,15-25
+KRABBY,Six Island Green Path,Fishing,5-15
+KRABBY,Six Island Outcast Island,Fishing,15-25
+KRABBY,Six Island Outcast Island,Fishing,5-15
+KRABBY,Six Island Water Path,Fishing,15-25
+KRABBY,Six Island Water Path,Fishing,5-15
+KRABBY,Ssanne Exterior,Fishing,15-25
+KRABBY,Ssanne Exterior,Fishing,25-35
+KRABBY,Ssanne Exterior,Fishing,5-15
+KRABBY,Three Island Bond Bridge,Fishing,15-25
+KRABBY,Three Island Bond Bridge,Fishing,5-15
+KRABBY,Vermilion City,Fishing,10-15
+KRABBY,Vermilion City,Fishing,15-20
+KRABBY,Vermilion City,Fishing,15-25
+KRABBY,Vermilion City,Fishing,20-25
+KRABBY,Vermilion City,Fishing,5-15
+LAPRAS,Four Island Icefall Cave Back,Water,30-45
+LARVITAR,Seven Island Sevault Canyon,Land,15
+LARVITAR,Seven Island Sevault Canyon,Land,20
+LEDYBA,Six Island Pattern Bush,Land,14
+LEDYBA,Six Island Pattern Bush,Land,9
+MACHOKE,Cerulean Cave 1F,Land,46
+MACHOKE,Cerulean Cave 2F,Land,49
+MACHOKE,Cerulean Cave B1F,Land,52
+MACHOKE,Mt Ember Ruby Path 1F,Land,40
+MACHOKE,Mt Ember Ruby Path 1F,Land,42
+MACHOKE,Mt Ember Summit Path 2F,Land,38
+MACHOKE,Mt Ember Summit Path 2F,Land,40
+MACHOKE,Victory Road 1F,Land,40
+MACHOKE,Victory Road 1F,Land,42
+MACHOKE,Victory Road 1F,Land,44
+MACHOKE,Victory Road 1F,Land,45
+MACHOKE,Victory Road 1F,Land,46
+MACHOKE,Victory Road 2F,Land,46
+MACHOKE,Victory Road 2F,Land,48
+MACHOKE,Victory Road 3F,Land,44
+MACHOKE,Victory Road 3F,Land,46
+MACHOP,Mt Ember Exterior,Land,35
+MACHOP,Mt Ember Ruby Path 1F,Land,34
+MACHOP,Mt Ember Ruby Path 1F,Land,36
+MACHOP,Mt Ember Ruby Path 1F,Land,38
+MACHOP,Mt Ember Summit Path 1F,Land,31
+MACHOP,Mt Ember Summit Path 1F,Land,33
+MACHOP,Mt Ember Summit Path 1F,Land,35
+MACHOP,Mt Ember Summit Path 1F,Land,37
+MACHOP,Mt Ember Summit Path 1F,Land,39
+MACHOP,Mt Ember Summit Path 2F,Land,32
+MACHOP,Mt Ember Summit Path 2F,Land,34
+MACHOP,Mt Ember Summit Path 2F,Land,36
+MACHOP,Mt Ember Summit Path 3F,Land,31
+MACHOP,Mt Ember Summit Path 3F,Land,33
+MACHOP,Mt Ember Summit Path 3F,Land,35
+MACHOP,Mt Ember Summit Path 3F,Land,37
+MACHOP,Mt Ember Summit Path 3F,Land,39
+MACHOP,Rock Tunnel 1F,Land,16
+MACHOP,Rock Tunnel 1F,Land,17
+MACHOP,Rock Tunnel B1F,Land,17
+MACHOP,Victory Road 1F,Land,32
+MACHOP,Victory Road 2F,Land,34
+MACHOP,Victory Road 3F,Land,32
+MAGCARGO,Mt Ember Ruby Path B3F,Rock Smash,25-35
+MAGCARGO,Mt Ember Ruby Path B3F,Rock Smash,35-45
+MAGCARGO,Mt Ember Ruby Path B3F,Rock Smash,40-45
+MAGIKARP,Celadon City,Fishing,15-25
+MAGIKARP,Celadon City,Fishing,25-35
+MAGIKARP,Celadon City,Fishing,5
+MAGIKARP,Celadon City,Fishing,5-15
+MAGIKARP,Cerulean Cave 1F,Fishing,5
+MAGIKARP,Cerulean Cave 1F,Fishing,5-15
+MAGIKARP,Cerulean Cave B1F,Fishing,5
+MAGIKARP,Cerulean Cave B1F,Fishing,5-15
+MAGIKARP,Cerulean City,Fishing,5
+MAGIKARP,Cerulean City,Fishing,5-15
+MAGIKARP,Cinnabar Island,Fishing,5
+MAGIKARP,Cinnabar Island,Fishing,5-15
+MAGIKARP,Five Island,Fishing,5
+MAGIKARP,Five Island,Fishing,5-15
+MAGIKARP,Five Island Meadow,Fishing,5
+MAGIKARP,Five Island Meadow,Fishing,5-15
+MAGIKARP,Five Island Memorial Pillar,Fishing,5
+MAGIKARP,Five Island Memorial Pillar,Fishing,5-15
+MAGIKARP,Five Island Resort Gorgeous,Fishing,5
+MAGIKARP,Five Island Resort Gorgeous,Fishing,5-15
+MAGIKARP,Five Island Water Labyrinth,Fishing,5
+MAGIKARP,Five Island Water Labyrinth,Fishing,5-15
+MAGIKARP,Four Island,Fishing,5
+MAGIKARP,Four Island,Fishing,5-15
+MAGIKARP,Four Island Icefall Cave Back,Fishing,5
+MAGIKARP,Four Island Icefall Cave Back,Fishing,5-15
+MAGIKARP,Four Island Icefall Cave Entrance,Fishing,5
+MAGIKARP,Four Island Icefall Cave Entrance,Fishing,5-15
+MAGIKARP,Fuchsia City,Fishing,5
+MAGIKARP,Fuchsia City,Fishing,5-15
+MAGIKARP,One Island,Fishing,5
+MAGIKARP,One Island,Fishing,5-15
+MAGIKARP,One Island Kindle Road,Fishing,5
+MAGIKARP,One Island Kindle Road,Fishing,5-15
+MAGIKARP,One Island Treasure Beach,Fishing,5
+MAGIKARP,One Island Treasure Beach,Fishing,5-15
+MAGIKARP,Pallet Town,Fishing,5-10
+MAGIKARP,Pallet Town,Fishing,5-15
+MAGIKARP,Route10,Fishing,5
+MAGIKARP,Route10,Fishing,5-15
+MAGIKARP,Route11,Fishing,5
+MAGIKARP,Route11,Fishing,5-15
+MAGIKARP,Route12,Fishing,5
+MAGIKARP,Route12,Fishing,5-15
+MAGIKARP,Route13,Fishing,5
+MAGIKARP,Route13,Fishing,5-15
+MAGIKARP,Route19,Fishing,5
+MAGIKARP,Route19,Fishing,5-15
+MAGIKARP,Route20,Fishing,5
+MAGIKARP,Route20,Fishing,5-15
+MAGIKARP,Route21 North,Fishing,5
+MAGIKARP,Route21 North,Fishing,5-15
+MAGIKARP,Route21 South,Fishing,5
+MAGIKARP,Route21 South,Fishing,5-15
+MAGIKARP,Route22,Fishing,5
+MAGIKARP,Route22,Fishing,5-15
+MAGIKARP,Route23,Fishing,5
+MAGIKARP,Route23,Fishing,5-15
+MAGIKARP,Route24,Fishing,5
+MAGIKARP,Route24,Fishing,5-15
+MAGIKARP,Route25,Fishing,5
+MAGIKARP,Route25,Fishing,5-15
+MAGIKARP,Route4,Fishing,5
+MAGIKARP,Route4,Fishing,5-15
+MAGIKARP,Route6,Fishing,5
+MAGIKARP,Route6,Fishing,5-15
+MAGIKARP,Safari Zone Center,Fishing,5
+MAGIKARP,Safari Zone Center,Fishing,5-15
+MAGIKARP,Safari Zone East,Fishing,5
+MAGIKARP,Safari Zone East,Fishing,5-15
+MAGIKARP,Safari Zone North,Fishing,5
+MAGIKARP,Safari Zone North,Fishing,5-15
+MAGIKARP,Safari Zone West,Fishing,5
+MAGIKARP,Safari Zone West,Fishing,5-15
+MAGIKARP,Seafoam Islands B3F,Fishing,5
+MAGIKARP,Seafoam Islands B3F,Fishing,5-15
+MAGIKARP,Seafoam Islands B4F,Fishing,5
+MAGIKARP,Seafoam Islands B4F,Fishing,5-15
+MAGIKARP,Seven Island Tanoby Ruins,Fishing,5
+MAGIKARP,Seven Island Tanoby Ruins,Fishing,5-15
+MAGIKARP,Seven Island Trainer Tower,Fishing,5
+MAGIKARP,Seven Island Trainer Tower,Fishing,5-15
+MAGIKARP,Six Island Green Path,Fishing,5
+MAGIKARP,Six Island Green Path,Fishing,5-15
+MAGIKARP,Six Island Outcast Island,Fishing,5
+MAGIKARP,Six Island Outcast Island,Fishing,5-15
+MAGIKARP,Six Island Ruin Valley,Fishing,5
+MAGIKARP,Six Island Ruin Valley,Fishing,5-15
+MAGIKARP,Six Island Water Path,Fishing,5
+MAGIKARP,Six Island Water Path,Fishing,5-15
+MAGIKARP,Ssanne Exterior,Fishing,5
+MAGIKARP,Ssanne Exterior,Fishing,5-15
+MAGIKARP,Three Island Berry Forest,Fishing,5
+MAGIKARP,Three Island Berry Forest,Fishing,5-15
+MAGIKARP,Three Island Bond Bridge,Fishing,5
+MAGIKARP,Three Island Bond Bridge,Fishing,5-15
+MAGIKARP,Two Island Cape Brink,Fishing,5
+MAGIKARP,Two Island Cape Brink,Fishing,5-15
+MAGIKARP,Vermilion City,Fishing,5
+MAGIKARP,Vermilion City,Fishing,5-15
+MAGIKARP,Viridian City,Fishing,5
+MAGIKARP,Viridian City,Fishing,5-15
+MAGMAR,Mt Ember Exterior,Land,38
+MAGMAR,Mt Ember Exterior,Land,40
+MAGNEMITE,Power Plant,Land,22
+MAGNEMITE,Power Plant,Land,25
+MAGNEMITE,Power Plant,Land,35
+MAGNEMITE,Power Plant,Land,36
+MAGNETON,Cerulean Cave 1F,Land,49
+MAGNETON,Cerulean Cave 2F,Land,52
+MAGNETON,Cerulean Cave B1F,Land,55
+MAGNETON,Power Plant,Land,31
+MAGNETON,Power Plant,Land,34
+MAGNETON,Power Plant,Land,35
+MAGNETON,Power Plant,Land,36
+MAGNETON,Power Plant,Land,41
+MANKEY,Rock Tunnel 1F,Land,16
+MANKEY,Rock Tunnel 1F,Land,17
+MANKEY,Rock Tunnel B1F,Land,16
+MANKEY,Rock Tunnel B1F,Land,17
+MANKEY,Route22,Land,2
+MANKEY,Route22,Land,3
+MANKEY,Route22,Land,4
+MANKEY,Route22,Land,5
+MANKEY,Route23,Land,32
+MANKEY,Route23,Land,34
+MANKEY,Route4,Land,10
+MANKEY,Route4,Land,12
+MANTINE,Seven Island Tanoby Ruins,Water,35-40
+MANTINE,Seven Island Trainer Tower,Water,35-40
+MAREEP,Six Island Altering Cave,Land,11
+MAREEP,Six Island Altering Cave,Land,13
+MAREEP,Six Island Altering Cave,Land,3
+MAREEP,Six Island Altering Cave,Land,5
+MAREEP,Six Island Altering Cave,Land,7
+MAREEP,Six Island Altering Cave,Land,9
+MARILL,Four Island,Water,15-25
+MARILL,Four Island,Water,5-15
+MARILL,Four Island Icefall Cave Entrance,Water,5-15
+MARILL,Six Island Ruin Valley,Land,15
+MARILL,Six Island Ruin Valley,Water,10-20
+MARILL,Six Island Ruin Valley,Water,15-25
+MARILL,Six Island Ruin Valley,Water,20-25
+MARILL,Six Island Ruin Valley,Water,5-20
+MAROWAK,Seven Island Sevault Canyon,Land,52
+MAROWAK,Victory Road 1F,Land,41
+MAROWAK,Victory Road 1F,Land,43
+MAROWAK,Victory Road 1F,Land,44
+MAROWAK,Victory Road 1F,Land,46
+MAROWAK,Victory Road 2F,Land,46
+MAROWAK,Victory Road 2F,Land,48
+MAROWAK,Victory Road 3F,Land,44
+MAROWAK,Victory Road 3F,Land,46
+MEOWTH,Five Island Meadow,Land,41
+MEOWTH,One Island Kindle Road,Land,31
+MEOWTH,One Island Treasure Beach,Land,31
+MEOWTH,Route5,Land,10
+MEOWTH,Route5,Land,12
+MEOWTH,Route5,Land,13
+MEOWTH,Route5,Land,14
+MEOWTH,Route5,Land,15
+MEOWTH,Route5,Land,16
+MEOWTH,Route6,Land,10
+MEOWTH,Route6,Land,12
+MEOWTH,Route6,Land,14
+MEOWTH,Route6,Land,16
+MEOWTH,Route7,Land,17
+MEOWTH,Route7,Land,18
+MEOWTH,Route7,Land,19
+MEOWTH,Route7,Land,20
+MEOWTH,Route8,Land,18
+MEOWTH,Route8,Land,20
+MEOWTH,Seven Island Sevault Canyon,Land,43
+MEOWTH,Seven Island Sevault Canyon Entrance,Land,41
+MEOWTH,Six Island Ruin Valley,Land,43
+MEOWTH,Six Island Water Path,Land,41
+MEOWTH,Three Island Bond Bridge,Land,31
+MEOWTH,Two Island Cape Brink,Land,31
+METAPOD,Route24,Land,8
+METAPOD,Route25,Land,9
+METAPOD,Six Island Pattern Bush,Land,9
+METAPOD,Viridian Forest,Land,3
+METAPOD,Viridian Forest,Land,4
+METAPOD,Viridian Forest,Land,5
+MISDREAVUS,Five Island Lost Cave Room1,Land,22
+MISDREAVUS,Five Island Lost Cave Room10,Land,22
+MISDREAVUS,Five Island Lost Cave Room11,Land,15
+MISDREAVUS,Five Island Lost Cave Room11,Land,20
+MISDREAVUS,Five Island Lost Cave Room11,Land,22
+MISDREAVUS,Five Island Lost Cave Room12,Land,15
+MISDREAVUS,Five Island Lost Cave Room12,Land,20
+MISDREAVUS,Five Island Lost Cave Room12,Land,22
+MISDREAVUS,Five Island Lost Cave Room13,Land,15
+MISDREAVUS,Five Island Lost Cave Room13,Land,20
+MISDREAVUS,Five Island Lost Cave Room13,Land,22
+MISDREAVUS,Five Island Lost Cave Room14,Land,15
+MISDREAVUS,Five Island Lost Cave Room14,Land,20
+MISDREAVUS,Five Island Lost Cave Room14,Land,22
+MISDREAVUS,Five Island Lost Cave Room2,Land,22
+MISDREAVUS,Five Island Lost Cave Room3,Land,22
+MISDREAVUS,Five Island Lost Cave Room4,Land,22
+MISDREAVUS,Five Island Lost Cave Room5,Land,22
+MISDREAVUS,Five Island Lost Cave Room6,Land,22
+MISDREAVUS,Five Island Lost Cave Room7,Land,22
+MISDREAVUS,Five Island Lost Cave Room8,Land,22
+MISDREAVUS,Five Island Lost Cave Room9,Land,22
+MUK,Pokemon Mansion 1F,Land,32
+MUK,Pokemon Mansion 2F,Land,32
+MUK,Pokemon Mansion 3F,Land,32
+MUK,Pokemon Mansion B1F,Land,34
+MURKROW,Five Island Lost Cave Room1,Land,22
+MURKROW,Five Island Lost Cave Room10,Land,22
+MURKROW,Five Island Lost Cave Room11,Land,15
+MURKROW,Five Island Lost Cave Room11,Land,20
+MURKROW,Five Island Lost Cave Room11,Land,22
+MURKROW,Five Island Lost Cave Room12,Land,15
+MURKROW,Five Island Lost Cave Room12,Land,20
+MURKROW,Five Island Lost Cave Room12,Land,22
+MURKROW,Five Island Lost Cave Room13,Land,15
+MURKROW,Five Island Lost Cave Room13,Land,20
+MURKROW,Five Island Lost Cave Room13,Land,22
+MURKROW,Five Island Lost Cave Room14,Land,15
+MURKROW,Five Island Lost Cave Room14,Land,20
+MURKROW,Five Island Lost Cave Room14,Land,22
+MURKROW,Five Island Lost Cave Room2,Land,22
+MURKROW,Five Island Lost Cave Room3,Land,22
+MURKROW,Five Island Lost Cave Room4,Land,22
+MURKROW,Five Island Lost Cave Room5,Land,22
+MURKROW,Five Island Lost Cave Room6,Land,22
+MURKROW,Five Island Lost Cave Room7,Land,22
+MURKROW,Five Island Lost Cave Room8,Land,22
+MURKROW,Five Island Lost Cave Room9,Land,22
+NATU,Six Island Ruin Valley,Land,15
+NATU,Six Island Ruin Valley,Land,20
+NIDORAN_F,Route9,Land,16
+NIDORAN_F,Route9,Land,17
+NIDORAN_F,Route9,Land,18
+NIDORAN_F,Route9,Land,19
+NIDORAN_F,Safari Zone Center,Land,22
+NIDORAN_F,Safari Zone East,Land,24
+NIDORAN_F,Safari Zone North,Land,30
+NIDORAN_F,Safari Zone West,Land,22
+NIDORAN_M,Route9,Land,16
+NIDORAN_M,Route9,Land,17
+NIDORAN_M,Route9,Land,18
+NIDORAN_M,Route9,Land,19
+NIDORAN_M,Safari Zone East,Land,24
+NIDORAN_M,Safari Zone North,Land,30
+NIDORAN_M,Safari Zone West,Land,30
+NIDORINA,Safari Zone Center,Land,31
+NIDORINA,Safari Zone East,Land,33
+NIDORINA,Safari Zone North,Land,30
+NIDORINA,Safari Zone West,Land,30
+NIDORINO,Safari Zone Center,Land,31
+NIDORINO,Safari Zone North,Land,30
+ODDISH,Route12,Land,22
+ODDISH,Route12,Land,24
+ODDISH,Route12,Land,26
+ODDISH,Route13,Land,22
+ODDISH,Route13,Land,24
+ODDISH,Route13,Land,26
+ODDISH,Route14,Land,22
+ODDISH,Route14,Land,24
+ODDISH,Route14,Land,26
+ODDISH,Route15,Land,22
+ODDISH,Route15,Land,24
+ODDISH,Route15,Land,26
+ODDISH,Route24,Land,12
+ODDISH,Route24,Land,13
+ODDISH,Route24,Land,14
+ODDISH,Route25,Land,12
+ODDISH,Route25,Land,13
+ODDISH,Route25,Land,14
+ODDISH,Six Island Water Path,Land,44
+ODDISH,Three Island Berry Forest,Land,30
+ODDISH,Three Island Bond Bridge,Land,31
+ODDISH,Two Island Cape Brink,Land,30
+ODDISH,Two Island Cape Brink,Land,32
+ONIX,Rock Tunnel 1F,Land,13
+ONIX,Rock Tunnel 1F,Land,15
+ONIX,Rock Tunnel B1F,Land,13
+ONIX,Rock Tunnel B1F,Land,15
+ONIX,Rock Tunnel B1F,Land,17
+ONIX,Seven Island Sevault Canyon,Land,54
+ONIX,Victory Road 1F,Land,40
+ONIX,Victory Road 1F,Land,43
+ONIX,Victory Road 1F,Land,46
+ONIX,Victory Road 2F,Land,45
+ONIX,Victory Road 2F,Land,48
+ONIX,Victory Road 3F,Land,40
+ONIX,Victory Road 3F,Land,43
+ONIX,Victory Road 3F,Land,46
+PARAS,Mt Moon 1F,Land,8
+PARAS,Mt Moon B1F,Land,10
+PARAS,Mt Moon B1F,Land,5
+PARAS,Mt Moon B1F,Land,6
+PARAS,Mt Moon B1F,Land,7
+PARAS,Mt Moon B1F,Land,8
+PARAS,Mt Moon B1F,Land,9
+PARAS,Mt Moon B2F,Land,10
+PARAS,Mt Moon B2F,Land,12
+PARAS,Safari Zone East,Land,22
+PARAS,Safari Zone North,Land,23
+PARASECT,Cerulean Cave 1F,Land,49
+PARASECT,Cerulean Cave 1F,Land,58
+PARASECT,Cerulean Cave 2F,Land,52
+PARASECT,Cerulean Cave 2F,Land,61
+PARASECT,Cerulean Cave B1F,Land,55
+PARASECT,Cerulean Cave B1F,Land,64
+PARASECT,Safari Zone Center,Land,30
+PARASECT,Safari Zone East,Land,25
+PERSIAN,Five Island Meadow,Land,47
+PERSIAN,Five Island Meadow,Land,50
+PERSIAN,One Island Kindle Road,Land,37
+PERSIAN,One Island Kindle Road,Land,40
+PERSIAN,One Island Treasure Beach,Land,37
+PERSIAN,One Island Treasure Beach,Land,40
+PERSIAN,Route8,Land,20
+PERSIAN,Route8,Land,21
+PERSIAN,Route8,Land,22
+PERSIAN,Route8,Land,23
+PERSIAN,Route8,Land,24
+PERSIAN,Route8,Land,25
+PERSIAN,Seven Island Sevault Canyon,Land,49
+PERSIAN,Seven Island Sevault Canyon,Land,52
+PERSIAN,Seven Island Sevault Canyon Entrance,Land,47
+PERSIAN,Seven Island Sevault Canyon Entrance,Land,50
+PERSIAN,Six Island Ruin Valley,Land,49
+PERSIAN,Six Island Ruin Valley,Land,52
+PERSIAN,Six Island Water Path,Land,47
+PERSIAN,Six Island Water Path,Land,50
+PERSIAN,Three Island Bond Bridge,Land,37
+PERSIAN,Three Island Bond Bridge,Land,40
+PERSIAN,Two Island Cape Brink,Land,37
+PERSIAN,Two Island Cape Brink,Land,40
+PHANPY,Seven Island Sevault Canyon,Land,15
+PHANPY,Seven Island Sevault Canyon Entrance,Land,10
+PHANPY,Seven Island Sevault Canyon Entrance,Land,15
+PIDGEOTTO,Five Island Meadow,Land,48
+PIDGEOTTO,Five Island Meadow,Land,50
+PIDGEOTTO,Route13,Land,29
+PIDGEOTTO,Route14,Land,29
+PIDGEOTTO,Route15,Land,29
+PIDGEOTTO,Route5,Land,14
+PIDGEOTTO,Route5,Land,15
+PIDGEOTTO,Route5,Land,16
+PIDGEOTTO,Route5,Land,17
+PIDGEOTTO,Three Island Berry Forest,Land,37
+PIDGEOTTO,Three Island Bond Bridge,Land,34
+PIDGEOTTO,Three Island Bond Bridge,Land,37
+PIDGEOTTO,Three Island Bond Bridge,Land,40
+PIDGEY,Five Island Meadow,Land,44
+PIDGEY,Route1,Land,2
+PIDGEY,Route1,Land,3
+PIDGEY,Route1,Land,4
+PIDGEY,Route1,Land,5
+PIDGEY,Route12,Land,23
+PIDGEY,Route12,Land,25
+PIDGEY,Route12,Land,27
+PIDGEY,Route13,Land,25
+PIDGEY,Route13,Land,27
+PIDGEY,Route14,Land,27
+PIDGEY,Route15,Land,25
+PIDGEY,Route15,Land,27
+PIDGEY,Route24,Land,11
+PIDGEY,Route24,Land,13
+PIDGEY,Route25,Land,11
+PIDGEY,Route25,Land,13
+PIDGEY,Route5,Land,13
+PIDGEY,Route5,Land,15
+PIDGEY,Route5,Land,16
+PIDGEY,Route6,Land,13
+PIDGEY,Route6,Land,15
+PIDGEY,Route6,Land,16
+PIDGEY,Route7,Land,19
+PIDGEY,Route7,Land,22
+PIDGEY,Route8,Land,18
+PIDGEY,Route8,Land,20
+PIDGEY,Three Island Berry Forest,Land,32
+PIDGEY,Three Island Bond Bridge,Land,29
+PIDGEY,Three Island Bond Bridge,Land,32
+PIKACHU,Power Plant,Land,22
+PIKACHU,Power Plant,Land,24
+PIKACHU,Power Plant,Land,26
+PIKACHU,Viridian Forest,Land,3
+PIKACHU,Viridian Forest,Land,4
+PIKACHU,Viridian Forest,Land,5
+PIKACHU,Viridian Forest,Land,6
+PINECO,Six Island Altering Cave,Land,19
+PINECO,Six Island Altering Cave,Land,21
+PINECO,Six Island Altering Cave,Land,22
+PINECO,Six Island Altering Cave,Land,23
+PINECO,Six Island Altering Cave,Land,25
+PINECO,Six Island Altering Cave,Land,27
+PINECO,Six Island Altering Cave,Land,29
+PINSIR,Safari Zone Center,Land,23
+PINSIR,Safari Zone East,Land,25
+PINSIR,Safari Zone East,Land,26
+PINSIR,Safari Zone East,Land,28
+PINSIR,Safari Zone East,Land,29
+POLIWAG,Cerulean Cave 1F,Fishing,15-25
+POLIWAG,Cerulean Cave 1F,Fishing,5-15
+POLIWAG,Cerulean Cave B1F,Fishing,15-25
+POLIWAG,Cerulean Cave B1F,Fishing,5-15
+POLIWAG,Four Island,Fishing,15-25
+POLIWAG,Four Island,Fishing,5-15
+POLIWAG,Four Island Icefall Cave Entrance,Fishing,15-25
+POLIWAG,Four Island Icefall Cave Entrance,Fishing,5-15
+POLIWAG,Fuchsia City,Fishing,5-15
+POLIWAG,Route22,Fishing,15-25
+POLIWAG,Route22,Fishing,5-15
+POLIWAG,Route23,Fishing,15-25
+POLIWAG,Route23,Fishing,5-15
+POLIWAG,Route25,Fishing,15-25
+POLIWAG,Route25,Fishing,5-15
+POLIWAG,Route6,Fishing,15-25
+POLIWAG,Route6,Fishing,5-15
+POLIWAG,Safari Zone Center,Fishing,5-15
+POLIWAG,Safari Zone East,Fishing,5-15
+POLIWAG,Safari Zone North,Fishing,5-15
+POLIWAG,Safari Zone West,Fishing,5-15
+POLIWAG,Six Island Ruin Valley,Fishing,15-25
+POLIWAG,Six Island Ruin Valley,Fishing,5-15
+POLIWAG,Three Island Berry Forest,Fishing,5-15
+POLIWAG,Two Island Cape Brink,Fishing,15-25
+POLIWAG,Two Island Cape Brink,Fishing,5-15
+POLIWAG,Viridian City,Fishing,15-25
+POLIWAG,Viridian City,Fishing,5-15
+POLIWHIRL,Cerulean Cave 1F,Fishing,20-30
+POLIWHIRL,Cerulean Cave B1F,Fishing,20-30
+POLIWHIRL,Four Island,Fishing,20-30
+POLIWHIRL,Four Island Icefall Cave Entrance,Fishing,20-30
+POLIWHIRL,Route22,Fishing,20-30
+POLIWHIRL,Route23,Fishing,20-30
+POLIWHIRL,Route25,Fishing,20-30
+POLIWHIRL,Route6,Fishing,20-30
+POLIWHIRL,Six Island Ruin Valley,Fishing,20-30
+POLIWHIRL,Two Island Cape Brink,Fishing,20-30
+POLIWHIRL,Viridian City,Fishing,20-30
+PONYTA,Mt Ember Exterior,Land,30
+PONYTA,Mt Ember Exterior,Land,33
+PONYTA,Mt Ember Exterior,Land,36
+PONYTA,One Island Kindle Road,Land,31
+PONYTA,One Island Kindle Road,Land,34
+PRIMEAPE,Cerulean Cave 1F,Land,52
+PRIMEAPE,Cerulean Cave 1F,Land,61
+PRIMEAPE,Route23,Land,42
+PRIMEAPE,Victory Road 2F,Land,42
+PSYDUCK,Celadon City,Water,10-20
+PSYDUCK,Celadon City,Water,20-30
+PSYDUCK,Celadon City,Water,30-40
+PSYDUCK,Celadon City,Water,5-10
+PSYDUCK,Cerulean Cave 1F,Fishing,15-25
+PSYDUCK,Cerulean Cave 1F,Fishing,25-35
+PSYDUCK,Cerulean Cave 1F,Water,30-40
+PSYDUCK,Cerulean Cave 1F,Water,40-50
+PSYDUCK,Cerulean Cave B1F,Fishing,15-25
+PSYDUCK,Cerulean Cave B1F,Water,40-50
+PSYDUCK,Cerulean Cave B1F,Water,50-60
+PSYDUCK,Cerulean City,Fishing,25-35
+PSYDUCK,Cinnabar Island,Fishing,25-35
+PSYDUCK,Five Island,Fishing,25-35
+PSYDUCK,Five Island Meadow,Fishing,25-35
+PSYDUCK,Five Island Meadow,Land,41
+PSYDUCK,Five Island Memorial Pillar,Fishing,25-35
+PSYDUCK,Five Island Resort Gorgeous,Fishing,25-35
+PSYDUCK,Five Island Water Labyrinth,Fishing,25-35
+PSYDUCK,Four Island,Fishing,15-25
+PSYDUCK,Four Island,Fishing,25-35
+PSYDUCK,Four Island,Water,5-35
+PSYDUCK,Four Island Icefall Cave Back,Fishing,25-35
+PSYDUCK,Four Island Icefall Cave Back,Land,41
+PSYDUCK,Four Island Icefall Cave Entrance,Fishing,15-25
+PSYDUCK,Four Island Icefall Cave Entrance,Fishing,25-35
+PSYDUCK,Four Island Icefall Cave Entrance,Land,41
+PSYDUCK,Four Island Icefall Cave Entrance,Water,5-35
+PSYDUCK,Fuchsia City,Fishing,15-25
+PSYDUCK,Fuchsia City,Fishing,25-35
+PSYDUCK,Fuchsia City,Water,20-25
+PSYDUCK,Fuchsia City,Water,25-30
+PSYDUCK,Fuchsia City,Water,30-35
+PSYDUCK,Fuchsia City,Water,35-40
+PSYDUCK,One Island,Fishing,25-35
+PSYDUCK,One Island Kindle Road,Fishing,25-35
+PSYDUCK,One Island Kindle Road,Land,34
+PSYDUCK,One Island Treasure Beach,Fishing,25-35
+PSYDUCK,One Island Treasure Beach,Land,31
+PSYDUCK,Pallet Town,Fishing,25-35
+PSYDUCK,Route10,Fishing,25-35
+PSYDUCK,Route11,Fishing,25-35
+PSYDUCK,Route12,Fishing,25-35
+PSYDUCK,Route13,Fishing,25-35
+PSYDUCK,Route19,Fishing,25-35
+PSYDUCK,Route20,Fishing,25-35
+PSYDUCK,Route21 North,Fishing,25-35
+PSYDUCK,Route21 South,Fishing,25-35
+PSYDUCK,Route22,Fishing,15-25
+PSYDUCK,Route22,Fishing,25-35
+PSYDUCK,Route22,Water,20-25
+PSYDUCK,Route22,Water,25-30
+PSYDUCK,Route22,Water,30-35
+PSYDUCK,Route22,Water,35-40
+PSYDUCK,Route23,Fishing,15-25
+PSYDUCK,Route23,Fishing,25-35
+PSYDUCK,Route23,Water,20-25
+PSYDUCK,Route23,Water,25-30
+PSYDUCK,Route23,Water,30-35
+PSYDUCK,Route23,Water,35-40
+PSYDUCK,Route24,Fishing,25-35
+PSYDUCK,Route25,Fishing,15-25
+PSYDUCK,Route25,Fishing,25-35
+PSYDUCK,Route25,Water,20-25
+PSYDUCK,Route25,Water,25-30
+PSYDUCK,Route25,Water,30-35
+PSYDUCK,Route25,Water,35-40
+PSYDUCK,Route4,Fishing,25-35
+PSYDUCK,Route6,Fishing,15-25
+PSYDUCK,Route6,Fishing,25-35
+PSYDUCK,Route6,Water,20-25
+PSYDUCK,Route6,Water,25-30
+PSYDUCK,Route6,Water,30-35
+PSYDUCK,Route6,Water,35-40
+PSYDUCK,Safari Zone Center,Fishing,15-35
+PSYDUCK,Safari Zone Center,Water,20-25
+PSYDUCK,Safari Zone Center,Water,25-30
+PSYDUCK,Safari Zone Center,Water,30-35
+PSYDUCK,Safari Zone Center,Water,35-40
+PSYDUCK,Safari Zone East,Fishing,15-35
+PSYDUCK,Safari Zone East,Water,20-25
+PSYDUCK,Safari Zone East,Water,25-30
+PSYDUCK,Safari Zone East,Water,30-35
+PSYDUCK,Safari Zone East,Water,35-40
+PSYDUCK,Safari Zone North,Fishing,15-35
+PSYDUCK,Safari Zone North,Water,20-25
+PSYDUCK,Safari Zone North,Water,25-30
+PSYDUCK,Safari Zone North,Water,30-35
+PSYDUCK,Safari Zone North,Water,35-40
+PSYDUCK,Safari Zone West,Fishing,15-35
+PSYDUCK,Safari Zone West,Water,20-25
+PSYDUCK,Safari Zone West,Water,25-30
+PSYDUCK,Safari Zone West,Water,30-35
+PSYDUCK,Safari Zone West,Water,35-40
+PSYDUCK,Seafoam Islands 1F,Land,26
+PSYDUCK,Seafoam Islands 1F,Land,27
+PSYDUCK,Seafoam Islands 1F,Land,29
+PSYDUCK,Seafoam Islands 1F,Land,31
+PSYDUCK,Seafoam Islands 1F,Land,33
+PSYDUCK,Seafoam Islands B1F,Land,29
+PSYDUCK,Seafoam Islands B1F,Land,31
+PSYDUCK,Seafoam Islands B2F,Land,30
+PSYDUCK,Seafoam Islands B2F,Land,32
+PSYDUCK,Seafoam Islands B3F,Fishing,15-25
+PSYDUCK,Seafoam Islands B3F,Land,30
+PSYDUCK,Seafoam Islands B3F,Land,32
+PSYDUCK,Seafoam Islands B3F,Water,30-40
+PSYDUCK,Seafoam Islands B4F,Fishing,15-25
+PSYDUCK,Seafoam Islands B4F,Land,32
+PSYDUCK,Seafoam Islands B4F,Water,30-40
+PSYDUCK,Seven Island Sevault Canyon Entrance,Land,41
+PSYDUCK,Seven Island Tanoby Ruins,Fishing,25-35
+PSYDUCK,Seven Island Trainer Tower,Fishing,25-35
+PSYDUCK,Six Island Green Path,Fishing,25-35
+PSYDUCK,Six Island Outcast Island,Fishing,25-35
+PSYDUCK,Six Island Ruin Valley,Fishing,15-25
+PSYDUCK,Six Island Ruin Valley,Fishing,25-35
+PSYDUCK,Six Island Ruin Valley,Land,41
+PSYDUCK,Six Island Water Path,Fishing,25-35
+PSYDUCK,Six Island Water Path,Land,41
+PSYDUCK,Ssanne Exterior,Fishing,25-35
+PSYDUCK,Three Island Berry Forest,Fishing,15-25
+PSYDUCK,Three Island Berry Forest,Fishing,25-35
+PSYDUCK,Three Island Berry Forest,Land,31
+PSYDUCK,Three Island Berry Forest,Water,20-35
+PSYDUCK,Three Island Berry Forest,Water,35-40
+PSYDUCK,Three Island Berry Forest,Water,5-20
+PSYDUCK,Three Island Bond Bridge,Fishing,25-35
+PSYDUCK,Three Island Bond Bridge,Land,31
+PSYDUCK,Two Island Cape Brink,Fishing,15-25
+PSYDUCK,Two Island Cape Brink,Fishing,25-35
+PSYDUCK,Two Island Cape Brink,Land,31
+PSYDUCK,Two Island Cape Brink,Water,20-35
+PSYDUCK,Two Island Cape Brink,Water,35-40
+PSYDUCK,Two Island Cape Brink,Water,5-20
+PSYDUCK,Viridian City,Fishing,15-25
+PSYDUCK,Viridian City,Fishing,25-35
+PSYDUCK,Viridian City,Water,20-25
+PSYDUCK,Viridian City,Water,25-30
+PSYDUCK,Viridian City,Water,30-35
+PSYDUCK,Viridian City,Water,35-40
+QWILFISH,Five Island Meadow,Fishing,15-25
+QWILFISH,Five Island Memorial Pillar,Fishing,15-25
+QWILFISH,Five Island Resort Gorgeous,Fishing,15-25
+QWILFISH,Five Island Water Labyrinth,Fishing,15-25
+QWILFISH,Seven Island Tanoby Ruins,Fishing,15-25
+QWILFISH,Seven Island Trainer Tower,Fishing,15-25
+QWILFISH,Six Island Green Path,Fishing,15-25
+QWILFISH,Six Island Outcast Island,Fishing,15-25
+QWILFISH,Six Island Water Path,Fishing,15-25
+RAICHU,Power Plant,Land,37
+RAICHU,Power Plant,Land,38
+RAICHU,Power Plant,Land,40
+RAPIDASH,Mt Ember Exterior,Land,39
+RAPIDASH,Mt Ember Exterior,Land,42
+RAPIDASH,One Island Kindle Road,Land,37
+RAPIDASH,One Island Kindle Road,Land,40
+RATICATE,Pokemon Mansion 1F,Land,32
+RATICATE,Pokemon Mansion 1F,Land,36
+RATICATE,Pokemon Mansion 2F,Land,32
+RATICATE,Pokemon Mansion 2F,Land,36
+RATICATE,Pokemon Mansion 3F,Land,32
+RATICATE,Pokemon Mansion 3F,Land,36
+RATICATE,Pokemon Mansion B1F,Land,34
+RATICATE,Pokemon Mansion B1F,Land,38
+RATICATE,Route11,Land,15
+RATICATE,Route11,Land,16
+RATICATE,Route11,Land,17
+RATICATE,Route11,Land,18
+RATICATE,Route16,Land,23
+RATICATE,Route16,Land,25
+RATICATE,Route17,Land,25
+RATICATE,Route17,Land,27
+RATICATE,Route17,Land,29
+RATICATE,Route18,Land,25
+RATICATE,Route18,Land,29
+RATTATA,Pokemon Mansion 1F,Land,26
+RATTATA,Pokemon Mansion 1F,Land,28
+RATTATA,Pokemon Mansion 2F,Land,26
+RATTATA,Pokemon Mansion 2F,Land,28
+RATTATA,Pokemon Mansion 3F,Land,26
+RATTATA,Pokemon Mansion 3F,Land,28
+RATTATA,Pokemon Mansion B1F,Land,26
+RATTATA,Route1,Land,2
+RATTATA,Route1,Land,3
+RATTATA,Route1,Land,4
+RATTATA,Route16,Land,18
+RATTATA,Route16,Land,20
+RATTATA,Route16,Land,22
+RATTATA,Route17,Land,22
+RATTATA,Route18,Land,22
+RATTATA,Route22,Land,2
+RATTATA,Route22,Land,3
+RATTATA,Route22,Land,4
+RATTATA,Route22,Land,5
+RATTATA,Route4,Land,10
+RATTATA,Route4,Land,12
+RATTATA,Route4,Land,8
+RATTATA,Route9,Land,14
+RATTATA,Route9,Land,16
+RATTATA,Route9,Land,17
+REMORAID,Five Island Meadow,Fishing,15-25
+REMORAID,Five Island Memorial Pillar,Fishing,15-25
+REMORAID,Five Island Resort Gorgeous,Fishing,15-25
+REMORAID,Five Island Water Labyrinth,Fishing,15-25
+REMORAID,Seven Island Tanoby Ruins,Fishing,15-25
+REMORAID,Seven Island Trainer Tower,Fishing,15-25
+REMORAID,Six Island Green Path,Fishing,15-25
+REMORAID,Six Island Outcast Island,Fishing,15-25
+REMORAID,Six Island Water Path,Fishing,15-25
+RHYHORN,Safari Zone Center,Land,25
+RHYHORN,Safari Zone North,Land,26
+SANDSHREW,Route10,Land,11
+SANDSHREW,Route10,Land,13
+SANDSHREW,Route10,Land,15
+SANDSHREW,Route10,Land,17
+SANDSHREW,Route11,Land,12
+SANDSHREW,Route11,Land,14
+SANDSHREW,Route11,Land,15
+SANDSHREW,Route23,Land,32
+SANDSHREW,Route23,Land,34
+SANDSHREW,Route3,Land,5
+SANDSHREW,Route3,Land,7
+SANDSHREW,Route3,Land,8
+SANDSHREW,Route4,Land,10
+SANDSHREW,Route4,Land,12
+SANDSHREW,Route4,Land,6
+SANDSHREW,Route4,Land,8
+SANDSHREW,Route8,Land,17
+SANDSHREW,Route8,Land,19
+SANDSHREW,Route9,Land,11
+SANDSHREW,Route9,Land,13
+SANDSHREW,Route9,Land,15
+SANDSHREW,Route9,Land,17
+SANDSLASH,Route23,Land,44
+SANDSLASH,Victory Road 1F,Land,44
+SANDSLASH,Victory Road 2F,Land,46
+SANDSLASH,Victory Road 3F,Land,44
+SCYTHER,Safari Zone East,Land,25
+SCYTHER,Safari Zone East,Land,27
+SCYTHER,Safari Zone East,Land,28
+SCYTHER,Safari Zone East,Land,30
+SEADRA,Cinnabar Island,Fishing,25-35
+SEADRA,Five Island,Fishing,25-35
+SEADRA,Five Island Meadow,Fishing,25-35
+SEADRA,Five Island Memorial Pillar,Fishing,25-35
+SEADRA,Five Island Resort Gorgeous,Fishing,25-35
+SEADRA,Five Island Water Labyrinth,Fishing,25-35
+SEADRA,Four Island Icefall Cave Back,Fishing,25-35
+SEADRA,One Island,Fishing,25-35
+SEADRA,One Island Kindle Road,Fishing,25-35
+SEADRA,One Island Treasure Beach,Fishing,25-35
+SEADRA,Pallet Town,Fishing,25-35
+SEADRA,Route19,Fishing,25-35
+SEADRA,Route20,Fishing,25-35
+SEADRA,Route21 North,Fishing,25-35
+SEADRA,Route21 South,Fishing,25-35
+SEADRA,Seven Island Tanoby Ruins,Fishing,25-35
+SEADRA,Seven Island Trainer Tower,Fishing,25-35
+SEADRA,Six Island Green Path,Fishing,25-35
+SEADRA,Six Island Outcast Island,Fishing,25-35
+SEADRA,Six Island Water Path,Fishing,25-35
+SEADRA,Three Island Bond Bridge,Fishing,25-35
+SEAKING,Fuchsia City,Fishing,20-30
+SEAKING,Safari Zone Center,Fishing,20-30
+SEAKING,Safari Zone East,Fishing,20-30
+SEAKING,Safari Zone North,Fishing,20-30
+SEAKING,Safari Zone West,Fishing,20-30
+SEAKING,Three Island Berry Forest,Fishing,20-30
+SEEL,Four Island Icefall Cave 1F,Land,45
+SEEL,Four Island Icefall Cave B1F,Land,45
+SEEL,Four Island Icefall Cave Back,Land,43
+SEEL,Four Island Icefall Cave Back,Land,45
+SEEL,Four Island Icefall Cave Back,Land,47
+SEEL,Four Island Icefall Cave Entrance,Land,43
+SEEL,Four Island Icefall Cave Entrance,Land,45
+SEEL,Four Island Icefall Cave Entrance,Land,47
+SEEL,Four Island Icefall Cave Entrance,Water,5-35
+SEEL,Seafoam Islands B1F,Land,28
+SEEL,Seafoam Islands B2F,Land,30
+SEEL,Seafoam Islands B2F,Land,32
+SEEL,Seafoam Islands B3F,Land,30
+SEEL,Seafoam Islands B3F,Land,32
+SEEL,Seafoam Islands B3F,Water,25-35
+SEEL,Seafoam Islands B4F,Land,30
+SEEL,Seafoam Islands B4F,Land,32
+SEEL,Seafoam Islands B4F,Land,34
+SEEL,Seafoam Islands B4F,Water,25-35
+SENTRET,Five Island Meadow,Land,10
+SENTRET,Five Island Meadow,Land,15
+SENTRET,Seven Island Sevault Canyon Entrance,Land,10
+SENTRET,Seven Island Sevault Canyon Entrance,Land,15
+SENTRET,Six Island Water Path,Land,10
+SENTRET,Six Island Water Path,Land,15
+SHELLDER,Cinnabar Island,Fishing,15-25
+SHELLDER,Five Island,Fishing,15-25
+SHELLDER,Four Island Icefall Cave Back,Fishing,15-25
+SHELLDER,One Island,Fishing,15-25
+SHELLDER,Pallet Town,Fishing,15-25
+SHELLDER,Ssanne Exterior,Fishing,15-25
+SHELLDER,Vermilion City,Fishing,10-15
+SHELLDER,Vermilion City,Fishing,15-20
+SHELLDER,Vermilion City,Fishing,20-25
+SHUCKLE,Six Island Altering Cave,Land,18
+SHUCKLE,Six Island Altering Cave,Land,20
+SHUCKLE,Six Island Altering Cave,Land,22
+SHUCKLE,Six Island Altering Cave,Land,24
+SHUCKLE,Six Island Altering Cave,Land,26
+SHUCKLE,Six Island Altering Cave,Land,28
+SKARMORY,Seven Island Sevault Canyon,Land,30
+SLOWBRO,Cerulean Cave 1F,Water,40-50
+SLOWBRO,Cerulean Cave 1F,Water,45-55
+SLOWBRO,Cerulean Cave B1F,Water,50-60
+SLOWBRO,Cerulean Cave B1F,Water,55-65
+SLOWBRO,Cinnabar Island,Fishing,25-35
+SLOWBRO,Seafoam Islands B1F,Land,33
+SLOWBRO,Seafoam Islands B1F,Land,35
+SLOWBRO,Seafoam Islands B2F,Land,32
+SLOWBRO,Seafoam Islands B2F,Land,34
+SLOWBRO,Seafoam Islands B3F,Land,32
+SLOWBRO,Seafoam Islands B3F,Land,34
+SLOWBRO,Seafoam Islands B3F,Water,35-40
+SLOWBRO,Seafoam Islands B4F,Land,32
+SLOWBRO,Seafoam Islands B4F,Land,34
+SLOWBRO,Seafoam Islands B4F,Water,35-40
+SLOWBRO,Three Island Berry Forest,Water,35-40
+SLOWBRO,Two Island Cape Brink,Land,37
+SLOWBRO,Two Island Cape Brink,Land,40
+SLOWBRO,Two Island Cape Brink,Water,35-40
+SLOWPOKE,Celadon City,Water,10-20
+SLOWPOKE,Celadon City,Water,20-30
+SLOWPOKE,Celadon City,Water,30-40
+SLOWPOKE,Celadon City,Water,5-10
+SLOWPOKE,Cerulean Cave 1F,Fishing,15-25
+SLOWPOKE,Cerulean Cave 1F,Fishing,25-35
+SLOWPOKE,Cerulean Cave 1F,Water,30-40
+SLOWPOKE,Cerulean Cave 1F,Water,40-50
+SLOWPOKE,Cerulean Cave B1F,Fishing,15-25
+SLOWPOKE,Cerulean Cave B1F,Water,40-50
+SLOWPOKE,Cerulean Cave B1F,Water,50-60
+SLOWPOKE,Cerulean City,Fishing,25-35
+SLOWPOKE,Cinnabar Island,Fishing,25-35
+SLOWPOKE,Five Island,Fishing,25-35
+SLOWPOKE,Five Island Meadow,Fishing,25-35
+SLOWPOKE,Five Island Meadow,Land,41
+SLOWPOKE,Five Island Memorial Pillar,Fishing,25-35
+SLOWPOKE,Five Island Resort Gorgeous,Fishing,25-35
+SLOWPOKE,Five Island Water Labyrinth,Fishing,25-35
+SLOWPOKE,Four Island,Fishing,15-25
+SLOWPOKE,Four Island,Fishing,25-35
+SLOWPOKE,Four Island,Water,5-35
+SLOWPOKE,Four Island Icefall Cave Back,Fishing,25-35
+SLOWPOKE,Four Island Icefall Cave Back,Land,41
+SLOWPOKE,Four Island Icefall Cave Entrance,Fishing,15-25
+SLOWPOKE,Four Island Icefall Cave Entrance,Fishing,25-35
+SLOWPOKE,Four Island Icefall Cave Entrance,Land,41
+SLOWPOKE,Four Island Icefall Cave Entrance,Water,5-35
+SLOWPOKE,Fuchsia City,Fishing,15-25
+SLOWPOKE,Fuchsia City,Fishing,25-35
+SLOWPOKE,Fuchsia City,Water,20-25
+SLOWPOKE,Fuchsia City,Water,25-30
+SLOWPOKE,Fuchsia City,Water,30-35
+SLOWPOKE,Fuchsia City,Water,35-40
+SLOWPOKE,One Island,Fishing,25-35
+SLOWPOKE,One Island Kindle Road,Fishing,25-35
+SLOWPOKE,One Island Kindle Road,Land,34
+SLOWPOKE,One Island Treasure Beach,Fishing,25-35
+SLOWPOKE,One Island Treasure Beach,Land,31
+SLOWPOKE,Pallet Town,Fishing,25-35
+SLOWPOKE,Route10,Fishing,25-35
+SLOWPOKE,Route11,Fishing,25-35
+SLOWPOKE,Route12,Fishing,25-35
+SLOWPOKE,Route13,Fishing,25-35
+SLOWPOKE,Route19,Fishing,25-35
+SLOWPOKE,Route20,Fishing,25-35
+SLOWPOKE,Route21 North,Fishing,25-35
+SLOWPOKE,Route21 South,Fishing,25-35
+SLOWPOKE,Route22,Fishing,15-25
+SLOWPOKE,Route22,Fishing,25-35
+SLOWPOKE,Route22,Water,20-25
+SLOWPOKE,Route22,Water,25-30
+SLOWPOKE,Route22,Water,30-35
+SLOWPOKE,Route22,Water,35-40
+SLOWPOKE,Route23,Fishing,15-25
+SLOWPOKE,Route23,Fishing,25-35
+SLOWPOKE,Route23,Water,20-25
+SLOWPOKE,Route23,Water,25-30
+SLOWPOKE,Route23,Water,30-35
+SLOWPOKE,Route23,Water,35-40
+SLOWPOKE,Route24,Fishing,25-35
+SLOWPOKE,Route25,Fishing,15-25
+SLOWPOKE,Route25,Fishing,25-35
+SLOWPOKE,Route25,Water,20-25
+SLOWPOKE,Route25,Water,25-30
+SLOWPOKE,Route25,Water,30-35
+SLOWPOKE,Route25,Water,35-40
+SLOWPOKE,Route4,Fishing,25-35
+SLOWPOKE,Route6,Fishing,15-25
+SLOWPOKE,Route6,Fishing,25-35
+SLOWPOKE,Route6,Water,20-25
+SLOWPOKE,Route6,Water,25-30
+SLOWPOKE,Route6,Water,30-35
+SLOWPOKE,Route6,Water,35-40
+SLOWPOKE,Safari Zone Center,Fishing,15-35
+SLOWPOKE,Safari Zone Center,Water,20-25
+SLOWPOKE,Safari Zone Center,Water,25-30
+SLOWPOKE,Safari Zone Center,Water,30-35
+SLOWPOKE,Safari Zone Center,Water,35-40
+SLOWPOKE,Safari Zone East,Fishing,15-35
+SLOWPOKE,Safari Zone East,Water,20-25
+SLOWPOKE,Safari Zone East,Water,25-30
+SLOWPOKE,Safari Zone East,Water,30-35
+SLOWPOKE,Safari Zone East,Water,35-40
+SLOWPOKE,Safari Zone North,Fishing,15-35
+SLOWPOKE,Safari Zone North,Water,20-25
+SLOWPOKE,Safari Zone North,Water,25-30
+SLOWPOKE,Safari Zone North,Water,30-35
+SLOWPOKE,Safari Zone North,Water,35-40
+SLOWPOKE,Safari Zone West,Fishing,15-35
+SLOWPOKE,Safari Zone West,Water,20-25
+SLOWPOKE,Safari Zone West,Water,25-30
+SLOWPOKE,Safari Zone West,Water,30-35
+SLOWPOKE,Safari Zone West,Water,35-40
+SLOWPOKE,Seafoam Islands 1F,Land,26
+SLOWPOKE,Seafoam Islands 1F,Land,27
+SLOWPOKE,Seafoam Islands 1F,Land,29
+SLOWPOKE,Seafoam Islands 1F,Land,31
+SLOWPOKE,Seafoam Islands 1F,Land,33
+SLOWPOKE,Seafoam Islands B1F,Land,29
+SLOWPOKE,Seafoam Islands B1F,Land,31
+SLOWPOKE,Seafoam Islands B2F,Land,30
+SLOWPOKE,Seafoam Islands B2F,Land,32
+SLOWPOKE,Seafoam Islands B3F,Fishing,15-25
+SLOWPOKE,Seafoam Islands B3F,Land,30
+SLOWPOKE,Seafoam Islands B3F,Land,32
+SLOWPOKE,Seafoam Islands B3F,Water,30-40
+SLOWPOKE,Seafoam Islands B4F,Fishing,15-25
+SLOWPOKE,Seafoam Islands B4F,Land,32
+SLOWPOKE,Seafoam Islands B4F,Water,30-40
+SLOWPOKE,Seven Island Sevault Canyon Entrance,Land,41
+SLOWPOKE,Seven Island Tanoby Ruins,Fishing,25-35
+SLOWPOKE,Seven Island Trainer Tower,Fishing,25-35
+SLOWPOKE,Six Island Green Path,Fishing,25-35
+SLOWPOKE,Six Island Outcast Island,Fishing,25-35
+SLOWPOKE,Six Island Ruin Valley,Fishing,15-25
+SLOWPOKE,Six Island Ruin Valley,Fishing,25-35
+SLOWPOKE,Six Island Ruin Valley,Land,41
+SLOWPOKE,Six Island Water Path,Fishing,25-35
+SLOWPOKE,Six Island Water Path,Land,41
+SLOWPOKE,Ssanne Exterior,Fishing,25-35
+SLOWPOKE,Three Island Berry Forest,Fishing,15-25
+SLOWPOKE,Three Island Berry Forest,Fishing,25-35
+SLOWPOKE,Three Island Berry Forest,Land,31
+SLOWPOKE,Three Island Berry Forest,Water,20-35
+SLOWPOKE,Three Island Berry Forest,Water,35-40
+SLOWPOKE,Three Island Berry Forest,Water,5-20
+SLOWPOKE,Three Island Bond Bridge,Fishing,25-35
+SLOWPOKE,Three Island Bond Bridge,Land,31
+SLOWPOKE,Two Island Cape Brink,Fishing,15-25
+SLOWPOKE,Two Island Cape Brink,Fishing,25-35
+SLOWPOKE,Two Island Cape Brink,Land,31
+SLOWPOKE,Two Island Cape Brink,Water,20-35
+SLOWPOKE,Two Island Cape Brink,Water,35-40
+SLOWPOKE,Two Island Cape Brink,Water,5-20
+SLOWPOKE,Vermilion City,Fishing,25-35
+SLOWPOKE,Viridian City,Fishing,15-25
+SLOWPOKE,Viridian City,Fishing,25-35
+SLOWPOKE,Viridian City,Water,20-25
+SLOWPOKE,Viridian City,Water,25-30
+SLOWPOKE,Viridian City,Water,30-35
+SLOWPOKE,Viridian City,Water,35-40
+SLUGMA,Mt Ember Ruby Path B1F,Land,24
+SLUGMA,Mt Ember Ruby Path B1F,Land,26
+SLUGMA,Mt Ember Ruby Path B1F,Land,28
+SLUGMA,Mt Ember Ruby Path B1F,Land,30
+SLUGMA,Mt Ember Ruby Path B1F Stairs,Land,22
+SLUGMA,Mt Ember Ruby Path B1F Stairs,Land,24
+SLUGMA,Mt Ember Ruby Path B1F Stairs,Land,26
+SLUGMA,Mt Ember Ruby Path B1F Stairs,Land,28
+SLUGMA,Mt Ember Ruby Path B1F Stairs,Land,30
+SLUGMA,Mt Ember Ruby Path B1F Stairs,Land,32
+SLUGMA,Mt Ember Ruby Path B2F,Land,22
+SLUGMA,Mt Ember Ruby Path B2F,Land,24
+SLUGMA,Mt Ember Ruby Path B2F,Land,26
+SLUGMA,Mt Ember Ruby Path B2F,Land,28
+SLUGMA,Mt Ember Ruby Path B2F,Land,30
+SLUGMA,Mt Ember Ruby Path B2F,Land,32
+SLUGMA,Mt Ember Ruby Path B2F Stairs,Land,24
+SLUGMA,Mt Ember Ruby Path B2F Stairs,Land,26
+SLUGMA,Mt Ember Ruby Path B2F Stairs,Land,28
+SLUGMA,Mt Ember Ruby Path B2F Stairs,Land,30
+SLUGMA,Mt Ember Ruby Path B3F,Land,18
+SLUGMA,Mt Ember Ruby Path B3F,Land,20
+SLUGMA,Mt Ember Ruby Path B3F,Land,22
+SLUGMA,Mt Ember Ruby Path B3F,Land,24
+SLUGMA,Mt Ember Ruby Path B3F,Land,26
+SLUGMA,Mt Ember Ruby Path B3F,Land,28
+SLUGMA,Mt Ember Ruby Path B3F,Land,30
+SLUGMA,Mt Ember Ruby Path B3F,Land,32
+SLUGMA,Mt Ember Ruby Path B3F,Land,34
+SLUGMA,Mt Ember Ruby Path B3F,Land,36
+SLUGMA,Mt Ember Ruby Path B3F,Rock Smash,15-25
+SLUGMA,Mt Ember Ruby Path B3F,Rock Smash,25-35
+SMEARGLE,Six Island Altering Cave,Land,18
+SMEARGLE,Six Island Altering Cave,Land,20
+SMEARGLE,Six Island Altering Cave,Land,22
+SMEARGLE,Six Island Altering Cave,Land,24
+SMEARGLE,Six Island Altering Cave,Land,26
+SMEARGLE,Six Island Altering Cave,Land,28
+SNEASEL,Four Island Icefall Cave 1F,Land,30
+SNEASEL,Four Island Icefall Cave B1F,Land,30
+SPEAROW,Mt Ember Exterior,Land,30
+SPEAROW,Mt Ember Exterior,Land,32
+SPEAROW,One Island Kindle Road,Land,30
+SPEAROW,One Island Kindle Road,Land,32
+SPEAROW,One Island Treasure Beach,Land,31
+SPEAROW,One Island Treasure Beach,Land,32
+SPEAROW,Route10,Land,13
+SPEAROW,Route10,Land,16
+SPEAROW,Route10,Land,17
+SPEAROW,Route11,Land,13
+SPEAROW,Route11,Land,15
+SPEAROW,Route11,Land,17
+SPEAROW,Route16,Land,20
+SPEAROW,Route16,Land,22
+SPEAROW,Route17,Land,20
+SPEAROW,Route17,Land,22
+SPEAROW,Route18,Land,20
+SPEAROW,Route18,Land,22
+SPEAROW,Route22,Land,3
+SPEAROW,Route22,Land,5
+SPEAROW,Route23,Land,32
+SPEAROW,Route23,Land,34
+SPEAROW,Route3,Land,6
+SPEAROW,Route3,Land,7
+SPEAROW,Route3,Land,8
+SPEAROW,Route4,Land,10
+SPEAROW,Route4,Land,12
+SPEAROW,Route4,Land,8
+SPEAROW,Route9,Land,13
+SPEAROW,Route9,Land,16
+SPEAROW,Route9,Land,17
+SPEAROW,Seven Island Sevault Canyon Entrance,Land,44
+SPEAROW,Six Island Ruin Valley,Land,44
+SPEAROW,Six Island Water Path,Land,44
+SPEAROW,Two Island Cape Brink,Land,31
+SPINARAK,Six Island Pattern Bush,Land,14
+SPINARAK,Six Island Pattern Bush,Land,9
+SQUIRTLE,Safari Zone West,Land,25
+SQUIRTLE,Safari Zone West,Land,26
+SQUIRTLE,Safari Zone West,Land,27
+SQUIRTLE,Safari Zone West,Land,28
+SQUIRTLE,Safari Zone West,Land,29
+SQUIRTLE,Safari Zone West,Land,30
+STANTLER,Six Island Altering Cave,Land,18
+STANTLER,Six Island Altering Cave,Land,20
+STANTLER,Six Island Altering Cave,Land,22
+STANTLER,Six Island Altering Cave,Land,24
+STANTLER,Six Island Altering Cave,Land,26
+STANTLER,Six Island Altering Cave,Land,28
+STARYU,Cinnabar Island,Fishing,15-25
+STARYU,Five Island,Fishing,15-25
+STARYU,Four Island Icefall Cave Back,Fishing,15-25
+STARYU,One Island,Fishing,15-25
+STARYU,Pallet Town,Fishing,15-25
+STARYU,Ssanne Exterior,Fishing,15-25
+STARYU,Vermilion City,Fishing,15-25
+SWINUB,Four Island Icefall Cave 1F,Land,23
+SWINUB,Four Island Icefall Cave 1F,Land,25
+SWINUB,Four Island Icefall Cave 1F,Land,27
+SWINUB,Four Island Icefall Cave 1F,Land,29
+SWINUB,Four Island Icefall Cave 1F,Land,31
+SWINUB,Four Island Icefall Cave B1F,Land,23
+SWINUB,Four Island Icefall Cave B1F,Land,25
+SWINUB,Four Island Icefall Cave B1F,Land,27
+SWINUB,Four Island Icefall Cave B1F,Land,29
+SWINUB,Four Island Icefall Cave B1F,Land,31
+TANGELA,One Island Treasure Beach,Land,33
+TANGELA,One Island Treasure Beach,Land,35
+TANGELA,Route21 North,Land,17
+TANGELA,Route21 North,Land,18
+TANGELA,Route21 North,Land,19
+TANGELA,Route21 North,Land,20
+TANGELA,Route21 North,Land,21
+TANGELA,Route21 North,Land,22
+TANGELA,Route21 North,Land,23
+TANGELA,Route21 North,Land,24
+TANGELA,Route21 North,Land,25
+TANGELA,Route21 North,Land,26
+TANGELA,Route21 North,Land,27
+TANGELA,Route21 North,Land,28
+TANGELA,Route21 South,Land,17
+TANGELA,Route21 South,Land,18
+TANGELA,Route21 South,Land,19
+TANGELA,Route21 South,Land,20
+TANGELA,Route21 South,Land,21
+TANGELA,Route21 South,Land,22
+TANGELA,Route21 South,Land,23
+TANGELA,Route21 South,Land,24
+TANGELA,Route21 South,Land,25
+TANGELA,Route21 South,Land,26
+TANGELA,Route21 South,Land,27
+TANGELA,Route21 South,Land,28
+TAUROS,Safari Zone Center,Land,26
+TAUROS,Safari Zone Center,Land,27
+TAUROS,Safari Zone Center,Land,29
+TAUROS,Safari Zone Center,Land,30
+TAUROS,Safari Zone North,Land,28
+TAUROS,Safari Zone West,Land,25
+TEDDIURSA,Six Island Altering Cave,Land,18
+TEDDIURSA,Six Island Altering Cave,Land,20
+TEDDIURSA,Six Island Altering Cave,Land,22
+TEDDIURSA,Six Island Altering Cave,Land,24
+TEDDIURSA,Six Island Altering Cave,Land,26
+TEDDIURSA,Six Island Altering Cave,Land,28
+TENTACOOL,Cerulean City,Water,10-20
+TENTACOOL,Cerulean City,Water,20-30
+TENTACOOL,Cerulean City,Water,30-35
+TENTACOOL,Cerulean City,Water,35-40
+TENTACOOL,Cerulean City,Water,5-10
+TENTACOOL,Cinnabar Island,Water,10-20
+TENTACOOL,Cinnabar Island,Water,20-30
+TENTACOOL,Cinnabar Island,Water,30-35
+TENTACOOL,Cinnabar Island,Water,35-40
+TENTACOOL,Cinnabar Island,Water,5-10
+TENTACOOL,Five Island,Water,35-40
+TENTACOOL,Five Island,Water,5-35
+TENTACOOL,Five Island Meadow,Water,35-40
+TENTACOOL,Five Island Meadow,Water,5-35
+TENTACOOL,Five Island Memorial Pillar,Water,35-40
+TENTACOOL,Five Island Memorial Pillar,Water,5-35
+TENTACOOL,Five Island Resort Gorgeous,Water,35-40
+TENTACOOL,Five Island Resort Gorgeous,Water,5-35
+TENTACOOL,Five Island Water Labyrinth,Water,35-40
+TENTACOOL,Five Island Water Labyrinth,Water,5-20
+TENTACOOL,Five Island Water Labyrinth,Water,5-35
+TENTACOOL,Four Island Icefall Cave Back,Water,20-35
+TENTACOOL,Four Island Icefall Cave Back,Water,35-45
+TENTACOOL,Four Island Icefall Cave Back,Water,5-20
+TENTACOOL,One Island,Water,20-35
+TENTACOOL,One Island,Water,35-40
+TENTACOOL,One Island,Water,5-20
+TENTACOOL,One Island Kindle Road,Water,20-35
+TENTACOOL,One Island Kindle Road,Water,35-40
+TENTACOOL,One Island Kindle Road,Water,5-20
+TENTACOOL,One Island Treasure Beach,Water,20-35
+TENTACOOL,One Island Treasure Beach,Water,35-40
+TENTACOOL,One Island Treasure Beach,Water,5-20
+TENTACOOL,Pallet Town,Water,10-20
+TENTACOOL,Pallet Town,Water,20-30
+TENTACOOL,Pallet Town,Water,30-35
+TENTACOOL,Pallet Town,Water,35-40
+TENTACOOL,Pallet Town,Water,5-10
+TENTACOOL,Route10,Water,10-20
+TENTACOOL,Route10,Water,20-30
+TENTACOOL,Route10,Water,30-35
+TENTACOOL,Route10,Water,35-40
+TENTACOOL,Route10,Water,5-10
+TENTACOOL,Route11,Water,10-20
+TENTACOOL,Route11,Water,20-30
+TENTACOOL,Route11,Water,30-35
+TENTACOOL,Route11,Water,35-40
+TENTACOOL,Route11,Water,5-10
+TENTACOOL,Route12,Water,10-20
+TENTACOOL,Route12,Water,20-30
+TENTACOOL,Route12,Water,30-35
+TENTACOOL,Route12,Water,35-40
+TENTACOOL,Route12,Water,5-10
+TENTACOOL,Route13,Water,10-20
+TENTACOOL,Route13,Water,20-30
+TENTACOOL,Route13,Water,30-35
+TENTACOOL,Route13,Water,35-40
+TENTACOOL,Route13,Water,5-10
+TENTACOOL,Route19,Water,10-20
+TENTACOOL,Route19,Water,20-30
+TENTACOOL,Route19,Water,30-35
+TENTACOOL,Route19,Water,35-40
+TENTACOOL,Route19,Water,5-10
+TENTACOOL,Route20,Water,10-20
+TENTACOOL,Route20,Water,20-30
+TENTACOOL,Route20,Water,30-35
+TENTACOOL,Route20,Water,35-40
+TENTACOOL,Route20,Water,5-10
+TENTACOOL,Route21 North,Water,10-20
+TENTACOOL,Route21 North,Water,20-30
+TENTACOOL,Route21 North,Water,30-35
+TENTACOOL,Route21 North,Water,35-40
+TENTACOOL,Route21 North,Water,5-10
+TENTACOOL,Route21 South,Water,10-20
+TENTACOOL,Route21 South,Water,20-30
+TENTACOOL,Route21 South,Water,30-35
+TENTACOOL,Route21 South,Water,35-40
+TENTACOOL,Route21 South,Water,5-10
+TENTACOOL,Route24,Water,10-20
+TENTACOOL,Route24,Water,20-30
+TENTACOOL,Route24,Water,30-35
+TENTACOOL,Route24,Water,35-40
+TENTACOOL,Route24,Water,5-10
+TENTACOOL,Route4,Water,10-20
+TENTACOOL,Route4,Water,20-30
+TENTACOOL,Route4,Water,30-35
+TENTACOOL,Route4,Water,35-40
+TENTACOOL,Route4,Water,5-10
+TENTACOOL,Seven Island Tanoby Ruins,Water,20-35
+TENTACOOL,Seven Island Tanoby Ruins,Water,35-40
+TENTACOOL,Seven Island Tanoby Ruins,Water,5-20
+TENTACOOL,Seven Island Trainer Tower,Water,20-35
+TENTACOOL,Seven Island Trainer Tower,Water,35-40
+TENTACOOL,Seven Island Trainer Tower,Water,5-20
+TENTACOOL,Six Island Green Path,Water,20-35
+TENTACOOL,Six Island Green Path,Water,35-40
+TENTACOOL,Six Island Green Path,Water,5-20
+TENTACOOL,Six Island Outcast Island,Water,20-35
+TENTACOOL,Six Island Outcast Island,Water,35-40
+TENTACOOL,Six Island Outcast Island,Water,5-20
+TENTACOOL,Six Island Water Path,Water,20-35
+TENTACOOL,Six Island Water Path,Water,35-40
+TENTACOOL,Six Island Water Path,Water,5-20
+TENTACOOL,Ssanne Exterior,Water,10-20
+TENTACOOL,Ssanne Exterior,Water,20-30
+TENTACOOL,Ssanne Exterior,Water,30-35
+TENTACOOL,Ssanne Exterior,Water,35-40
+TENTACOOL,Ssanne Exterior,Water,5-10
+TENTACOOL,Three Island Bond Bridge,Water,20-35
+TENTACOOL,Three Island Bond Bridge,Water,35-40
+TENTACOOL,Three Island Bond Bridge,Water,5-20
+TENTACOOL,Vermilion City,Fishing,10-15
+TENTACOOL,Vermilion City,Fishing,15-20
+TENTACOOL,Vermilion City,Fishing,20-25
+TENTACOOL,Vermilion City,Fishing,25-30
+TENTACOOL,Vermilion City,Water,10-20
+TENTACOOL,Vermilion City,Water,20-30
+TENTACOOL,Vermilion City,Water,30-35
+TENTACOOL,Vermilion City,Water,35-40
+TENTACOOL,Vermilion City,Water,5-10
+TENTACRUEL,Five Island,Water,35-40
+TENTACRUEL,Five Island Meadow,Water,35-40
+TENTACRUEL,Five Island Memorial Pillar,Water,35-40
+TENTACRUEL,Five Island Resort Gorgeous,Water,35-40
+TENTACRUEL,Five Island Water Labyrinth,Water,35-40
+TENTACRUEL,Four Island Icefall Cave Back,Water,35-45
+TENTACRUEL,One Island,Water,35-40
+TENTACRUEL,One Island Kindle Road,Water,35-40
+TENTACRUEL,One Island Treasure Beach,Water,35-40
+TENTACRUEL,Seven Island Tanoby Ruins,Water,35-40
+TENTACRUEL,Seven Island Trainer Tower,Water,35-40
+TENTACRUEL,Six Island Green Path,Water,35-40
+TENTACRUEL,Six Island Outcast Island,Water,35-40
+TENTACRUEL,Six Island Water Path,Water,35-40
+TENTACRUEL,Three Island Bond Bridge,Water,35-40
+UNOWN,Seven Island Tanoby Ruins Dilford Chamber,Land,25
+UNOWN,Seven Island Tanoby Ruins Liptoo Chamber,Land,25
+UNOWN,Seven Island Tanoby Ruins Monean Chamber,Land,25
+UNOWN,Seven Island Tanoby Ruins Rixy Chamber,Land,25
+UNOWN,Seven Island Tanoby Ruins Scufib Chamber,Land,25
+UNOWN,Seven Island Tanoby Ruins Viapois Chamber,Land,25
+UNOWN,Seven Island Tanoby Ruins Weepth Chamber,Land,25
+VENOMOTH,Safari Zone North,Land,32
+VENOMOTH,Safari Zone West,Land,32
+VENOMOTH,Three Island Berry Forest,Land,37
+VENOMOTH,Three Island Berry Forest,Land,40
+VENONAT,Route12,Land,24
+VENONAT,Route12,Land,26
+VENONAT,Route13,Land,24
+VENONAT,Route13,Land,26
+VENONAT,Route14,Land,24
+VENONAT,Route14,Land,26
+VENONAT,Route15,Land,24
+VENONAT,Route15,Land,26
+VENONAT,Safari Zone Center,Land,22
+VENONAT,Safari Zone West,Land,23
+VENONAT,Three Island Berry Forest,Land,34
+VENONAT,Three Island Bond Bridge,Land,34
+VOLTORB,Power Plant,Land,22
+VOLTORB,Power Plant,Land,25
+VOLTORB,Route10,Land,14
+VOLTORB,Route10,Land,16
+VOLTORB,Route10,Land,17
+VULPIX,Pokemon Mansion 1F,Land,30
+VULPIX,Pokemon Mansion 1F,Land,32
+VULPIX,Pokemon Mansion 2F,Land,30
+VULPIX,Pokemon Mansion 2F,Land,32
+VULPIX,Pokemon Mansion 3F,Land,30
+VULPIX,Pokemon Mansion 3F,Land,32
+VULPIX,Pokemon Mansion B1F,Land,30
+VULPIX,Pokemon Mansion B1F,Land,32
+VULPIX,Route7,Land,18
+VULPIX,Route7,Land,19
+VULPIX,Route7,Land,20
+VULPIX,Route7,Land,21
+VULPIX,Route7,Land,22
+VULPIX,Route7,Land,23
+VULPIX,Route8,Land,15
+VULPIX,Route8,Land,16
+VULPIX,Route8,Land,17
+VULPIX,Route8,Land,18
+WEEDLE,Route2,Land,2
+WEEDLE,Route2,Land,3
+WEEDLE,Route2,Land,4
+WEEDLE,Route2,Land,5
+WEEDLE,Route24,Land,7
+WEEDLE,Route25,Land,8
+WEEDLE,Six Island Pattern Bush,Land,6
+WEEPINBELL,Route12,Land,28
+WEEPINBELL,Route12,Land,30
+WEEPINBELL,Route13,Land,28
+WEEPINBELL,Route13,Land,30
+WEEPINBELL,Route14,Land,30
+WEEPINBELL,Route15,Land,28
+WEEPINBELL,Route15,Land,30
+WEEPINBELL,Six Island Water Path,Land,48
+WEEPINBELL,Three Island Berry Forest,Land,35
+WEEPINBELL,Three Island Bond Bridge,Land,36
+WEEPINBELL,Two Island Cape Brink,Land,36
+WEEPINBELL,Two Island Cape Brink,Land,38
+WEEZING,Pokemon Mansion 1F,Land,32
+WEEZING,Pokemon Mansion 2F,Land,32
+WEEZING,Pokemon Mansion 3F,Land,32
+WEEZING,Pokemon Mansion B1F,Land,34
+WOBBUFFET,Cerulean Cave 1F,Land,55
+WOBBUFFET,Cerulean Cave 2F,Land,58
+WOBBUFFET,Cerulean Cave B1F,Land,61
+WOBBUFFET,Six Island Ruin Valley,Land,25
+WOOPER,Four Island,Water,15-25
+WOOPER,Four Island,Water,5-15
+WOOPER,Four Island Icefall Cave Entrance,Water,5-15
+WOOPER,Six Island Ruin Valley,Land,15
+WOOPER,Six Island Ruin Valley,Water,10-20
+WOOPER,Six Island Ruin Valley,Water,15-25
+WOOPER,Six Island Ruin Valley,Water,20-25
+WOOPER,Six Island Ruin Valley,Water,5-20
+YANMA,Six Island Ruin Valley,Land,18
+ZAPDOS,Power Plant,Land,40
+ZUBAT,Five Island Lost Cave Room1,Land,37
+ZUBAT,Five Island Lost Cave Room10,Land,37
+ZUBAT,Five Island Lost Cave Room11,Land,37
+ZUBAT,Five Island Lost Cave Room12,Land,37
+ZUBAT,Five Island Lost Cave Room13,Land,37
+ZUBAT,Five Island Lost Cave Room14,Land,37
+ZUBAT,Five Island Lost Cave Room2,Land,37
+ZUBAT,Five Island Lost Cave Room3,Land,37
+ZUBAT,Five Island Lost Cave Room4,Land,37
+ZUBAT,Five Island Lost Cave Room5,Land,37
+ZUBAT,Five Island Lost Cave Room6,Land,37
+ZUBAT,Five Island Lost Cave Room7,Land,37
+ZUBAT,Five Island Lost Cave Room8,Land,37
+ZUBAT,Five Island Lost Cave Room9,Land,37
+ZUBAT,Four Island Icefall Cave 1F,Land,40
+ZUBAT,Four Island Icefall Cave B1F,Land,40
+ZUBAT,Four Island Icefall Cave Back,Land,40
+ZUBAT,Four Island Icefall Cave Entrance,Land,40
+ZUBAT,Mt Moon 1F,Land,10
+ZUBAT,Mt Moon 1F,Land,7
+ZUBAT,Mt Moon 1F,Land,8
+ZUBAT,Mt Moon 1F,Land,9
+ZUBAT,Mt Moon B2F,Land,10
+ZUBAT,Mt Moon B2F,Land,11
+ZUBAT,Mt Moon B2F,Land,8
+ZUBAT,Mt Moon B2F,Land,9
+ZUBAT,Rock Tunnel 1F,Land,15
+ZUBAT,Rock Tunnel 1F,Land,16
+ZUBAT,Rock Tunnel B1F,Land,15
+ZUBAT,Rock Tunnel B1F,Land,16
+ZUBAT,Seafoam Islands 1F,Land,22
+ZUBAT,Seafoam Islands 1F,Land,24
+ZUBAT,Seafoam Islands 1F,Land,26
+ZUBAT,Seafoam Islands B1F,Land,22
+ZUBAT,Seafoam Islands B1F,Land,24
+ZUBAT,Seafoam Islands B1F,Land,26
+ZUBAT,Seafoam Islands B2F,Land,22
+ZUBAT,Seafoam Islands B2F,Land,24
+ZUBAT,Seafoam Islands B3F,Land,24
+ZUBAT,Six Island Altering Cave,Land,10
+ZUBAT,Six Island Altering Cave,Land,12
+ZUBAT,Six Island Altering Cave,Land,14
+ZUBAT,Six Island Altering Cave,Land,16
+ZUBAT,Six Island Altering Cave,Land,6
+ZUBAT,Six Island Altering Cave,Land,8
+ZUBAT,Victory Road 1F,Land,32
+ZUBAT,Victory Road 2F,Land,34
+ZUBAT,Victory Road 3F,Land,32
