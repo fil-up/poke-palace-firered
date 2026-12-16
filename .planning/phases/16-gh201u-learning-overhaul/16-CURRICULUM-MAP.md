@@ -172,7 +172,9 @@ One row per question (options inline, not one row per option like the GH 101 she
 
 ## 7. Open items / risks
 
-- **Missing readings:** GH201-407-26 (PDR supplement) and GH201-408-26 (gene therapy, US vs Europe) aren't in the folder. Both are new for Nov 2026. Section 3 PDR content will follow the 2007 paper until SN407 is in hand, and SN407 overrides it where they differ.
+- **Missing readings (confirmed by Phil 2026-12-16):**
+  - *GH201-407-26: Supplement to PDR Paper.* It's an SOA study note (purchase only). The base 2007 AAA PDR paper is already in the folder (PDR07). Section 3 PDR questions are written from the 2007 paper and tagged `Source=PDR07` + `Verify=SN407`. Once the supplement is in hand, re-check those rows, and the supplement wins wherever the two conflict (per the Strategy Guide).
+  - *GH201-408-26: A Tale of Two Systems: How Regulatory and Market Structures Make US Gene Therapies Pricier than Europe's.* Section 6 (Regulation, LO 3b). Its lessons and questions are held as a placeholder until the text is available. No free copy was found online.
 - **Health Reserves scan** (SN100) ends mid-sentence at printed p.74 (from the Study Map Issues tab).
 - **MC ≠ written exam.** Exam_Answer lines and the gym's multi-part scenarios are the mitigation. The game can't grade written prose, and that's fine for a study tool.
 - **Screen budget:** 240×160 at 16 colors. One idea per card. Tables max ~5 rows × 4 cols per image.
