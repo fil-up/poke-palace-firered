@@ -62,20 +62,7 @@ cd agbcc
 
 ## CI/CD & Automation
 
-### GitHub Actions: AI PR Review
-
-| Aspect | Details |
-|--------|---------|
-| **Workflow** | `.github/workflows/ai-pr-review.yml` |
-| **Trigger** | Pull request (opened, reopened, synchronize, ready_for_review) |
-| **Action** | `erans/autoagent-action@v1` |
-| **Config** | `.autoagent/config.yml` |
-
-**Required Secrets:**
-- `GITHUB_TOKEN` - Automatic, for PR comments
-- `OPENAI_API_KEY` - For AI review generation
-
-**Purpose:** Automated code review on pull requests using OpenAI
+None. The AI PR review workflow was removed in December 2026 because its action could no longer be resolved.
 
 ## Data Sources (Build-Time)
 
