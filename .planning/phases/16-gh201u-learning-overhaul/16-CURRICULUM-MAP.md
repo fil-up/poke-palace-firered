@@ -199,9 +199,7 @@ One row per question (options inline, not one row per option like the GH 101 she
 
 ## 7. Open items / risks
 
-- **Missing readings (confirmed by Phil 2026-12-16):**
-  - *GH201-407-26: Supplement to PDR Paper.* It's an SOA study note (purchase only). The base 2007 AAA PDR paper is already in the folder (PDR07). Section 3 PDR questions are written from the 2007 paper and tagged `Source=PDR07` + `Verify=SN407`. Once the supplement is in hand, re-check those rows, and the supplement wins wherever the two conflict (per the Strategy Guide).
-  - *GH201-408-26: A Tale of Two Systems: How Regulatory and Market Structures Make US Gene Therapies Pricier than Europe's.* Section 6 (Sabrina, Regulation, LO 3b). Its lessons and questions are held as a placeholder until the text is available. No free copy was found online.
+- **Missing readings:** GH201-407-26 (PDR supplement, Section 3) and GH201-408-26 (gene therapy pricing, Section 6). Phil decided on 2026-12-16 not to buy them. Unofficial stand-in notes and draft questions built from free public sources live on branch `claude/project-thread-ah0qa9` (`16-STANDIN-*.md`, `16-QUESTIONS-STANDIN-407-408.csv`, `Source` prefixed `STANDIN`). Section 3 PDR questions otherwise follow the 2007 AAA paper (PDR07).
 - **Health Reserves scan** (SN100) ends mid-sentence at printed p.74 (from the Study Map Issues tab).
 - **MC ≠ written exam.** Exam_Answer lines and the gym's multi-part scenarios are the mitigation. The game can't grade written prose, and that's fine for a study tool.
 - **Brock's area has only 6 trainers**, so Reserving 101 and Flow of Funds get little trainer-tier (L2–L4) practice there. Proposed fix for Step 2: every lesson deck ends with a one-question check, and Route 3 trainers (start of Misty's section) review Section 1.
