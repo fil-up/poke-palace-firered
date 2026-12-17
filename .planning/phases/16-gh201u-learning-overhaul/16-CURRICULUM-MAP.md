@@ -1,6 +1,6 @@
 # Phase 16: GH 201-U Learning Overhaul: Curriculum Map
 
-**Status:** Draft v1 (2026-12-16), Step 1 of 4
+**Status:** Draft v2 (2026-12-16), Step 1 of 4. v2 = Option C ordering + corrected NPC audit
 **Goal:** Swap GH 101 content for GH 201-U and turn the game from "quiz with battles" into "learn → practice → exam".
 
 Sources used:
@@ -79,68 +79,95 @@ Controls (Step 2 builds this): **L/R** = move between ladder levels · **Up/Down
 
 ---
 
-## 3. Syllabus → section allocation
+## 3. Syllabus → section allocation (Option C: locked chain + floaters)
 
-Read order follows the Strategy Guide (Reserving → Financial Statements → Regulation → Gov Programs → Flow of Funds).
+**Decision (Phil, 2026-12-16):** don't follow strict learning-objective order. Keep the real prerequisite chain in order and place everything else by available space.
 
-| # | Gym | Maps (from `section_config.c`) | Topic block | Readings | LOs | Subtopics |
-|---|-----|------|-------------|----------|-----|----:|
-| 1 | Brock | Pallet → Route 1/2 → Viridian → Forest → Pewter | **Reserving 101:** dates, lags, reserve vs liability, reserve components, method overview | GI Ch. 39 | 1a, 1b | 23 |
-| 2 | Misty | Route 3, Mt Moon, Route 4, Cerulean, Route 24/25 | **Reserving methods + calc:** development/completion factors, projection, loss ratio, PAD | GH201-100 | 1b, 1c | 31 |
-| 3 | Surge | Route 5/6/11, Vermilion, S.S. Anne, Diglett's Cave | **Beyond IBNR:** environmental factors, data quality, non-IBNR reserves, PDR, Reserving ASOPs (5, 7, 23, 41, 42) | PDR paper (+SN407), ASOPs | 1d–1g | 69 |
-| 4 | Erika | Routes 7–10, Rock Tunnel, Lavender, Pokémon Tower, Celadon | **Financial statements:** stat vs GAAP, building and reading the statements, auditors | GH201-400, Read.Think.Write, ASOP 21 | 2a, 2b, 2e | 54 |
-| 5 | Koga | Routes 12–15, Fuchsia, Safari Zone | **Performance, capital, reinsurance:** ROE/DuPont/Gordon, RBC (H0–H4), reinsurance types | GI 43, GI 41, GH201-101/401/402 | 2c, 2d | 90 |
-| 6 | Sabrina | Saffron, Silph Co | **Regulation + ACA:** policy process, state vs federal, Rx/patent regulation, ACA rules | GI 4/15/16/17, 4 Actuary articles, SN408, GI 19, GH201-405 | 3a, 3b, 4c | 132 |
-| 7 | Blaine | Routes 16–21, Seafoam, Cinnabar, Mansion | **Medicare + Medicaid:** MA, Part D, ESRD, Medicaid managed care, ASOP 49 | GI 9, MA articles, GH201-403/404/406, ASOP 49 | 4a, 4b | 108 |
-| 8 | Giovanni | Route 22/23, Victory Road | **Flow of funds:** framework, physicians, hospital market power, Canada | GH201-102, Getzen, CIA paper | 5a–5d | 62 |
-| E4 | Elite Four + Champion | Indigo Plateau | **Mock exam:** all topics, weighted by syllabus % | all | all | — |
+- **Locked chain (order matters):** Reserving 101 → Reserving calc → PDR / non-IBNR / ASOPs → Financial statements → RBC / reinsurance / performance.
+- **Floaters (standalone, placed by space):** Flow of Funds, Medicare, Regulation, Medicaid, ACA.
+- **Player's choice:** Erika, Koga and Sabrina can be beaten in any order in FireRed. Koga (Medicare) and Sabrina (Regulation) are both floaters, so that freedom costs nothing.
 
-**Weight check vs syllabus:**
-- Reserving gets 3 of 8 sections (37.5%) vs 30–40% ✓
-- Financial Statements gets 2 of 8 (25%) vs 25–35% ✓ (low end)
-- Regulation: ACA moved into Sabrina so regulation-flavored content fills ~1.5 sections ✓
-- Gov programs gets 1 section plus ACA crossover ✓
-- Flow of Funds gets 1 section (12.5%) vs 5–15% ✓
+| # | Gym | Topic block | Type | Readings | LOs | Subtopics |
+|---|-----|-------------|------|----------|-----|----:|
+| 1 | Brock | **Reserving 101** (dates, lags, reserve vs liability, components, method overview) + **Flow of Funds** ("follow the money" intro: framework, physicians, hospitals, Canada) | chain + floater | GI 39; GH201-102, Getzen, CIA paper | 1a, 1b; 5a–5d | 23 + 62 = 85 |
+| 2 | Misty | **Reserving calc:** development / completion factors, projection, loss ratio, PAD | chain | GH201-100 | 1b, 1c | 31 |
+| 3 | Surge | **Beyond IBNR:** environmental factors, data quality, non-IBNR reserves, PDR, Reserving ASOPs (5, 7, 23, 41, 42) | chain | PDR paper (+SN407), ASOPs | 1d–1g | 69 |
+| 4 | Erika | **Financial statements** (stat vs GAAP, building and reading statements, auditors), then **RBC, reinsurance, performance** (H0–H4, reinsurance types, ROE / DuPont / Gordon) | chain | GH201-400, Read.Think.Write, ASOP 21; GI 41, GI 43, GH201-101/401/402 | 2a–2e | 54 + 90 = 144 |
+| 5 | Koga | **Medicare:** Parts A–D, Medicare Advantage, Part D, ESRD | floater | GI 9 (Medicare part), MA articles, GH201-403/404 | 4a | 54 |
+| 6 | Sabrina | **Regulation:** policy process, state vs federal, Rx and patent regulation, gene therapy | floater | GI 4/15/16/17, 4 Actuary articles, SN408 | 3a, 3b | 97 |
+| 7 | Blaine | **Medicaid:** program structure, risk-based managed care, capitation rates, ASOP 49 | floater | GI 9 (Medicaid part), GH201-406 + Excel, ASOP 49 | 4b | 56 |
+| 8 | Giovanni | **ACA (capstone):** touches regulation, Medicaid expansion and risk adjustment, so it comes last | floater | GI 19, GH201-405 | 4c | 35 |
+| E4 | Elite Four + Champion | **Mock exam:** all topics, weighted by syllabus % | | all | all | |
 
-**ASOP 23 and ASOP 41 can be tested anywhere** (per the Strategy Guide), so they get taught in Section 3 and then reappear as Critique questions in every later gym.
+**Erika is the long one** (25–35% of the exam in one section), so it gets a midterm:
+1. Financial statements are taught on the way in (Routes 9–10, Rock Tunnel, Lavender, Route 8).
+2. **Midterm: Giovanni in the Rocket Hideout** tests financial statements.
+3. RBC, reinsurance and performance are taught in Celadon (Dept Store, Condominiums, Game Corner).
+4. **Final: Erika's gym** tests both halves.
+
+**Why this order still respects the exam:**
+- All of Reserving (30–40%) is finished by gym 3, so the biggest topic gets the most review time.
+- Financial Statements (25–35%) is finished by gym 4.
+- ASOP 23 and ASOP 41 can be tested anywhere (per the Strategy Guide). They're taught in Section 3 and come back as Critique questions in every later gym.
 
 ---
 
 ## 4. Room check: lessons vs NPC slots
 
-Lesson slots = NPCs + signs. Trainer slots = trainers who can deliver a pre-battle lesson card.
+**Audit method (v2, corrected).** Counted from every `data/maps/*/map.json`:
+- **People** = object events that are not trainers, minus rocks, cut trees, boulders, item balls, legendary sprites, Pokémon sprites, and functional NPCs (nurses, mart clerks, Cable Club staff).
+- **Signs** = readable `bg_events` of type sign, minus Silph Co doors, slot machines, trash cans, cages, braille and quiz machines.
+- **Lesson slots** = people + signs. **Trainers** can carry a pre-battle lesson card on top of that.
+- Per-map numbers are in `16-NPC-AUDIT.csv`.
 
-| # | Section | Maps | NPCs | Signs | Trainers | Subtopics | Fits in NPCs+signs? | Plan |
-|---|---------|-----:|-----:|------:|---------:|----------:|:---:|------|
-| 1 | Brock | 21 | 74 | 43 | 6 | 23 | ✅ lots of room | NPC lessons only, 2–3 NPCs per lesson (intro/recap) |
-| 2 | Misty | 18 | 52 | 24 | 37 | 31 | ✅ | Mt Moon trainers run calc drills |
-| 3 | Surge | 44 | 73 | 31 | 35 | 69 | ✅ tight-ish | S.S. Anne cabins = one ASOP per cabin |
-| 4 | Erika | 52 | 156 | 100 | 78 | 54 | ✅ huge | Celadon Dept Store floors = balance sheet line items |
-| 5 | Koga | 24 | 64 | 39 | 49 | 90 | ⚠️ 103 slots / 90 subtopics | Routes 12–15 trainers (43 of them) carry RBC/reinsurance cards |
-| 6 | Sabrina | 24 | 75 | 113 | 42 | 132 | ✅ | Silph Co floors = state vs federal; signs carry law summaries |
-| 7 | Blaine | 25 | 39 | 49 | 75 | 108 | ⚠️ 88 slots / 108 subtopics | **Trainer-taught section** (Routes 16–21 have 53 trainers and only 4 NPCs). Mansion journals = lesson pages |
-| 8 | Giovanni | 16 | 55 | 4 | 22 | 62 | ⚠️ 59 / 62 | Victory Road trainers carry lessons |
+> The v1 audit counted rocks, boulders, cut trees and 80 Silph Co doors as lesson slots. That inflated every section, Sabrina and Giovanni the most. The numbers below are the corrected ones.
 
-Not every subtopic needs its own NPC. Minor subtopics merge into one lesson deck. The ⚠️ sections are where Phil's "put topic info on route trainers" rule kicks in.
+| # | Gym | Topic | Subtopics | Lesson slots | Trainers | Verdict |
+|---|-----|-------|----------:|-----:|-----:|---------|
+| 1 | Brock | Reserving 101 + Flow of Funds | 85 | 110* | 6 | ✅ fits once Pewter Museum moves here |
+| 2 | Misty | Reserving calc | 31 | 51 | 37 | ✅ trainers run calc drills |
+| 3 | Surge | PDR, non-IBNR, ASOPs | 69 | 71 | 35 | ✅ snug. S.S. Anne cabins = one ASOP each |
+| 4 | Erika | Fin statements + RBC + reinsurance | 144 | 155* | 78 | ✅ snug, 78 trainers as backup |
+| 5 | Koga | Medicare | 54 | 77 | 49 | ✅ |
+| 6 | Sabrina | Regulation | 97 | 91 | 42 | ⚠️ 6 over. Silph Co trainers carry the Rx-regulation articles |
+| 7 | Blaine | Medicaid | 56 | 60 | 67 | ✅ most of the trainers are on Routes 16–21, good for drills |
+| 8 | Giovanni | ACA | 35 | 24 (+82 Sevii) | 21 (+24) | ⚠️ needs overflow, see below |
 
-**Fun fits worth keeping:** Blaine's gym is already a quiz gym in the original game (quiz machines open doors), so it's a natural gym-exam room. Silph Co's 11 floors work as a regulation "building code". Pokémon Tower works as the "statement graveyard" for Erika's audit topics (ASOP 21).
+\* Pewter Museum (22 slots) is currently mapped to Erika's section in `section_config.c`. It moves to Section 1 and becomes the Flow of Funds exhibit hall. Brock goes 88 → 110, Erika 177 → 155.
+
+**Two fixes this layout needs:**
+1. **Giovanni's area is tiny** (24 slots: Route 22/23, Viridian Gym, Victory Road). ACA lessons go on **Sevii Islands 1–3**, which the original game opens right after Blaine (82 slots, 24 trainers). Giovanni's gym stays the ACA exam. Victory Road trainers do mixed review before the Elite Four.
+2. **Sabrina is 6 over.** The four Rx / patent regulation articles (32 subtopics) ride on Silph Co and Saffron trainers.
+
+Not every subtopic needs its own NPC, since minor subtopics merge into one lesson deck. Slots ≥ subtopics just means there's no squeeze.
+
+**`section_config.c` changes for Step 3:**
+- `MAP_PEWTER_CITY_MUSEUM_1F/2F` → `QUIZ_SECTION_BROCK`
+- Sevii Islands 1–3 maps (One, Two, Three Island + Kindle Road, Treasure Beach, Cape Brink, Bond Bridge, Three Isle Port/Path, Mt. Ember, Berry Forest) → `QUIZ_SECTION_CHAMPION`
+
+**Fun fits worth keeping:** Pewter Museum as the "health system museum" for Flow of Funds. Blaine's gym is already a quiz gym in the original game. Silph Co's 11 floors as the regulation "building code". Sevii Islands as the ACA marketplace islands.
 
 ---
 
 ## 5. Question budget (target for Step 4)
 
-Target ~600 questions. Split by syllabus midpoint weights, normalized:
+Target ~600 questions, split by syllabus midpoint weights (normalized), then by gym:
 
-| Topic | Weight | Qs | Wild L1 | Trainer L2–L4 | Gym L4–L6 |
-|-------|-------:|---:|----:|----:|----:|
-| Reserving (S1–S3) | 32% | 190 | 60 | 85 | 45 |
-| Financial Statements (S4–S5) | 27% | 165 | 50 | 75 | 40 |
-| Regulation + ACA (S6) | 18% | 110 | 35 | 50 | 25 |
-| Gov Programs (S7) | 14% | 85 | 25 | 40 | 20 |
-| Flow of Funds (S8) | 9% | 50 | 15 | 25 | 10 |
-| **Total** | | **600** | 185 | 275 | 140 |
+| # | Gym | Topic | Qs | Wild L1 | Trainer L2–L4 | Gym L4–L6 |
+|---|-----|-------|---:|----:|----:|----:|
+| 1 | Brock | Reserving 101 | 45 | 15 | 20 | 10 |
+| 1 | Brock | Flow of Funds | 50 | 15 | 25 | 10 |
+| 2 | Misty | Reserving calc | 65 | 20 | 30 | 15 |
+| 3 | Surge | PDR, non-IBNR, ASOPs | 80 | 25 | 35 | 20 |
+| 4 | Erika | Financial statements | 75 | 25 | 35 | 15 (midterm) |
+| 4 | Erika | RBC, reinsurance, performance | 90 | 25 | 40 | 25 |
+| 5 | Koga | Medicare | 42 | 12 | 20 | 10 |
+| 6 | Sabrina | Regulation | 80 | 25 | 37 | 18 |
+| 7 | Blaine | Medicaid | 43 | 13 | 20 | 10 |
+| 8 | Giovanni | ACA | 30 | 10 | 13 | 7 |
+| | **Total** | | **600** | 185 | 275 | 140 |
 
-Elite Four draws from the full pool, so it adds no new questions.
+By topic: Reserving 190 (32%), Financial Statements 165 (27%), Regulation + ACA 110 (18%), Gov Programs 85 (14%), Flow of Funds 50 (9%). Elite Four draws from the full pool, so it adds no new questions.
 
 ---
 
@@ -151,7 +178,7 @@ One row per question (options inline, not one row per option like the GH 101 she
 | Column | Example | Notes |
 |--------|---------|-------|
 | `Question_ID` | `S1.RES.001` | Section.Topic.seq |
-| `Section` | `1` | 1–8, E4 |
+| `Section` | `1` | 1–8 = gym number per Section 3 table |
 | `Topic` | `Reserving` | Syllabus topic |
 | `LO` | `1a` | Syllabus learning outcome |
 | `Verb` | `List` | SOA command verb |
@@ -174,14 +201,15 @@ One row per question (options inline, not one row per option like the GH 101 she
 
 - **Missing readings (confirmed by Phil 2026-12-16):**
   - *GH201-407-26: Supplement to PDR Paper.* It's an SOA study note (purchase only). The base 2007 AAA PDR paper is already in the folder (PDR07). Section 3 PDR questions are written from the 2007 paper and tagged `Source=PDR07` + `Verify=SN407`. Once the supplement is in hand, re-check those rows, and the supplement wins wherever the two conflict (per the Strategy Guide).
-  - *GH201-408-26: A Tale of Two Systems: How Regulatory and Market Structures Make US Gene Therapies Pricier than Europe's.* Section 6 (Regulation, LO 3b). Its lessons and questions are held as a placeholder until the text is available. No free copy was found online.
+  - *GH201-408-26: A Tale of Two Systems: How Regulatory and Market Structures Make US Gene Therapies Pricier than Europe's.* Section 6 (Sabrina, Regulation, LO 3b). Its lessons and questions are held as a placeholder until the text is available. No free copy was found online.
 - **Health Reserves scan** (SN100) ends mid-sentence at printed p.74 (from the Study Map Issues tab).
 - **MC ≠ written exam.** Exam_Answer lines and the gym's multi-part scenarios are the mitigation. The game can't grade written prose, and that's fine for a study tool.
+- **Brock's area has only 6 trainers**, so Reserving 101 and Flow of Funds get little trainer-tier (L2–L4) practice there. Proposed fix for Step 2: every lesson deck ends with a one-question check, and Route 3 trainers (start of Misty's section) review Section 1.
 - **Screen budget:** 240×160 at 16 colors. One idea per card. Tables max ~5 rows × 4 cols per image.
 
 ## Backlog (parked)
 
 - Type-based moves (old ENH-D)
-- Sevii Islands (441 NPCs, unused) as a post-game review region / spaced-repetition zone
+- Sevii Islands 4–7 (post-game) as a review region / spaced-repetition zone
 - Topic journal (Pokédex-style list of lessons seen + mastery %)
 - Review NPCs that resurface your most-missed concepts
