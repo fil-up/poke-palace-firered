@@ -11,7 +11,9 @@ Step 4 fills the eight sections with GH 201-U questions and lessons, one playabl
 | 4b | Section 1 Flow of Funds (Pewter Museum lessons, Route 3 questions; GH201-102, Getzen, SOA/CIA Canada report) | Built, in review |
 | 4c | Section 2 Reserving calc (Misty; GH201-100 Health Reserves): questions, Misty scenarios, eight lessons Route 4 to Cerulean | Built, in review |
 | 4d | Section 3 Beyond IBNR (Lt. Surge; non-IBNR reserves, PDR paper 2007, ASOPs 5, 42, 7, 23, 41): questions, Surge scenarios, ten lessons Route 5 to Vermilion | Built, in review |
-| 4e-4i | Sections 4 to 8 in curriculum order (see 16-CURRICULUM-MAP.md) | Planned |
+| 4e | Section 4a Financial statements (Erika, first half; GH201-400, Read.Think.Write, ASOP 21): questions, Giovanni midterm in the Rocket Hideout, eleven lessons Route 9 to Route 8 | Built, in review |
+| 4e+ | Section 4b RBC, reinsurance, performance (Celadon; Erika's gym tests 4a and 4b) | Planned |
+| 4f-4i | Sections 5 to 8 in curriculum order (see 16-CURRICULUM-MAP.md) | Planned |
 | 4j | Town-map progress view, Elite Four mock exam, full playtest | Planned |
 
 ## Slice 4a: what a player meets from Pallet Town to Brock
@@ -145,13 +147,43 @@ No lesson sits on the S.S. Anne: the ship leaves for good after the captain scen
 
 **Tested:** all ten lessons (wrong answer gives nothing, right gives the prize once, repeat gives nothing); a Route 6 trainer draws from the Section 3 pool; Diglett's Cave Diglett and Dugtrio ask their three questions each and the capture quiz works; a Vermilion Gym trainer draws gym-tier questions; Lt. Surge runs all three scenarios (two misses in a row trigger the Full Restore), the battle ends and the badge is set; GRADES shows the "3 Beyond IBNR" block. ROM: 18.2 MB of 32 MB.
 
+## Slice 4e: Section 4a, Financial statements (midterm at Giovanni)
+
+Sources: GH201-400 (insurer financial statements, statutory vs GAAP), Read. Think. Write. (actuarial opinions) and ASOP 21 (responding to auditors and examiners), all via Phil's Study Map notes. Section 4 is split: 4a is taught on the way from Cerulean to Celadon and tested by a midterm, 4b (RBC, reinsurance, performance) is taught in Celadon, and Erika's gym tests both.
+
+**Midterm.** Giovanni's Rocket Hideout battle is the Section 4a midterm. Scenario rows whose name starts with "Midterm" go to their own table (gQuiz201UMidterms), and Giovanni is treated as a leader: three questions per Pokemon, five on the last, two misses in a row give him a Full Restore, overflow comes from the section's gym pool. He keeps the normal battle clock (he is not in a gym), and the player can leave and heal as usual.
+
+| Lesson | Spot | Prize |
+|---|---|---|
+| S4.L01 Premium Accounting | Route 9 sign | Potion |
+| S4.L02 Claims Expense | Route 10 Pokemon Center, youngster | Poke Ball |
+| S4.L03 Expenses and ASO | Route 10 north Rock Tunnel sign | Antidote |
+| S4.L04 Sharing the Risk | Rock Tunnel 1F sign | Repel |
+| S4.L05 Refunds, Corridors | Route 10 south Rock Tunnel sign | Escape Rope |
+| S4.L06 Two Views of Claims | Lavender Pokemon Center, gentleman | Super Potion |
+| S4.L07 Who Reports What | Lavender Town sign | Great Ball |
+| S4.L08 GAAP for Insurers | Lavender Mart, balding man | Awakening |
+| S4.L09 Statutory vs GAAP | Volunteer House, fan magazine | Paralyze Heal |
+| S4.L10 Actuarial Opinion | Pokemon Tower sign | Ice Heal |
+| S4.L11 ASOP 21 | Route 8 Underground Path sign | Full Heal |
+
+| Tier | Count | Levels |
+|---|---|---|
+| Wild | 24 (3 each: Nidoran F, Nidoran M, Fearow, Voltorb, Machop, Onix, Kadabra, Persian) | L1 |
+| Trainer | 35 | L2-L4 |
+| Gym, loose | 4 (used as midterm overflow now, Erika's gym later) | L4-L6 |
+| Midterm scenarios | 11 parts: Game Corner Health (3, Onix), Hideout Mutual (3, Rhyhorn), Rocket Holdings (5, Kangaskhan) | L4-L6 |
+
+**Tested:** all eleven lessons (wrong answer gives nothing, right gives the prize once, repeat gives nothing); a Route 9 trainer draws from the 35-question Section 4 pool and re-asks a miss; Rock Tunnel Onix asks S4.FS.016-018 and Machop S4.FS.013; Giovanni runs all three midterm scenarios in order, two misses send him back to part (a) with a Full Restore, overflow comes from the Section 4 gym pool, and the battle ends. ROM: 18.7 MB of 32 MB.
+
 ## Decisions made while building (Claude's calls, open to change)
 
 - A missed scenario part is asked again instead of being swapped for another question.
 - The model "Exam answer" line is shown after the explanation only on trainer and gym questions that are not calculations (on wild questions and calculations it repeated the explanation).
 - Wild questions count toward a lesson's grade the same as harder ones, so a lesson can reach "mastered" on Route 1 questions alone. Weighting by tier is a backlog idea.
 - Flow of Funds gym-tier questions are asked in the Pewter Gym, before the player has practiced the block on Route 3. The museum lessons come first, but a player who skips the museum meets them cold.
-- Placement and prizes of all Section 1, 2 and 3 lessons, including keeping Section 3 off the S.S. Anne.
+- Placement and prizes of all Section 1 to 4a lessons, including keeping Section 3 off the S.S. Anne.
+- Giovanni's Rocket Hideout battle as the Section 4a midterm, with leader rules but the normal clock. Rocket Hideout trainers stay on the 4a pool as midterm practice.
 - A fast (critical) answer can finish a leader's Pokemon early, so the last part of a scenario is sometimes never asked (seen with Surge Health part e).
 - Section 2 keeps Spearow on its GH 101 bank, since it also lives on Routes 3 and 22.
 - Questions are kept to three lines on screen where possible, so R is not needed to read the ask. Dollar signs are written as K and M because the game font has no dollar sign.
