@@ -9,7 +9,8 @@ Step 4 fills the eight sections with GH 201-U questions and lessons, one playabl
 | 4a | Pipeline v2 + Section 1 Reserving 101 questions (GI Ch. 39) | Built, in review |
 | 4a+ | Section 1 lessons on NPCs (Viridian, Pewter) | Built, in review |
 | 4b | Section 1 Flow of Funds (Pewter Museum lessons, Route 3 questions; GH201-102, Getzen, SOA/CIA Canada report) | Built, in review |
-| 4c-4i | Sections 2 to 8 in curriculum order (see 16-CURRICULUM-MAP.md) | Planned |
+| 4c | Section 2 Reserving calc (Misty; GH201-100 Health Reserves): questions, Misty scenarios, eight lessons Route 4 to Cerulean | Built, in review |
+| 4d-4i | Sections 3 to 8 in curriculum order (see 16-CURRICULUM-MAP.md) | Planned |
 | 4j | Town-map progress view, Elite Four mock exam, full playtest | Planned |
 
 ## Slice 4a: what a player meets from Pallet Town to Brock
@@ -91,13 +92,38 @@ Flow of Funds is the standalone half of Brock's section. It is taught in the Pew
 
 **ROM size.** The ROM is now padded to 32 MB (17.2 MB used). The 16 MB build was 178 KB from full after the Reserving 101 lessons.
 
+## Slice 4c: Section 2, Reserving calc (Misty)
+
+Source: the GH201-100 Health Reserves study note (development method, Exhibits 1-6; recent months; seasonality, inventory and processing changes; margin and run-out). The 60 MB scan was not downloaded; content follows the page-referenced notes in Phil's Study Map workbook. Non-IBNR reserves from the same note (UPR, contract reserves, PDR, provider liabilities, ACA and Part D accruals) are left for Section 3.
+
+| Lesson | Spot | Prize |
+|---|---|---|
+| S2.L01 Claim Triangles | Route 4 Pokemon Center, gentleman | Potion |
+| S2.L02 Age-to-Ultimate | Route 4 Pokemon Center, newspaper | Poke Ball |
+| S2.L03 Completion Factors | Mt. Moon 1F, Zubat warning sign | Escape Rope |
+| S2.L04 Averaging Factors | Mt. Moon 1F, fossil digger | Repel |
+| S2.L05 Ultimate, IBNR & Tail | Route 4 sign east of Mt. Moon | Antidote |
+| S2.L06 Recent Months | Cerulean Pokemon Center, gentleman | Super Potion |
+| S2.L07 What Bends the Pattern | Cerulean Trainer Tips sign | Paralyze Heal |
+| S2.L08 Margin & Run-Out | Cerulean Gym sign | Great Ball |
+
+| Tier | Count | Levels |
+|---|---|---|
+| Wild | 21 (3 each: Zubat, Geodude, Paras, Clefairy, Ekans, Oddish, Abra) | L1 |
+| Trainer | 30 | L2-L4 |
+| Gym, loose | 7 | L4-L6 |
+| Misty scenarios | 8 parts: Cerulean Health (3, Staryu), Misty Mutual (5, Starmie) | L4-L6 |
+
+**Tested:** all eight lessons (wrong answer gives nothing, right gives the prize once); a Mt. Moon trainer draws from the Section 2 pool; Mt. Moon wild Zubat, Geodude and Paras ask their three questions and the capture quiz works; a Cerulean Gym trainer draws gym-tier questions; Misty runs both scenarios (two misses in a row trigger the Full Restore), the battle ends and the badge is set; GRADES shows the new block. ROM: 17.6 MB of 32 MB.
+
 ## Decisions made while building (Claude's calls, open to change)
 
 - A missed scenario part is asked again instead of being swapped for another question.
 - The model "Exam answer" line is shown after the explanation only on trainer and gym questions that are not calculations (on wild questions and calculations it repeated the explanation).
 - Wild questions count toward a lesson's grade the same as harder ones, so a lesson can reach "mastered" on Route 1 questions alone. Weighting by tier is a backlog idea.
 - Flow of Funds gym-tier questions are asked in the Pewter Gym, before the player has practiced the block on Route 3. The museum lessons come first, but a player who skips the museum meets them cold.
-- Placement and prizes of all nineteen Section 1 lessons.
+- Placement and prizes of all Section 1 and Section 2 lessons.
+- Section 2 keeps Spearow on its GH 101 bank, since it also lives on Routes 3 and 22.
 - Questions are kept to three lines on screen where possible, so R is not needed to read the ask. Dollar signs are written as K and M because the game font has no dollar sign.
 
 ## Backlog from this slice
