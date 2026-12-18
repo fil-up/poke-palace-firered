@@ -18,7 +18,8 @@ Step 4 fills the eight sections with GH 201-U questions and lessons, one playabl
 | 4h | Section 7 Medicaid (Blaine; GI Ch. 9 Medicaid pages, GH201-406, ASOP 49): questions, four Blaine scenarios, eight lessons on Routes 16 and 18 and Cinnabar | Built, in review |
 | 4i | Section 8 ACA (Giovanni; GI Ch. 19, GH201-405): questions, five Giovanni scenarios, eight lessons on Sevii Islands 1 to 3; Route 22 stays Section 1 until the seventh badge | Built, in review |
 | 4j | Town-map progress view: SELECT on GRADES opens the town map with each place's percent and category | Built, in review |
-| 4k | Elite Four mock exam, full playtest | Planned |
+| 4k | Elite Four mock exam: two sections per member, Champion mixes all eight and ends on your weakest section | Built, in review |
+| 4l | Full playtest pass | Planned |
 
 ## Slice 4a: what a player meets from Pallet Town to Brock
 
@@ -329,6 +330,24 @@ Phil's ask: a town map he can scroll that shows his percent per section or route
 
 **Tested:** GRADES shows SELECT MAP; the map opens on Fuchsia City (82%, 5 Medicare); a cursor tour over Pokemon Tower, Route 10, Saffron, Celadon, Route 4 and its Pokemon Center, Route 3, Pewter, Route 22, Indigo Plateau, Victory Road and Cinnabar shows the right name, percent and category; Route 22 shows 8 ACA with the seventh badge; B returns to GRADES with the same numbers and then to the field, and the START menu still opens. Evidence: project files `gh201u/step4/townmap-*.png`.
 
+## Slice 4k: Elite Four mock exam
+
+The League is the mock exam. Each Elite Four member covers two sections with the gym-tier (L5-L6) questions, three per Pokemon, 15 per member:
+
+| Room | Sections | Gym-tier questions in the pool |
+|---|---|---|
+| Lorelei | 1 Reserving 101 and Flow of Funds, 2 Reserving calc | 24 |
+| Bruno | 3 Beyond IBNR, 4 Financial statements and RBC | 28 |
+| Agatha | 5 Medicare, 6 Regulation | 16 |
+| Lance | 7 Medicaid, 8 ACA | 14, then the trainer tier |
+| Champion | all eight, mixed | 82 |
+
+The Champion's last party Pokemon (the starter's final form) asks the final five-part gym scenario of the player's weakest section on GRADES (lowest percent; no answers counts as 0%). Weak topics already hit "not very effective", so that Pokemon takes more answers: the exam ends on what the player knows least. Full Restore after two misses works as in the gyms.
+
+Fixed on the way: two foes of the same species in a row (Lance's two Dragonairs) used to count as one, so the second went down after one answer and reused the last question. A new party slot now always starts a new foe.
+
+**Tested:** Lorelei (15 questions, all Sections 1 and 2), Agatha (15, Sections 5 and 6, all gym tier), Lance (15, 14 gym tier then one ACA trainer-tier question; the second Dragonair took three answers), Champion with Section 5 poked weakest (17 answers over seven sections; Charizard asked Koga's "Koga Health" D1 to D5 at half damage, then two overflow questions). Giovanni's gym run and a Kindle Road trainer re-run unchanged. Bruno not run (same code path as the other three). Logs: project files `gh201u/step4/e4-*-run.txt`.
+
 ## Decisions made while building (Claude's calls, open to change)
 
 - A missed scenario part is asked again instead of being swapped for another question.
@@ -356,6 +375,7 @@ Phil's ask: a town map he can scroll that shows his percent per section or route
 
 - GRADES holds at most 96 topics (95 used). Any new topic needs the limit raised (it is part of the save layout).
 - Town map: per-route percent (needs results saved per map, a new save field); green and red percent colors like GRADES; open a place's weakest lesson from the map.
+- Mock exam: a score screen after the Champion (percent per section for the run); a timed mode closer to the real sitting; let the player pick the Elite Four order of sections.
 - Numeric options are sorted, so the right answer sits in B or C more often (Section 4b: B 36, C 22, A 16, D 16; Section 5: B 21, C 16, D 13, A 9). Balance by picking distractors on both sides.
 - Keep the midterm overflow to 4a gym rows only.
 
