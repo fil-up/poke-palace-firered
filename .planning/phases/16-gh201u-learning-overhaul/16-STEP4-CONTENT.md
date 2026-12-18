@@ -14,7 +14,8 @@ Step 4 fills the eight sections with GH 201-U questions and lessons, one playabl
 | 4e | Section 4a Financial statements (Erika, first half; GH201-400, Read.Think.Write, ASOP 21): questions, Giovanni midterm in the Rocket Hideout, eleven lessons Route 9 to Route 8 | Built, in review |
 | 4e+ | Section 4b RBC, reinsurance, performance (GI 41, GI 43, GH201-101/401/402): questions as a Route 7, Celadon and Pokemon Tower area, Erika scenarios on both halves, ten Celadon lessons | Built, in review |
 | 4f | Section 5 Medicare (Koga; GI Ch. 9, GH201-403 Part D, GH201-404 ESRD, Health Watch MA articles): questions, four Koga scenarios, eleven lessons Route 12 to Fuchsia | Built, in review |
-| 4g-4i | Sections 6 to 8 in curriculum order (see 16-CURRICULUM-MAP.md) | Planned |
+| 4g | Section 6 Regulation (Sabrina; GI 4, 15, 16, 17, four The Actuary drug articles, stand-in for GH201-408): questions, four Sabrina scenarios, ten lessons in Saffron and Silph Co | Built, in review |
+| 4h-4i | Sections 7 and 8 in curriculum order (see 16-CURRICULUM-MAP.md) | Planned |
 | 4j | Town-map progress view, Elite Four mock exam, full playtest | Planned |
 
 ## Slice 4a: what a player meets from Pallet Town to Brock
@@ -234,6 +235,34 @@ Routes 12 to 15 and Fuchsia teach the block. Their wild Venonat, Gloom and Ditto
 
 **Tested:** all eleven lessons pass the three-pass check (wrong answer, right answer with prize, right again with no second prize); Route 13 Picnicker Valerie draws from the 24-question Section 5 pool and re-asks a miss; a Fuchsia Gym trainer draws the six gym-tier questions, then trainer-tier overflow; Route 13 grass gives Venonat MC.001, Gloom MC.006 and Ditto MC.011; Koga runs A1, A2 missed twice (Full Restore back to A1), A1 to A3, one overflow, B1 to B3, C1 to C3, D1 to D5, and the Soul Badge is set; GRADES lists seven blocks with "5 Medicare". ROM: 19.7 MB of 32 MB.
 
+## Slice 4g: Section 6, Regulation (Sabrina)
+
+Sources: GI Ch. 4 (health policy), 15 (principles of regulation), 16 (state regulation) and 17 (federal regulation); the four Feb 2021 *The Actuary* articles on drug patents, patent abuses, and federal and state drug regulation; and the unofficial stand-in notes for GH201-408 (gene therapy pricing, US vs Europe) from the stand-in branch, since Phil chose not to buy the note. Gene therapy rows carry the source tag "STANDIN SN408". All via Phil's Study Map notes.
+
+Saffron has no grass, so the section has no wild tier. Its 55 trainer questions (some at L2, to stand in for wild warm-ups) are asked by Silph Co, Dojo, Saffron Gym and other Saffron trainers. GI lessons are in town; the drug and gene therapy lessons are inside Silph Co.
+
+| Lesson | Spot | Prize |
+|---|---|---|
+| S6.L01 Health Policy | Saffron City sign | Super Potion |
+| S6.L02 Why Regulate | Saffron Trainer Tips (east) | Great Ball |
+| S6.L03 State Regulation | Saffron Pokemon Center, gentleman | Hyper Potion |
+| S6.L04 Group Rules, COB | Saffron Mart, youngster | Full Heal |
+| S6.L05 ERISA and COBRA | Copycat's house, her dad | Revive |
+| S6.L06 HIPAA, Mandates | Saffron house, youngster | Ultra Ball |
+| S6.L07 Taxes, HSAs, FSAs | Saffron Trainer Tips (west) | Max Repel |
+| S6.L08 Drug Patents | Silph Co 2F floor sign | Super Repel |
+| S6.L09 Rx Regulation | Silph Co 5F Pokemon report | Max Potion |
+| S6.L10 Gene Therapy Prices | Silph Co 11F, secretary | Full Restore |
+
+| Tier | Count | Levels |
+|---|---|---|
+| Wild | 0 (no grass in Saffron) | |
+| Trainer | 55 | L2-L4 |
+| Gym, loose | 10 | L4-L6 |
+| Sabrina scenarios | 14 parts, one per Pokemon: Saffron Mutual (3, Kadabra; MLR rebate, runoff, prior approval), Silph Benefits Plan (3, Mr. Mime; deemer clause, COBRA premium, COBRA length), Silph Pharma (3, Venomoth; 30-month stay, inter partes review, pay-for-delay critique), Sabrina Health (5, Alakazam; outcomes-based net price, why US prices run higher, counterparty risk, BPCIA exclusivity, CGT Access Model) | L4-L6 |
+
+**Tested:** all ten lessons pass the three-pass check; Silph Co 2F grunt draws from the 55-question pool and re-asks a miss; Saffron Gym Channeler Stacy draws gym-tier questions; Sabrina runs A1, A2 missed twice (Full Restore back to A1), A1 to A3, B1 to B3, C1 to C3, D1 to D5, and the Marsh Badge is set; GRADES lists eight blocks with "6 Regulation". ROM: 20.2 MB of 32 MB.
+
 ## Decisions made while building (Claude's calls, open to change)
 
 - A missed scenario part is asked again instead of being swapped for another question.
@@ -244,6 +273,8 @@ Routes 12 to 15 and Fuchsia teach the block. Their wild Venonat, Gloom and Ditto
 - Giovanni's Rocket Hideout battle as the Section 4a midterm, with leader rules but the normal clock. Rocket Hideout trainers stay on the 4a pool as midterm practice.
 - Section 4b as an area (Route 7, Celadon, Pokemon Tower) rather than splitting the section. Route 7 comes before the Celadon lessons, so Growlithe and Vulpix ask the first, most basic RBC questions.
 - Koga gets four scenarios, one per Pokemon (two 3-part Koffing scenarios, Muk, and a 5-part Weezing finale), instead of three.
+- Section 6 has no wild tier (Saffron has no grass); its easy questions are trainer rows at L2 instead.
+- The gene therapy lesson and questions use the unofficial GH201-408 stand-in notes; swap them if Phil gets the real note.
 - Section 5 lesson spots and prizes, including an Ultra Ball for the last lesson in the Warden's House.
 - The midterm's overflow questions come from the whole Section 4 gym pool, so a 4b question can appear at Giovanni.
 - A fast (critical) answer can finish a leader's Pokemon early, so the last part of a scenario is sometimes never asked (seen with Surge Health part e).
@@ -252,7 +283,7 @@ Routes 12 to 15 and Fuchsia teach the block. Their wild Venonat, Gloom and Ditto
 
 ## Backlog from this slice
 
-- GRADES holds at most 96 topics (69 used). Sections 6 to 8 need about 30 more: raise the limit or merge topics before Section 8.
+- GRADES holds at most 96 topics (79 used). Sections 7 and 8 need about 15 more: raise the limit or merge topics before Section 8.
 - Numeric options are sorted, so the right answer sits in B or C more often (Section 4b: B 36, C 22, A 16, D 16; Section 5: B 21, C 16, D 13, A 9). Balance by picking distractors on both sides.
 - Keep the midterm overflow to 4a gym rows only.
 
