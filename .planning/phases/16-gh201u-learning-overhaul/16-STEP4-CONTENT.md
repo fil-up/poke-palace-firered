@@ -232,7 +232,7 @@ Routes 12 to 15 and Fuchsia teach the block. Their wild Venonat, Gloom and Ditto
 | Gym, loose | 6 | L4-L6 |
 | Koga scenarios | 14 parts, one scenario per Pokemon: Fuchsia Advantage (3, Koffing; rebate, its use, MLR remittance), Muk Medical Group (3, Muk; RBRVS fee, MS-DRG incentive, Part A stay cost), Safari Drug Plan (3, Koffing; 2025 Part D cost sharing, who pays, low-income help), Koga Health (5, Weezing; risk-adjusted pay, ESRD design, bid data critique, supplemental benefit test, RDS vs EGWP advice) | L4-L6 |
 
-**Tested:** all eleven lessons pass the three-pass check (wrong answer, right answer with prize, right again with no second prize); a Route 13 trainer draws from the 24-question Section 5 pool and re-asks a miss; a Fuchsia Gym trainer draws the six gym-tier questions, then trainer-tier overflow; Route 13 grass gives Venonat MC.001, Gloom MC.006 and Ditto MC.011; Koga runs A1, A2 missed twice (Full Restore back to A1), A1 to A3, one overflow, B1 to B3, C1 to C3, D1 to D5, and the Soul Badge is set; GRADES lists seven blocks with "5 Medicare". ROM: 19.7 MB of 32 MB.
+**Tested:** all eleven lessons pass the three-pass check (wrong answer, right answer with prize, right again with no second prize); Route 13 Picnicker Valerie draws from the 24-question Section 5 pool and re-asks a miss; a Fuchsia Gym trainer draws the six gym-tier questions, then trainer-tier overflow; Route 13 grass gives Venonat MC.001, Gloom MC.006 and Ditto MC.011; Koga runs A1, A2 missed twice (Full Restore back to A1), A1 to A3, one overflow, B1 to B3, C1 to C3, D1 to D5, and the Soul Badge is set; GRADES lists seven blocks with "5 Medicare". ROM: 19.7 MB of 32 MB.
 
 ## Decisions made while building (Claude's calls, open to change)
 
