@@ -13,7 +13,8 @@ Step 4 fills the eight sections with GH 201-U questions and lessons, one playabl
 | 4d | Section 3 Beyond IBNR (Lt. Surge; non-IBNR reserves, PDR paper 2007, ASOPs 5, 42, 7, 23, 41): questions, Surge scenarios, ten lessons Route 5 to Vermilion | Built, in review |
 | 4e | Section 4a Financial statements (Erika, first half; GH201-400, Read.Think.Write, ASOP 21): questions, Giovanni midterm in the Rocket Hideout, eleven lessons Route 9 to Route 8 | Built, in review |
 | 4e+ | Section 4b RBC, reinsurance, performance (GI 41, GI 43, GH201-101/401/402): questions as a Route 7, Celadon and Pokemon Tower area, Erika scenarios on both halves, ten Celadon lessons | Built, in review |
-| 4f-4i | Sections 5 to 8 in curriculum order (see 16-CURRICULUM-MAP.md) | Planned |
+| 4f | Section 5 Medicare (Koga; GI Ch. 9, GH201-403 Part D, GH201-404 ESRD, Health Watch MA articles): questions, four Koga scenarios, eleven lessons Route 12 to Fuchsia | Built, in review |
+| 4g-4i | Sections 6 to 8 in curriculum order (see 16-CURRICULUM-MAP.md) | Planned |
 | 4j | Town-map progress view, Elite Four mock exam, full playtest | Planned |
 
 ## Slice 4a: what a player meets from Pallet Town to Brock
@@ -204,6 +205,35 @@ The block "4 RBC and reinsurance" is an area, like Flow of Funds: Route 7, Celad
 
 **Tested:** all ten lessons pass the three-pass check; a Pokemon Tower channeler draws from the 40-question area pool and re-asks a miss; a Celadon Gym trainer draws gym-tier questions from both halves; Route 7 Growlithe asks RB.001-003 and Vulpix starts at RB.006; Erika runs A1, A2 missed twice (Full Restore back to A1), A1 to A3, one overflow, B1 to B3, C1 to C5, and the badge is set; Giovanni's midterm still runs end to end; GRADES lists six blocks. ROM: 19.2 MB of 32 MB.
 
+## Slice 4f: Section 5, Medicare (Koga)
+
+Sources: GI Ch. 9 (Medicare), GH201-403 (Part D and employer retiree options), GH201-404 (ESRD in MA) and two Health Watch articles (MA supplemental benefits 2021, MA bid data quality 2019), all via Phil's Study Map notes. The Part D cards use the note's 2025 deductible estimate (555); the real 2025 figure was 590, but the exam follows the note.
+
+Routes 12 to 15 and Fuchsia teach the block. Their wild Venonat, Gloom and Ditto ask Section 5 questions; Oddish and Pidgey keep their earlier banks.
+
+| Lesson | Spot | Prize |
+|---|---|---|
+| S5.L01 Medicare Basics | Route 12 sign | Potion |
+| S5.L02 Parts A and B | Route 13 Trainer Tips (west) | Poke Ball |
+| S5.L03 Medigap, Funding | Route 13 Trainer Tips (east) | Antidote |
+| S5.L04 Paying Providers | Route 14 sign | Super Potion |
+| S5.L05 MA Bids, Rebates | Route 15 sign | Great Ball |
+| S5.L06 Risk, Stars, MLR | Fuchsia City sign | Repel |
+| S5.L07 Part D Design | Fuchsia Pokemon Center, man | Paralyze Heal |
+| S5.L08 Part D Subsidies | Fuchsia Pokemon Center, cooltrainer | Awakening |
+| S5.L09 Extra MA Benefits | Fuchsia Mart, gentleman | Ice Heal |
+| S5.L10 MA Bid Data | Safari Zone office, worker | Full Heal |
+| S5.L11 ESRD in MA | Warden's House, fossil display | Ultra Ball |
+
+| Tier | Count | Levels |
+|---|---|---|
+| Wild | 15 (5 each: Venonat, Gloom, Ditto) | L1 |
+| Trainer | 24 | L2-L4 |
+| Gym, loose | 6 | L4-L6 |
+| Koga scenarios | 14 parts, one scenario per Pokemon: Fuchsia Advantage (3, Koffing; rebate, its use, MLR remittance), Muk Medical Group (3, Muk; RBRVS fee, MS-DRG incentive, Part A stay cost), Safari Drug Plan (3, Koffing; 2025 Part D cost sharing, who pays, low-income help), Koga Health (5, Weezing; risk-adjusted pay, ESRD design, bid data critique, supplemental benefit test, RDS vs EGWP advice) | L4-L6 |
+
+**Tested:** all eleven lessons pass the three-pass check (wrong answer, right answer with prize, right again with no second prize); a Route 13 trainer draws from the 24-question Section 5 pool and re-asks a miss; a Fuchsia Gym trainer draws the six gym-tier questions, then trainer-tier overflow; Route 13 grass gives Venonat MC.001, Gloom MC.006 and Ditto MC.011; Koga runs A1, A2 missed twice (Full Restore back to A1), A1 to A3, one overflow, B1 to B3, C1 to C3, D1 to D5, and the Soul Badge is set; GRADES lists seven blocks with "5 Medicare". ROM: 19.7 MB of 32 MB.
+
 ## Decisions made while building (Claude's calls, open to change)
 
 - A missed scenario part is asked again instead of being swapped for another question.
@@ -213,6 +243,8 @@ The block "4 RBC and reinsurance" is an area, like Flow of Funds: Route 7, Celad
 - Placement and prizes of all Section 1 to 4a lessons, including keeping Section 3 off the S.S. Anne.
 - Giovanni's Rocket Hideout battle as the Section 4a midterm, with leader rules but the normal clock. Rocket Hideout trainers stay on the 4a pool as midterm practice.
 - Section 4b as an area (Route 7, Celadon, Pokemon Tower) rather than splitting the section. Route 7 comes before the Celadon lessons, so Growlithe and Vulpix ask the first, most basic RBC questions.
+- Koga gets four scenarios, one per Pokemon (two 3-part Koffing scenarios, Muk, and a 5-part Weezing finale), instead of three.
+- Section 5 lesson spots and prizes, including an Ultra Ball for the last lesson in the Warden's House.
 - The midterm's overflow questions come from the whole Section 4 gym pool, so a 4b question can appear at Giovanni.
 - A fast (critical) answer can finish a leader's Pokemon early, so the last part of a scenario is sometimes never asked (seen with Surge Health part e).
 - Section 2 keeps Spearow on its GH 101 bank, since it also lives on Routes 3 and 22.
@@ -220,8 +252,8 @@ The block "4 RBC and reinsurance" is an area, like Flow of Funds: Route 7, Celad
 
 ## Backlog from this slice
 
-- GRADES holds at most 96 topics (58 used). Sections 5 to 8 need about 40 more: raise the limit or merge topics before Section 8.
-- Numeric options are sorted, so the right answer sits in B or C more often (Section 4b: B 36, C 22, A 16, D 16). Balance by picking distractors on both sides.
+- GRADES holds at most 96 topics (69 used). Sections 6 to 8 need about 30 more: raise the limit or merge topics before Section 8.
+- Numeric options are sorted, so the right answer sits in B or C more often (Section 4b: B 36, C 22, A 16, D 16; Section 5: B 21, C 16, D 13, A 9). Balance by picking distractors on both sides.
 - Keep the midterm overflow to 4a gym rows only.
 
 - Weight GRADES by question level, or grade wild and trainer tiers apart.
