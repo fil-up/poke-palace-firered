@@ -19,7 +19,7 @@ Step 4 fills the eight sections with GH 201-U questions and lessons, one playabl
 | 4i | Section 8 ACA (Giovanni; GI Ch. 19, GH201-405): questions, five Giovanni scenarios, eight lessons on Sevii Islands 1 to 3; Route 22 stays Section 1 until the seventh badge | Built, in review |
 | 4j | Town-map progress view: SELECT on GRADES opens the town map with each place's percent and category | Built, in review |
 | 4k | Elite Four mock exam: two sections per member, Champion mixes all eight and ends on your weakest section | Built, in review |
-| 4l | Full playtest pass | Planned |
+| 4l | Playtest audit: every trainer map, wild species and leader checked; Sevii 4 to 7 post-game review | Built, in review |
 
 ## Slice 4a: what a player meets from Pallet Town to Brock
 
@@ -348,6 +348,17 @@ Fixed on the way: two foes of the same species in a row (Lance's two Dragonairs)
 
 **Tested:** Lorelei (15 questions, all Sections 1 and 2), Agatha (15, Sections 5 and 6, all gym tier), Lance (15, 14 gym tier then one ACA trainer-tier question; the second Dragonair took three answers), Champion with Section 5 poked weakest (17 answers over seven sections; Charizard asked Koga's "Koga Health" D1 to D5 at half damage, then two overflow questions). Giovanni's gym run and a Kindle Road trainer re-run unchanged. Bruno not run (same code path as the other three). Logs: project files `gh201u/step4/e4-*-run.txt`.
 
+## Slice 4l: Playtest audit and post-game review
+
+A scripted audit of the whole game against the content (full list: project files `gh201u/step4/playtest-audit.txt`):
+
+- **Leaders:** every gym leader has one scenario per Pokemon, the last one five parts (Brock 2, Misty 2, Surge 3, Erika 3, Koga 4, Sabrina 4, Blaine 4, Giovanni 5).
+- **Trainer maps:** 16 maps with trainers were in no section and fell back to Section 1: all on Sevii Islands 4 to 7 (post-game). Fixed: their trainers now ask a mixed review sample of every section's trainer and gym tiers. Tested on Five Island Resort Gorgeous (Swimmer Rayna: review pool of 100, a Medicaid question, a miss re-asked).
+- **Wild species:** 107 species have no 201-U bank and still ask GH 101 questions, which are not graded. Most are water and fishing encounters (Psyduck, Magikarp, Gyarados, Tentacool, Horsea, Krabby, Goldeen, Poliwag) plus Golbat and Spearow on land. Left open: see backlog.
+- **Bug fixed:** two same-species foes in a row counted as one (slice 4k).
+
+What a headless run cannot judge, and only a real playthrough can: pacing between lessons and gyms, whether gym clocks feel fair, and question difficulty.
+
 ## Decisions made while building (Claude's calls, open to change)
 
 - A missed scenario part is asked again instead of being swapped for another question.
@@ -376,6 +387,7 @@ Fixed on the way: two foes of the same species in a row (Lance's two Dragonairs)
 - GRADES holds at most 96 topics (95 used). Any new topic needs the limit raised (it is part of the save layout).
 - Town map: per-route percent (needs results saved per map, a new save field); green and red percent colors like GRADES; open a place's weakest lesson from the map.
 - Mock exam: a score screen after the Champion (percent per section for the run); a timed mode closer to the real sitting; let the player pick the Elite Four order of sections.
+- Wild species with no 201-U bank (107, mostly water and fishing, plus Golbat and Spearow) ask ungraded GH 101 questions. Option: give them the wild tier of the section they are met in.
 - Numeric options are sorted, so the right answer sits in B or C more often (Section 4b: B 36, C 22, A 16, D 16; Section 5: B 21, C 16, D 13, A 9). Balance by picking distractors on both sides.
 - Keep the midterm overflow to 4a gym rows only.
 
