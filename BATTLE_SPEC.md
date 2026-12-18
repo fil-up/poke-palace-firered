@@ -151,3 +151,7 @@ This preserves:
 * the normal battle flow
 * without fighting the move database
 
+
+## Phase 16 additions
+
+Question counts per fight, the gym lock-in and the no-healing rule are in `.planning/phases/16-gh201u-learning-overhaul/16-STEP3-BATTLE-RULES.md`.
