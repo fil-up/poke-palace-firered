@@ -8,7 +8,7 @@ Step 4 fills the eight sections with GH 201-U questions and lessons, one playabl
 |-------|---------|--------|
 | 4a | Pipeline v2 + Section 1 Reserving 101 questions (GI Ch. 39) | Built, in review |
 | 4a+ | Section 1 lessons on NPCs (Viridian, Pewter) | Built, in review |
-| 4b | Section 1 Flow of Funds (Pewter Museum; SN102, SN103, CAN13) | Planned |
+| 4b | Section 1 Flow of Funds (Pewter Museum lessons, Route 3 questions; GH201-102, Getzen, SOA/CIA Canada report) | Built, in review |
 | 4c-4i | Sections 2 to 8 in curriculum order (see 16-CURRICULUM-MAP.md) | Planned |
 | 4j | Town-map progress view, Elite Four mock exam, full playtest | Planned |
 
@@ -53,13 +53,51 @@ Nine lessons, one per GRADES topic, sit on NPCs and signs the player passes betw
 - Order on the road matches the order the wild questions arrive: the school and the Pokemon Center cover what Route 1 and Route 2 ask, the forest signs cover what the forest trainers ask, and the two Pewter signs cover the development method and method choice that Brock's scenarios lean on.
 - The lessons replace flavor text only (the notebook pages, three of the five forest tip signs, the Pewter EXP tip, two Pokemon Center lines). The gym sign keeps its leader line and Fame Checker entry.
 - A lesson result is not written to GRADES. Only battle answers are graded.
-- ROM after this slice: 16,599,164 bytes, about 178 KB under 16 MB. The eight new lessons cost about 549 KB. Slice 4b moves the ROM to the 32 MB size.
+- ROM after this slice: 16,599,164 bytes, about 178 KB under 16 MB. The eight new lessons cost about 549 KB. Slice 4b moved the ROM to the 32 MB size.
+
+## Slice 4b: Flow of Funds
+
+Flow of Funds is the standalone half of Brock's section. It is taught in the Pewter Museum, practiced on Route 3, and its hardest questions sit in the Pewter Gym pool.
+
+- **Lessons (Pewter Museum, 50 entry fee as in the original game)**: ten decks, one per GRADES topic.
+
+| Lesson | Spot | Prize |
+|--------|------|-------|
+| S1.F01 Supply, Demand & Price | 1F, Aerodactyl fossil case | Potion |
+| S1.F02 Who Pays for Care | 1F, Kabutops fossil case | Poke Ball |
+| S1.F07 Income & Spending | 1F, old man | Repel |
+| S1.F03 Agency & Licensure | 2F, scientist | Antidote |
+| S1.F04 Physician Supply & Groups | 2F, man near the moon stone | Awakening |
+| S1.F05 Hospital Money Flow | 2F, moon stone case | Escape Rope |
+| S1.F06 Hospital Competition | 2F, space shuttle | Super Potion |
+| S1.F08 Canada: The System | 2F, old man | Great Ball |
+| S1.F09 Canada: Transfers | 2F, little girl | Paralyze Heal |
+| S1.F10 Canada: Sustainability | 2F, her father | Super Potion |
+
+- **Wild (Route 3)**: Jigglypuff, Sandshrew and Bulbasaur each carry five Level 1 questions, in lesson order (economics and financing, then providers, then Canada). Spearow keeps its old GH 101 questions because it also lives on Route 22, before the museum.
+- **Trainers (Route 3, eight of them)**: one question per Pokemon from 29 trainer-tier questions (explain, compare, apply, calculate).
+- **Pewter Gym**: the 11 gym-tier Flow of Funds questions (calculate, critique, assess, recommend) join the six Reserving 101 ones in the gym pool, so the gym trainer and Brock's overflow questions mix both blocks. Brock's two scenarios stay Reserving 101.
+- **GRADES**: a second block, "1 Flow of Funds", with ten lessons. Existing saves keep their record, because the new topics were added at the end.
+
+| Tier | Count | Levels |
+|------|-------|--------|
+| Wild | 15 | L1 |
+| Trainer | 29 | L2-L4 |
+| Gym, loose | 11 | L4-L6 |
+
+**How it is wired: areas.** A topic block can now live on a few maps inside a section instead of everywhere in it (`areas` in `config_201u.json`). An area has its own trainer and wild pools; its gym-tier questions still go to the section's gym. Without this, Viridian Forest trainers would have asked Flow of Funds questions before the player reaches the museum. The same mechanism will carry Erika's two blocks and the Sevii Islands ACA overflow.
+
+**Sources.** GH201-102 and the SOA/CIA report were read from Phil's study folder. The Getzen excerpt (GH201-103, a 52 MB scan) was not downloaded; its questions and lessons follow the page-referenced notes in Phil's Study Map workbook.
+
+**ROM size.** The ROM is now padded to 32 MB (17.2 MB used). The 16 MB build was 178 KB from full after the Reserving 101 lessons.
 
 ## Decisions made while building (Claude's calls, open to change)
 
 - A missed scenario part is asked again instead of being swapped for another question.
 - The model "Exam answer" line is shown after the explanation only on trainer and gym questions that are not calculations (on wild questions and calculations it repeated the explanation).
 - Wild questions count toward a lesson's grade the same as harder ones, so a lesson can reach "mastered" on Route 1 questions alone. Weighting by tier is a backlog idea.
+- Flow of Funds gym-tier questions are asked in the Pewter Gym, before the player has practiced the block on Route 3. The museum lessons come first, but a player who skips the museum meets them cold.
+- Placement and prizes of all nineteen Section 1 lessons.
 - Questions are kept to three lines on screen where possible, so R is not needed to read the ask. Dollar signs are written as K and M because the game font has no dollar sign.
 
 ## Backlog from this slice
@@ -68,5 +106,7 @@ Nine lessons, one per GRADES topic, sit on NPCs and signs the player passes betw
 - Show exhibits (tables, memos) as images in battle for the longer scenarios.
 - Drop the unused GH 101 questions from the ROM once every section is filled.
 - Sort GRADES lessons weakest first.
+- A harder last question for each Route 3 trainer, drawn from the gym tier, so the block has a capstone after practice.
+- Give Spearow a bank of its own once a later block needs a Route 4 or Route 22 species.
 - Link a lesson to its GRADES row (open the lesson for a weak topic from the GRADES screen).
 - Shrink lesson images (shared tiles across cards) if ROM size ever matters.
