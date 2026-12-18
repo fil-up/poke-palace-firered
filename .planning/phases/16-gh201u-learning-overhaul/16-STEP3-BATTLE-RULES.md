@@ -32,7 +32,20 @@ Battles are a race against the clock. The foe only attacks after a wrong answer 
 - **Right answer:** the explanation is headed "Correct!", then your move plays.
 - **Two wrong answers in a row in a gym or the League** (playtest round 2, Phil's ask): on the second one the foe's trainer uses a FULL RESTORE instead of attacking ("LEADER BROCK used FULL RESTORE!"). The foe's HP bar is the progress bar, so the questions already answered on that Pokémon start over. You still take the confusion eighth. A right answer resets the streak, and so does the Full Restore. It is only used when there is progress to wipe, so two misses on a fresh Pokémon just mean two normal hits. The foe does not act on a turn where your Pokémon faints (confusion knockout or time-out), so in that case the Full Restore comes on the next miss. `QUIZ_FULL_RESTORE_WRONG_STREAK` in `include/quiz/quiz_timer.h` (0 turns it off). Fights with one question per Pokémon never trigger it.
 - **The clock starts fresh on every question** (checked in round 2): it stops the moment an answer is locked in, does not run during the explanation or the animations, and restarts with nothing carried over when the next question appears. HP already lost does not come back, so a Pokémon at a quarter of its HP has a quarter of the time.
-- **Inside a locked gym the clock runs 3 times slower** (a full bar lasts about 6 minutes; measured in round 3: 434 seconds on a long question, 4 to 10 minutes across the bank). EMU SPEED has to match the speed the emulator is really running at during the battle: set to 2.3x but played at normal speed, every bar lasts 2.3 times longer. HP never comes back in a gym, so the whole team's HP is one time bank for every question in the building. At the normal rate Giovanni's gym (about 65 questions at the current counts) would allow 11 seconds a question with six healthy Pokémon; at 3x it allows about 33, before any wrong answers. Set `QUIZ_TIMER_GYM_MULTIPLIER` to 1 for the same clock everywhere. Phil confirmed the 3x multiplier on 2026-12-18; it was set when the clock was 3 minutes, so late gyms are the place to watch in playtests.
+- **Inside a locked gym the clock is stretched per gym** (playtest round 3; it was a flat 3x). HP never comes back in a gym, so the whole team's HP is one time bank for every question in the building. The stretch is the number of questions the gym asks divided by 6, so a full team of six gets one normal question clock (about 2 minutes) per question on average, before misses. It is counted at run time from the gym's trainer parties and the question counts in `trainer_scaling.h`, never below 2x. Tunables: `QUIZ_TIMER_GYM_TEAM_SIZE`, `QUIZ_TIMER_GYM_MIN_STRETCH`. EMU SPEED has to match the speed the emulator is really running at during the battle: set to 2.3x but played at normal speed, every bar lasts 2.3 times longer.
+
+| Gym | Trainers | Pokémon | Questions | Clock stretch | Full bar, typical question |
+|---|---|---|---|---|---|
+| Pewter | 1 + Brock | 4 | 12 | 2.0x | 4 min |
+| Cerulean | 2 + Misty | 5 | 14 | 2.3x | 4.7 min |
+| Vermilion | 3 + Lt. Surge | 8 | 21 | 3.5x | 7 min |
+| Celadon | 7 + Erika | 21 | 47 | 7.8x | 15.7 min |
+| Fuchsia | 6 + Koga | 18 | 42 | 7.0x | 14 min |
+| Saffron | 7 + Sabrina | 20 | 46 | 7.7x | 15.3 min |
+| Cinnabar | 7 + Blaine | 20 | 46 | 7.7x | 15.3 min |
+| Viridian | 8 + Giovanni | 29 | 65 | 10.8x | 21.7 min |
+
+With fewer than six Pokémon the average drops in proportion (four Pokémon at Pewter: 80 seconds a question). A miss still costs a quarter of a bar, so in the late gyms a miss burns several minutes of clock.
 - **Emulator speed.** The game only sees frames, so OPTION has a new row, **EMU SPEED** (1.0x to 8.0x in steps of 0.1). The clock is stretched by that factor, so it always runs in the player's own seconds. It is saved with the game; old saves read 1.0x. To make room for an eighth row the separate "OPTION" title box is gone and the title sits on the top bar.
 
 **Music at fast-forward (playtest round 1).** An emulator at 2.3x plays the music 2.3 times faster and about 14 semitones higher. With EMU SPEED set, the game plays the background music that much slower and lower, so the emulator's speed-up brings it back to the original. What to expect:
