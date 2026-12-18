@@ -12,7 +12,7 @@ Step 4 fills the eight sections with GH 201-U questions and lessons, one playabl
 | 4c | Section 2 Reserving calc (Misty; GH201-100 Health Reserves): questions, Misty scenarios, eight lessons Route 4 to Cerulean | Built, in review |
 | 4d | Section 3 Beyond IBNR (Lt. Surge; non-IBNR reserves, PDR paper 2007, ASOPs 5, 42, 7, 23, 41): questions, Surge scenarios, ten lessons Route 5 to Vermilion | Built, in review |
 | 4e | Section 4a Financial statements (Erika, first half; GH201-400, Read.Think.Write, ASOP 21): questions, Giovanni midterm in the Rocket Hideout, eleven lessons Route 9 to Route 8 | Built, in review |
-| 4e+ | Section 4b RBC, reinsurance, performance (Celadon; Erika's gym tests 4a and 4b) | Planned |
+| 4e+ | Section 4b RBC, reinsurance, performance (GI 41, GI 43, GH201-101/401/402): questions as a Route 7, Celadon and Pokemon Tower area, Erika scenarios on both halves, ten Celadon lessons | Built, in review |
 | 4f-4i | Sections 5 to 8 in curriculum order (see 16-CURRICULUM-MAP.md) | Planned |
 | 4j | Town-map progress view, Elite Four mock exam, full playtest | Planned |
 
@@ -176,6 +176,34 @@ Sources: GH201-400 (insurer financial statements, statutory vs GAAP), Read. Thin
 
 **Tested:** all eleven lessons (wrong answer gives nothing, right gives the prize once, repeat gives nothing); a Route 9 trainer draws from the 35-question Section 4 pool and re-asks a miss; Rock Tunnel Onix asks S4.FS.016-018 and Machop S4.FS.013; Giovanni runs all three midterm scenarios in order, two misses send him back to part (a) with a Full Restore, overflow comes from the Section 4 gym pool, and the battle ends. ROM: 18.7 MB of 32 MB.
 
+## Slice 4e+: Section 4b, RBC, reinsurance and performance (Erika)
+
+Sources: GI Ch. 41 (Health RBC formulas), GH201-101 (group and health reinsurance primer), GH201-401 (structured reinsurance), GH201-402 (RBC calculation examples) and GI Ch. 43 (financial and operational performance), all via Phil's Study Map notes.
+
+The block "4 RBC and reinsurance" is an area, like Flow of Funds: Route 7, Celadon (not its gym, and not the Rocket Hideout, which keeps the 4a pool as midterm practice) and the Pokemon Tower. Their trainers ask the block's 40 trainer questions; Growlithe and Vulpix (Route 7) carry the first lessons and Gastly, Cubone and Haunter (Tower) the later ones. Gym-tier rows join the Section 4 gym pool, so Celadon Gym trainers and the midterm overflow mix both halves. Erika's scenarios test both halves.
+
+| Lesson | Spot | Prize |
+|---|---|---|
+| S4.L12 Why RBC? | Dept Store 1F floor guide | Potion |
+| S4.L13 The RBC Formula | Dept Store 2F floor sign | Poke Ball |
+| S4.L14 H2 Underwriting | Dept Store 4F, man | Antidote |
+| S4.L15 The Other H's | Dept Store 5F floor sign | Super Potion |
+| S4.L16 RBC Shortcuts | Dept Store roof, cooltrainer | Great Ball |
+| S4.L17 Reinsurance Types | Celadon Trainer Tips sign | Repel |
+| S4.L18 Risk Transfer | Condominiums 3F computer | Escape Rope |
+| S4.L19 Structured Re | Game Corner, balding man | Full Heal |
+| S4.L20 ROE and DuPont | Celadon Pokemon Center, youngster | Paralyze Heal |
+| S4.L21 Performance Ratios | Restaurant, man at the counter | Ice Heal |
+
+| Tier | Count | Levels |
+|---|---|---|
+| Wild | 25 (5 each: Growlithe, Vulpix, Gastly, Cubone, Haunter) | L1 |
+| Trainer | 40 | L2-L4 |
+| Gym, loose | 14 (plus the 4 from 4a) | L4-L6 |
+| Erika scenarios | 11 parts: Celadon Health (3, Victreebel; RBC ratio and action level), Tangela Re (3, Tangela; quote data, ERD, ceded claims), Erika Mutual (5, Vileplume; ratios, DuPont, RBC, structured reinsurance critique) | L4-L6 |
+
+**Tested:** all ten lessons pass the three-pass check; a Pokemon Tower channeler draws from the 40-question area pool and re-asks a miss; a Celadon Gym trainer draws gym-tier questions from both halves; Route 7 Growlithe asks RB.001-003 and Vulpix starts at RB.006; Erika runs A1, A2 missed twice (Full Restore back to A1), A1 to A3, one overflow, B1 to B3, C1 to C5, and the badge is set; Giovanni's midterm still runs end to end; GRADES lists six blocks. ROM: 19.2 MB of 32 MB.
+
 ## Decisions made while building (Claude's calls, open to change)
 
 - A missed scenario part is asked again instead of being swapped for another question.
@@ -184,11 +212,17 @@ Sources: GH201-400 (insurer financial statements, statutory vs GAAP), Read. Thin
 - Flow of Funds gym-tier questions are asked in the Pewter Gym, before the player has practiced the block on Route 3. The museum lessons come first, but a player who skips the museum meets them cold.
 - Placement and prizes of all Section 1 to 4a lessons, including keeping Section 3 off the S.S. Anne.
 - Giovanni's Rocket Hideout battle as the Section 4a midterm, with leader rules but the normal clock. Rocket Hideout trainers stay on the 4a pool as midterm practice.
+- Section 4b as an area (Route 7, Celadon, Pokemon Tower) rather than splitting the section. Route 7 comes before the Celadon lessons, so Growlithe and Vulpix ask the first, most basic RBC questions.
+- The midterm's overflow questions come from the whole Section 4 gym pool, so a 4b question can appear at Giovanni.
 - A fast (critical) answer can finish a leader's Pokemon early, so the last part of a scenario is sometimes never asked (seen with Surge Health part e).
 - Section 2 keeps Spearow on its GH 101 bank, since it also lives on Routes 3 and 22.
 - Questions are kept to three lines on screen where possible, so R is not needed to read the ask. Dollar signs are written as K and M because the game font has no dollar sign.
 
 ## Backlog from this slice
+
+- GRADES holds at most 96 topics (58 used). Sections 5 to 8 need about 40 more: raise the limit or merge topics before Section 8.
+- Numeric options are sorted, so the right answer sits in B or C more often (Section 4b: B 36, C 22, A 16, D 16). Balance by picking distractors on both sides.
+- Keep the midterm overflow to 4a gym rows only.
 
 - Weight GRADES by question level, or grade wild and trainer tiers apart.
 - Show exhibits (tables, memos) as images in battle for the longer scenarios.
