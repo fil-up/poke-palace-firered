@@ -43,15 +43,15 @@ Nine lessons, one per GRADES topic, sit on NPCs and signs the player passes betw
 | S1.L01 Dates & Lags | Viridian School blackboard (Step 2) | 14 | Potion |
 | S1.L02 Unpaid Claim Pieces | Viridian School notebook | 7 | Poke Ball |
 | S1.L03 Basis, Margin & Controls | Viridian Pokemon Center gentleman | 7 | Antidote |
-| S1.L04 What Moves the Lags | Viridian Forest, first Trainer Tips sign | 10 | Potion |
-| S1.L05 Reserve Cells & LAE | Viridian Forest, second Trainer Tips sign | 8 | Poke Ball |
-| S1.L06 Reserve Methods | Viridian Forest, last Trainer Tips sign | 8 | Paralyze Heal |
+| S1.L04 What Moves the Lags | Viridian Forest, sign on the path east of the entrance (39,59) | 10 | Potion |
+| S1.L05 Reserve Cells & LAE | Viridian Forest, sign in the middle (28,44) | 8 | Poke Ball |
+| S1.L06 Reserve Methods | Viridian Forest, sign on the west path before the exit (9,29) | 8 | Paralyze Heal |
 | S1.L07 Development Method | Pewter City Trainer Tips sign | 10 | Super Potion |
 | S1.L08 Stochastic Reserving | Pewter Pokemon Center gentleman | 10 | Awakening |
 | S1.L09 Picking a Method | Pewter Gym sign | 8 | Great Ball |
 
 - Order on the road matches the order the wild questions arrive: the school and the Pokemon Center cover what Route 1 and Route 2 ask, the forest signs cover what the forest trainers ask, and the two Pewter signs cover the development method and method choice that Brock's scenarios lean on.
-- The lessons replace flavor text only (the notebook pages, three forest tips, the Pewter EXP tip, two Pokemon Center lines). The gym sign keeps its leader line and Fame Checker entry.
+- The lessons replace flavor text only (the notebook pages, three of the five forest tip signs, the Pewter EXP tip, two Pokemon Center lines). The gym sign keeps its leader line and Fame Checker entry.
 - A lesson result is not written to GRADES. Only battle answers are graded.
 - ROM after this slice: 16,599,164 bytes, about 178 KB under 16 MB. The eight new lessons cost about 549 KB. Slice 4b moves the ROM to the 32 MB size.
 
