@@ -16,7 +16,8 @@ Step 4 fills the eight sections with GH 201-U questions and lessons, one playabl
 | 4f | Section 5 Medicare (Koga; GI Ch. 9, GH201-403 Part D, GH201-404 ESRD, Health Watch MA articles): questions, four Koga scenarios, eleven lessons Route 12 to Fuchsia | Built, in review |
 | 4g | Section 6 Regulation (Sabrina; GI 4, 15, 16, 17, four The Actuary drug articles, stand-in for GH201-408): questions, four Sabrina scenarios, ten lessons in Saffron and Silph Co | Built, in review |
 | 4h | Section 7 Medicaid (Blaine; GI Ch. 9 Medicaid pages, GH201-406, ASOP 49): questions, four Blaine scenarios, eight lessons on Routes 16 and 18 and Cinnabar | Built, in review |
-| 4i | Section 8 in curriculum order (see 16-CURRICULUM-MAP.md) | Planned |
+| 4i | Section 8 ACA (Giovanni; GI Ch. 19, GH201-405): questions, five Giovanni scenarios, eight lessons on Sevii Islands 1 to 3; Route 22 stays Section 1 until the seventh badge | Built, in review |
+| 4j | Town-map progress view, Elite Four mock exam, playtest | Planned |
 | 4j | Town-map progress view, Elite Four mock exam, full playtest | Planned |
 
 ## Slice 4a: what a player meets from Pallet Town to Brock
@@ -292,6 +293,32 @@ Right answers are spread evenly over A to D (15 each): the author script now pla
 
 **Tested:** all eight lessons pass the three-pass check; Pokemon Mansion 1F Scientist Ted draws from the 25-question pool and re-asks a miss; Cinnabar Gym Super Nerd Zac draws gym-tier questions; Route 16 Doduo asks MD.001 to MD.003 in order; Route 21 Tangela asks its own bank; Blaine runs A1, A2 missed twice (Full Restore back to A1), A1 to A3, one overflow, B1 to B3, C1 to C3, D1 to D5, and the Volcano Badge is set; GRADES lists nine blocks with "7 Medicaid". ROM: 20.5 MB of 32 MB.
 
+## Slice 4i: Section 8, ACA (Giovanni)
+
+Sources: GI Ch. 19 (the Affordable Care Act) and GH201-405 ("A Hard Pill to Swallow", the ACA subsidy math). Both via Phil's Study Map notes. GI Ch. 19 is current to about 2020, so questions use the reading's rules (PTC 100-400% FPL, individual mandate penalty before it went to zero).
+
+Viridian has almost no room, so the ACA is taught on One, Two and Three Island, which the game opens right after Blaine (per the curriculum map). Section 8 trainers are on Sevii Islands 1 to 3, Route 22 and 23, Victory Road and in Giovanni's gym. Route 22 now counts as Section 1 until the seventh badge, so the rival's first fight there still asks Section 1 questions (checked in test: pool 1 early, pool 8 late).
+
+| Lesson | Spot | Prize |
+|---|---|---|
+| S8.L01 ACA Early Reforms | One Island sign | Max Potion |
+| S8.L02 Rating Rules, EHB | One Island Pokemon Center, hiker | Ultra Ball |
+| S8.L03 Exchanges, Metals | Kindle Road, Ember Spa sign | Max Repel |
+| S8.L04 The Three Rs | Ember Spa, old man | Max Revive |
+| S8.L05 Subsidies, Mandates | Two Island sign | Full Restore |
+| S8.L06 Taxes, Waivers | Two Island Pokemon Center, kid | PP Up |
+| S8.L07 Subsidy Math | Three Island Pokemon Center, rocker | Max Elixir |
+| S8.L08 Silver Loading, RA | Three Island Mart, bug catcher | Rare Candy |
+
+| Tier | Count | Levels |
+|---|---|---|
+| Wild | 15: Ponyta, Exeggcute, Machoke, Arbok, Marowak (3 each) | L1 |
+| Trainer | 34 | L2-L4 |
+| Gym, loose | 8 | L5-L6 |
+| Giovanni scenarios | 17 parts, one per Pokemon: Viridian Health (3, Rhyhorn; age rating cap, tobacco cap, MLR rebate), Rocket Exchange (3, Dugtrio; metal level from AV, CSR variant, marketplace type), Earth Badge Mutual (3, Nidoqueen; transitional reinsurance with a cap, corridor proration, risk adjustment critique), Nidoking Benefits (3, Nidoking; employer mandate, Cadillac tax, small business credit), Giovanni Health (5, Rhyhorn; contribution, subsidy, net premium, the lower-rates paradox, competition critique) | L5-L6 |
+
+**Tested:** all eight lessons pass the three-pass check (the One Island Pokemon Center test skips Celio's first-visit scene); Kindle Road Swimmer Garrett draws from the 34-question pool and re-asks a miss; Viridian Gym Cooltrainer Samuel draws gym-tier questions; Kindle Road Ponyta asks AC.001 to AC.003 in order; Victory Road Marowak and Arbok ask their banks; the early Route 22 rival asks Section 1 and the late one Section 8; Giovanni runs A1, A2 missed twice (Full Restore back to A1), A1 to A3, one overflow, B1 to B3, C1 to C3, D1 to D3, E1 to E5, and the Earth Badge is set; GRADES lists ten blocks with "8 ACA". ROM: 20.9 MB of 32 MB.
+
 ## Decisions made while building (Claude's calls, open to change)
 
 - A missed scenario part is asked again instead of being swapped for another question.
@@ -305,6 +332,9 @@ Right answers are spread evenly over A to D (15 each): the author script now pla
 - Section 6 has no wild tier (Saffron has no grass); its easy questions are trainer rows at L2 instead.
 - Section 7 wild questions ride on Doduo, Seel, Grimer, Koffing and Tangela. Other species on those maps keep their earlier banks (Growlithe and Vulpix in the Mansion ask RBC questions, Raticate asks Section 3), which works as review.
 - The Research Room computer still shows its legendary bird e-mail before the Section 7 risk adjustment lesson.
+- Giovanni gets five scenarios, one per Pokemon (four 3-part, a 5-part finale on the subsidy math).
+- Route 22 is Section 1 until the seventh badge (code change in section_config.c), so the first rival fight is not an ACA exam.
+- Section 8 wild questions ride on Ponyta and Exeggcute (Sevii) and Machoke, Arbok and Marowak (Victory Road area). Species with no bank yet (Spearow, Psyduck, Golbat) keep GH 101 questions.
 - The gene therapy lesson and questions use the unofficial GH201-408 stand-in notes; swap them if Phil gets the real note.
 - Section 5 lesson spots and prizes, including an Ultra Ball for the last lesson in the Warden's House.
 - The midterm's overflow questions come from the whole Section 4 gym pool, so a 4b question can appear at Giovanni.
@@ -314,7 +344,7 @@ Right answers are spread evenly over A to D (15 each): the author script now pla
 
 ## Backlog from this slice
 
-- GRADES holds at most 96 topics (87 used). Section 8 must fit in 9 or the limit must go up.
+- GRADES holds at most 96 topics (95 used). Any new topic needs the limit raised (it is part of the save layout).
 - Numeric options are sorted, so the right answer sits in B or C more often (Section 4b: B 36, C 22, A 16, D 16; Section 5: B 21, C 16, D 13, A 9). Balance by picking distractors on both sides.
 - Keep the midterm overflow to 4a gym rows only.
 
