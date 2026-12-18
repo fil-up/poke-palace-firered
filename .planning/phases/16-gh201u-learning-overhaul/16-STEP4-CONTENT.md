@@ -7,7 +7,7 @@ Step 4 fills the eight sections with GH 201-U questions and lessons, one playabl
 | Slice | Content | Status |
 |-------|---------|--------|
 | 4a | Pipeline v2 + Section 1 Reserving 101 questions (GI Ch. 39) | Built, in review |
-| 4a+ | Section 1 lessons on NPCs (Viridian, Pewter) | Next |
+| 4a+ | Section 1 lessons on NPCs (Viridian, Pewter) | Built, in review |
 | 4b | Section 1 Flow of Funds (Pewter Museum; SN102, SN103, CAN13) | Planned |
 | 4c-4i | Sections 2 to 8 in curriculum order (see 16-CURRICULUM-MAP.md) | Planned |
 | 4j | Town-map progress view, Elite Four mock exam, full playtest | Planned |
@@ -34,6 +34,27 @@ Step 4 fills the eight sections with GH 201-U questions and lessons, one playabl
 
 Sources: GI Ch. 39 page references on every row. Twelve rows reuse the Step 1 sample set; four carry a `Seed_Of` past-exam reference.
 
+## Slice 4a+: Section 1 lessons
+
+Nine lessons, one per GRADES topic, sit on NPCs and signs the player passes between Viridian City and Brock. Each is a deck of image cards walked with the D-pad, L and R, and ends in one check question. The first right answer on each gives a small item once.
+
+| Lesson | Spot | Cards | Prize |
+|--------|------|-------|-------|
+| S1.L01 Dates & Lags | Viridian School blackboard (Step 2) | 14 | Potion |
+| S1.L02 Unpaid Claim Pieces | Viridian School notebook | 7 | Poke Ball |
+| S1.L03 Basis, Margin & Controls | Viridian Pokemon Center gentleman | 7 | Antidote |
+| S1.L04 What Moves the Lags | Viridian Forest, first Trainer Tips sign | 10 | Potion |
+| S1.L05 Reserve Cells & LAE | Viridian Forest, second Trainer Tips sign | 8 | Poke Ball |
+| S1.L06 Reserve Methods | Viridian Forest, last Trainer Tips sign | 8 | Paralyze Heal |
+| S1.L07 Development Method | Pewter City Trainer Tips sign | 10 | Super Potion |
+| S1.L08 Stochastic Reserving | Pewter Pokemon Center gentleman | 10 | Awakening |
+| S1.L09 Picking a Method | Pewter Gym sign | 8 | Great Ball |
+
+- Order on the road matches the order the wild questions arrive: the school and the Pokemon Center cover what Route 1 and Route 2 ask, the forest signs cover what the forest trainers ask, and the two Pewter signs cover the development method and method choice that Brock's scenarios lean on.
+- The lessons replace flavor text only (the notebook pages, three forest tips, the Pewter EXP tip, two Pokemon Center lines). The gym sign keeps its leader line and Fame Checker entry.
+- A lesson result is not written to GRADES. Only battle answers are graded.
+- ROM after this slice: 16,599,164 bytes, about 178 KB under 16 MB. The eight new lessons cost about 549 KB. Slice 4b moves the ROM to the 32 MB size.
+
 ## Decisions made while building (Claude's calls, open to change)
 
 - A missed scenario part is asked again instead of being swapped for another question.
@@ -47,3 +68,5 @@ Sources: GI Ch. 39 page references on every row. Twelve rows reuse the Step 1 sa
 - Show exhibits (tables, memos) as images in battle for the longer scenarios.
 - Drop the unused GH 101 questions from the ROM once every section is filled.
 - Sort GRADES lessons weakest first.
+- Link a lesson to its GRADES row (open the lesson for a weak topic from the GRADES screen).
+- Shrink lesson images (shared tiles across cards) if ROM size ever matters.
