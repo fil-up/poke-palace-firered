@@ -17,20 +17,31 @@ What the battle rework changed in the game code (`pokefirered` submodule). The a
 
 All of these are `#define`s at the top of `include/quiz/trainer_scaling.h`. The old bonuses for evolution stage and evolution-line length are gone.
 
-**Wrong answers in multi-question fights** cost a quarter of your max HP (Step 3b; it was half) and you get a different question, but progress on the current Pokémon is kept (`QUIZ_WRONG_ANSWER_RESETS_PROGRESS` is `FALSE`). Before this step a wrong answer reset the count to zero. With no healing in gyms, HP is already the price, and scenario parts (a) to (e) should not restart from (a).
+**Wrong answers in multi-question fights** cost a quarter of your max HP in two hits (an eighth from confusion, an eighth from the foe's move; see below) and you get a different question, but progress on the current Pokémon is kept (`QUIZ_WRONG_ANSWER_RESETS_PROGRESS` is `FALSE`). Before this step a wrong answer reset the count to zero. With no healing in gyms, HP is already the price, and scenario parts (a) to (e) should not restart from (a).
 
 ## Timed questions and real moves (Step 3b)
 
-Battles are a race against the clock. The foe never attacks, uses items or switches: time is the opponent.
+Battles are a race against the clock. The foe only attacks after a wrong answer (playtest round 1; before that it never attacked) and never uses items or switches: time is the opponent.
 
 **The clock is your HP bar.**
 
 - While a question is waiting for an answer, the active Pokémon loses HP in real time. Time spent in the bag or party screen counts. The clock stops the moment an answer is locked in and does not run while an explanation is on screen.
-- A full bar lasts **105 seconds plus 1 second per 4 characters** of question and answer text, capped at 300. On the 885 questions in the ROM that is 180 seconds for the median question, about 130 for the shortest, and under 225 for nine out of ten.
+- A full bar lasts **70 seconds plus 1 second per 6 characters** of question and answer text, capped at 200. On the 885 questions in the ROM that is 2 minutes for the median question, about 85 seconds for the shortest, and under 150 for nine out of ten. (Playtest round 1: Phil asked for 2 minutes a question, down from 3, since the exam runs about 3.5 minutes a point and a multiple-choice question is about half a point of thinking.)
 - **Out of time:** "CHARMANDER ran out of time!", then it uses STRUGGLE and the recoil faints it. The next Pokémon gets a fresh clock on the same question.
-- **Wrong answer:** "CHARMANDER is confused!", the confusion birds, "It hurt itself in its confusion!", and it loses a quarter of its max HP.
-- **Inside a locked gym the clock runs 3 times slower** (a full bar lasts about 9 minutes). HP never comes back in a gym, so the whole team's HP is one time bank for every question in the building. At the normal rate Giovanni's gym (about 65 questions at the current counts) would allow 17 seconds a question with six healthy Pokémon; at 3x it allows about 50. Set `QUIZ_TIMER_GYM_MULTIPLIER` to 1 for the same clock everywhere. This multiplier was Claude's call.
+- **Wrong answer:** the explanation comes up first, headed "Incorrect.". Then "CHARMANDER is confused!", the confusion birds, "It hurt itself in its confusion!", and it loses an eighth of its max HP. Then the foe attacks with its own move and animation for another eighth. If the foe picked a status move, one of its damaging moves is used instead (Tackle if it knows none), so the hit always looks like a hit. If the confusion damage knocks your Pokémon out, the foe does not attack the replacement. A failed capture question still makes the wild Pokémon flee and it does not attack.
+- **Right answer:** the explanation is headed "Correct!", then your move plays.
+- **Inside a locked gym the clock runs 3 times slower** (a full bar lasts about 6 minutes). HP never comes back in a gym, so the whole team's HP is one time bank for every question in the building. At the normal rate Giovanni's gym (about 65 questions at the current counts) would allow 11 seconds a question with six healthy Pokémon; at 3x it allows about 33, before any wrong answers. Set `QUIZ_TIMER_GYM_MULTIPLIER` to 1 for the same clock everywhere. Phil confirmed the 3x multiplier on 2026-12-18; it was set when the clock was 3 minutes, so late gyms are the place to watch in playtests.
 - **Emulator speed.** The game only sees frames, so OPTION has a new row, **EMU SPEED** (1.0x to 8.0x in steps of 0.1). The clock is stretched by that factor, so it always runs in the player's own seconds. It is saved with the game; old saves read 1.0x. To make room for an eighth row the separate "OPTION" title box is gone and the title sits on the top bar.
+
+**Music at fast-forward (playtest round 1).** An emulator at 2.3x plays the music 2.3 times faster and about 14 semitones higher. With EMU SPEED set, the game plays the background music that much slower and lower, so the emulator's speed-up brings it back to the original. What to expect:
+
+- Tempo is right to within 1 percent at 1.5x, 2.3x and 4.0x (measured on the song clock).
+- Pitch is exact at low speeds. At about 2x and up the Game Boy style square and wave channels cannot go low enough, so their lowest notes play an octave up. The melody and sampled instruments are in tune; the bass can sound thinner.
+- Sound effects, jingles (level up, item get, heal) and cries are not adjusted.
+- If EMU SPEED is set but fast-forward is off, the music sounds slow and low. Set EMU SPEED back to 1.0x to play at normal speed.
+- This assumes the emulator raises pitch when it fast-forwards (mGBA does by default). For one that keeps pitch, set `QUIZ_MUSIC_FIX_PITCH` to `FALSE` in `include/quiz/quiz_timer.h` to slow the music without lowering it.
+
+Code: `src/quiz/music_speed.c`, called once a frame from `src/main.c`; the octave fold is in `MidiKeyToCgbFreq` in `src/m4a.c`.
 
 **Real moves, quiz damage.**
 
@@ -73,5 +84,6 @@ Per the curriculum map (`16-CURRICULUM-MAP.md`):
 - Field moves that heal (Softboiled, Milk Drink) are not blocked. Since Step 3b Pokémon keep their real moves, so this now matters for Chansey and Miltank.
 - The very first rival battle and double battles use the same turn rules but were not retested in Step 3b. The first rival battle runs on the tutorial controller, which never shows the question at the command menu (it was already like that), so its clock never starts.
 - The remaining time is only visible as the HP bar. Idea: show the seconds left.
+- Idea: adjust jingles and sound effects for fast-forward too.
 - Idea: reset a gym's trainers after a blackout so every attempt is a full run.
 - Idea: have the gym guide explain the rules in his own dialogue.
