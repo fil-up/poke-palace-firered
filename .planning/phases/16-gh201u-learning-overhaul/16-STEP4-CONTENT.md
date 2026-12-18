@@ -15,7 +15,8 @@ Step 4 fills the eight sections with GH 201-U questions and lessons, one playabl
 | 4e+ | Section 4b RBC, reinsurance, performance (GI 41, GI 43, GH201-101/401/402): questions as a Route 7, Celadon and Pokemon Tower area, Erika scenarios on both halves, ten Celadon lessons | Built, in review |
 | 4f | Section 5 Medicare (Koga; GI Ch. 9, GH201-403 Part D, GH201-404 ESRD, Health Watch MA articles): questions, four Koga scenarios, eleven lessons Route 12 to Fuchsia | Built, in review |
 | 4g | Section 6 Regulation (Sabrina; GI 4, 15, 16, 17, four The Actuary drug articles, stand-in for GH201-408): questions, four Sabrina scenarios, ten lessons in Saffron and Silph Co | Built, in review |
-| 4h-4i | Sections 7 and 8 in curriculum order (see 16-CURRICULUM-MAP.md) | Planned |
+| 4h | Section 7 Medicaid (Blaine; GI Ch. 9 Medicaid pages, GH201-406, ASOP 49): questions, four Blaine scenarios, eight lessons on Routes 16 and 18 and Cinnabar | Built, in review |
+| 4i | Section 8 in curriculum order (see 16-CURRICULUM-MAP.md) | Planned |
 | 4j | Town-map progress view, Elite Four mock exam, full playtest | Planned |
 
 ## Slice 4a: what a player meets from Pallet Town to Brock
@@ -263,6 +264,34 @@ Saffron has no grass, so the section has no wild tier. Its 55 trainer questions 
 
 **Tested:** all ten lessons pass the three-pass check; Silph Co 2F grunt draws from the 55-question pool and re-asks a miss; Saffron Gym Channeler Stacy draws gym-tier questions; Sabrina runs A1, A2 missed twice (Full Restore back to A1), A1 to A3, B1 to B3, C1 to C3, D1 to D5, and the Marsh Badge is set; GRADES lists eight blocks with "6 Regulation". ROM: 20.2 MB of 32 MB.
 
+## Slice 4h: Section 7, Medicaid (Blaine)
+
+Sources: GI Ch. 9 (Medicaid pages 143-147), GH201-406 (Medicaid managed care rate setting: eligibility, FMAP, MCO rules, cost model, loads, withholds, rate ranges, MLR, corridors, reinsurance, pools, risk adjustment) and its Excel example, and ASOP 49. All via Phil's Study Map notes.
+
+Section 7 runs from Route 16 to Cinnabar. The basics are taught on the bike-road routes, the money and rate-setting lessons on Cinnabar, mostly in the Pokemon Lab. The 25 trainer questions are asked by every Section 7 trainer (Routes 16 to 21, Seafoam, the Mansion and the Cinnabar Gym).
+
+| Lesson | Spot | Prize |
+|---|---|---|
+| S7.L01 Medicaid Basics | Route 16 Cycling Road sign | Hyper Potion |
+| S7.L02 Benefits, Waivers | Route 18 sign | Ultra Ball |
+| S7.L03 FMAP, Funding | Cinnabar Island sign | Max Repel |
+| S7.L04 Managed Care | Cinnabar Pokemon Center, youngster | Revive |
+| S7.L05 Rate Setting | Pokemon Lab, Meeting Room sign | Full Heal |
+| S7.L06 Loads, Withholds | Pokemon Lab, R and D Room sign | Max Potion |
+| S7.L07 MLR, Corridors | Cinnabar Mart, scientist | Max Revive |
+| S7.L08 Risk Adj., ASOP 49 | Research Room computer (after the bird e-mail) | Full Restore |
+
+| Tier | Count | Levels |
+|---|---|---|
+| Wild | 15: Doduo, Seel, Grimer, Koffing, Tangela (3 each) | L1 |
+| Trainer | 25 | L2-L4 |
+| Gym, loose | 6 | L5-L6 |
+| Blaine scenarios | 14 parts, one per Pokemon: Cinnabar Medicaid (3, Growlithe; blended FMAP state share, provider tax, 1915(c) waiver), Volcano MCO (3, Ponyta; cost model PMPM, 15% non-benefit cap, achievable withhold), Mansion Health (3, Rapidash; corridor gain, corridor recoupment, no retroactive corridor), Blaine Health Plan (5, Arcanine; risk-adjusted rate, reinsurance net cost, de minimis change, attainable savings, qualified opinion) | L4-L6 |
+
+Right answers are spread evenly over A to D (15 each): the author script now places each non-numeric answer in the least-used position so far.
+
+**Tested:** all eight lessons pass the three-pass check; Pokemon Mansion 1F Scientist Ted draws from the 25-question pool and re-asks a miss; Cinnabar Gym Super Nerd Zac draws gym-tier questions; Route 16 Doduo asks MD.001 to MD.003 in order; Route 21 Tangela asks its own bank; Blaine runs A1, A2 missed twice (Full Restore back to A1), A1 to A3, one overflow, B1 to B3, C1 to C3, D1 to D5, and the Volcano Badge is set; GRADES lists nine blocks with "7 Medicaid". ROM: 20.5 MB of 32 MB.
+
 ## Decisions made while building (Claude's calls, open to change)
 
 - A missed scenario part is asked again instead of being swapped for another question.
@@ -274,6 +303,8 @@ Saffron has no grass, so the section has no wild tier. Its 55 trainer questions 
 - Section 4b as an area (Route 7, Celadon, Pokemon Tower) rather than splitting the section. Route 7 comes before the Celadon lessons, so Growlithe and Vulpix ask the first, most basic RBC questions.
 - Koga gets four scenarios, one per Pokemon (two 3-part Koffing scenarios, Muk, and a 5-part Weezing finale), instead of three.
 - Section 6 has no wild tier (Saffron has no grass); its easy questions are trainer rows at L2 instead.
+- Section 7 wild questions ride on Doduo, Seel, Grimer, Koffing and Tangela. Other species on those maps keep their earlier banks (Growlithe and Vulpix in the Mansion ask RBC questions, Raticate asks Section 3), which works as review.
+- The Research Room computer still shows its legendary bird e-mail before the Section 7 risk adjustment lesson.
 - The gene therapy lesson and questions use the unofficial GH201-408 stand-in notes; swap them if Phil gets the real note.
 - Section 5 lesson spots and prizes, including an Ultra Ball for the last lesson in the Warden's House.
 - The midterm's overflow questions come from the whole Section 4 gym pool, so a 4b question can appear at Giovanni.
@@ -283,7 +314,7 @@ Saffron has no grass, so the section has no wild tier. Its 55 trainer questions 
 
 ## Backlog from this slice
 
-- GRADES holds at most 96 topics (79 used). Sections 7 and 8 need about 15 more: raise the limit or merge topics before Section 8.
+- GRADES holds at most 96 topics (87 used). Section 8 must fit in 9 or the limit must go up.
 - Numeric options are sorted, so the right answer sits in B or C more often (Section 4b: B 36, C 22, A 16, D 16; Section 5: B 21, C 16, D 13, A 9). Balance by picking distractors on both sides.
 - Keep the midterm overflow to 4a gym rows only.
 
