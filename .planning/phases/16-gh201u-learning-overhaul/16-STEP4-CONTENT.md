@@ -17,8 +17,8 @@ Step 4 fills the eight sections with GH 201-U questions and lessons, one playabl
 | 4g | Section 6 Regulation (Sabrina; GI 4, 15, 16, 17, four The Actuary drug articles, stand-in for GH201-408): questions, four Sabrina scenarios, ten lessons in Saffron and Silph Co | Built, in review |
 | 4h | Section 7 Medicaid (Blaine; GI Ch. 9 Medicaid pages, GH201-406, ASOP 49): questions, four Blaine scenarios, eight lessons on Routes 16 and 18 and Cinnabar | Built, in review |
 | 4i | Section 8 ACA (Giovanni; GI Ch. 19, GH201-405): questions, five Giovanni scenarios, eight lessons on Sevii Islands 1 to 3; Route 22 stays Section 1 until the seventh badge | Built, in review |
-| 4j | Town-map progress view, Elite Four mock exam, playtest | Planned |
-| 4j | Town-map progress view, Elite Four mock exam, full playtest | Planned |
+| 4j | Town-map progress view: SELECT on GRADES opens the town map with each place's percent and category | Built, in review |
+| 4k | Elite Four mock exam, full playtest | Planned |
 
 ## Slice 4a: what a player meets from Pallet Town to Brock
 
@@ -319,6 +319,16 @@ Viridian has almost no room, so the ACA is taught on One, Two and Three Island, 
 
 **Tested:** all eight lessons pass the three-pass check (the One Island Pokemon Center test skips Celio's first-visit scene); Kindle Road Swimmer Garrett draws from the 34-question pool and re-asks a miss; Viridian Gym Cooltrainer Samuel draws gym-tier questions; Kindle Road Ponyta asks AC.001 to AC.003 in order; Victory Road Marowak and Arbok ask their banks; the early Route 22 rival asks Section 1 and the late one Section 8; Giovanni runs A1, A2 missed twice (Full Restore back to A1), A1 to A3, one overflow, B1 to B3, C1 to C3, D1 to D3, E1 to E5, and the Earth Badge is set; GRADES lists ten blocks with "8 ACA". ROM: 20.9 MB of 32 MB.
 
+## Slice 4j: Town-map progress view
+
+Phil's ask: a town map he can scroll that shows his percent per section or route and its category. On the GRADES screen (category list) SELECT now opens the town map. The name box shows the place, its GRADES category's percent right ("--" before any answer), and the category name on a second line. B goes back to GRADES, and B again to the field. The Town Map item and the Fly map are unchanged.
+
+- Which category a place shows comes from where its questions come from: `tools/quiz/build_grades_map.py` reads `section_config.c`, each map's town-map section and the config areas, and writes `src/quiz/grades_map_gen.h` (67 places with a category). Route 3 shows Flow of Funds, Celadon, Route 7 and Pokemon Tower show RBC and reinsurance, Route 22 shows Reserving 101 until the seventh badge and ACA after.
+- A dungeon shows over its town or route only when its category differs (Pokemon Tower over Lavender Town; Fuchsia City, not the Safari Zone).
+- The percent is the whole category's, not the single route's: the save keeps results per topic, not per map. Per-route numbers would need a new save field (backlog).
+
+**Tested:** GRADES shows SELECT MAP; the map opens on Fuchsia City (82%, 5 Medicare); a cursor tour over Pokemon Tower, Route 10, Saffron, Celadon, Route 4 and its Pokemon Center, Route 3, Pewter, Route 22, Indigo Plateau, Victory Road and Cinnabar shows the right name, percent and category; Route 22 shows 8 ACA with the seventh badge; B returns to GRADES with the same numbers and then to the field, and the START menu still opens. Evidence: project files `gh201u/step4/townmap-*.png`.
+
 ## Decisions made while building (Claude's calls, open to change)
 
 - A missed scenario part is asked again instead of being swapped for another question.
@@ -345,6 +355,7 @@ Viridian has almost no room, so the ACA is taught on One, Two and Three Island, 
 ## Backlog from this slice
 
 - GRADES holds at most 96 topics (95 used). Any new topic needs the limit raised (it is part of the save layout).
+- Town map: per-route percent (needs results saved per map, a new save field); green and red percent colors like GRADES; open a place's weakest lesson from the map.
 - Numeric options are sorted, so the right answer sits in B or C more often (Section 4b: B 36, C 22, A 16, D 16; Section 5: B 21, C 16, D 13, A 9). Balance by picking distractors on both sides.
 - Keep the midterm overflow to 4a gym rows only.
 
