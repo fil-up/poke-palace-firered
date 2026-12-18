@@ -62,12 +62,44 @@ Code: `src/quiz/music_speed.c`, called once a frame from `src/main.c`; the octav
 
 - Pokémon keep the moves they learn. Nothing is replaced with Tackle, Scratch, Pound or Cut any more. (Moves already replaced on an old save stay replaced; new moves are learned normally.)
 - A correct answer plays the move you picked, with its real name and animation, and the quiz sets the damage. The move's own effect, accuracy, type match-up and PP are ignored, so GROWL or ROAR can land the knockout.
-- The foe's HP bar is the progress bar. One question: a knockout. Three questions: a third per correct answer. A capture quiz stops at 1 HP and then throws the ball.
+- The foe's HP bar is the progress bar. One question: a knockout. Three questions: a third per correct answer. A capture quiz stops at 1 HP and then throws the ball. Since Step 3c a right answer can count for half, two or four questions: see "Hit strength and the GRADES screen".
 - Two-turn moves (Fly, Dig, Dive, Bounce, Solar Beam, Razor Wind, Sky Attack, Skull Bash, Bide) play both halves back to back.
 - Seven animations leave a sprite hidden or off screen because the real move ends the battle or swaps the sprite. They borrow another animation; the name on screen is still the real move: Roar (Growl), Whirlwind (Gust), Teleport (Confusion), Transform (Pound), Substitute (Tackle), Memento (Night Shade), Baton Pass (Swift).
 - Every answer needs a move slot. A Pokémon with fewer than four moves gets the empty slots filled for the battle only, from its own level-up list (so a level 5 Pikachu shows Tail Whip and Thunder Wave early), then with plain fillers. The Pokémon itself is never changed.
 
 Code: `src/quiz/quiz_timer.c` (clock), `QuizHooks_OverrideMoveScript` and friends in `src/quiz/quiz_hooks.c`, the `BattleScript_Quiz*` scripts at the end of `data/battle_scripts_1.s`, and `src/option_menu.c`. Tunables: `include/quiz/quiz_timer.h`.
+
+## Hit strength and the GRADES screen (Step 3c)
+
+Phil's ask (playtest round 4): a quick answer is a critical hit, a mastered topic is super effective, a weak topic is not very effective, and the start menu shows how he is doing.
+
+**How hard a right answer hits (trainer battles only).**
+
+| Answer | Message | Worth |
+|---|---|---|
+| Normal | none | 1 question off the foe's bar |
+| Fast: locked in within the first quarter of that question's normal clock (about 30 seconds on the median question; the gym stretch does not count, EMU SPEED does) | "A critical hit!" | x2 |
+| On a topic you have **mastered** | "It's super effective!" | x2 |
+| On a topic you are **weak** on | "It's not very effective…" | x1/2 |
+
+- They stack: fast and mastered is x4, fast and weak is x1.
+- **Mastered** = at least 80% right over at least 5 answers on file for the topic. **Weak** = under 50% over at least 3. Anything else, and a topic with fewer than 3 answers, hits normally. The rating is taken before the current answer is added.
+- The foe's bar moves in half questions. A not-very-effective answer on a one-question route trainer leaves that Pokémon at half and it asks another question. In a gym a weak topic simply takes more right answers. Extra damage past the knockout is not carried over to the next Pokémon.
+- A Full Restore still wipes the progress on the current Pokémon.
+- Wild battles and capture quizzes are unchanged (one right answer wins, no messages), but their answers still go on file.
+
+**The record.** Every answer in every battle (wild, capture, trainer, time-outs as misses) is counted against the question's topic, the bank's `Broad_Category` + `Sub_Topic` pair: 37 topics in 5 categories today. Each topic stores right and total as a rolling record: once 20 answers are on file a quarter of the old record is dropped before the next one goes in, so the percentage follows roughly the last 20 answers and old mistakes fade. It is saved with the game (132 bytes at the end of SaveBlock1; older saves load fine and start empty). The record is keyed by topic id, so it is cleared when the bank's topic list changes (`QUIZ_TOPICS_VERSION`), which Step 4 will do once when the 201-U bank goes in.
+
+**GRADES (START menu, between the trainer card and SAVE).**
+
+- First page: percent right for all topics and for each category. The bottom lines show right-out-of-total and how many of the category's topics are mastered or weak.
+- A opens a category: one row per topic with its percent, green when mastered and red when weak. The bottom lines spell the highlighted topic out: "18 right out of the last 20." and MASTERED, STEADY, WEAK or NEW with what it does in battle.
+- Up/Down move and scroll, Left/Right flip between categories, B goes back, B or START leaves.
+- The start menu now has eight rows, set 13 pixels apart instead of 15 so it keeps its old size and stays clear of the help bar.
+
+Not built yet: the town-map view with a percent per section or route. It waits for Step 4, when topics line up with sections and routes.
+
+Code: `src/quiz/quiz_stats.c` (record and ratings), `Quiz_RateHit` in `src/quiz/quiz.c`, `QuizTimer_WasAnswerFast` in `src/quiz/quiz_timer.c`, `src/quiz/grades_screen.c`, `src/start_menu.c`. Tunables: `include/quiz/quiz_stats.h` (80%, 5 answers, 50%, 3 answers, window of 20) and `QUIZ_CRIT_TIME_DIVISOR` in `include/quiz/quiz_timer.h`. Topic ids come from `tools/quiz/build_questions.py`.
 
 ## Gym challenge rules
 
@@ -99,6 +131,8 @@ Per the curriculum map (`16-CURRICULUM-MAP.md`):
 - Field moves that heal (Softboiled, Milk Drink) are not blocked. Since Step 3b Pokémon keep their real moves, so this now matters for Chansey and Miltank.
 - The very first rival battle and double battles use the same turn rules but were not retested in Step 3b. The first rival battle runs on the tutorial controller, which never shows the question at the command menu (it was already like that), so its clock never starts.
 - The remaining time is only visible as the HP bar. Idea: show the seconds left.
+- Idea (Phil): a town map that shows the percent right and the category for each section or route. Planned with Step 4.
+- Idea: sort the GRADES topic list weakest first.
 - Idea: adjust jingles and sound effects for fast-forward too.
 - Idea: reset a gym's trainers after a blackout so every attempt is a full run.
 - Idea: have the gym guide explain the rules in his own dialogue.
