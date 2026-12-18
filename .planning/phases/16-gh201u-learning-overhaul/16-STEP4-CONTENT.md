@@ -10,7 +10,8 @@ Step 4 fills the eight sections with GH 201-U questions and lessons, one playabl
 | 4a+ | Section 1 lessons on NPCs (Viridian, Pewter) | Built, in review |
 | 4b | Section 1 Flow of Funds (Pewter Museum lessons, Route 3 questions; GH201-102, Getzen, SOA/CIA Canada report) | Built, in review |
 | 4c | Section 2 Reserving calc (Misty; GH201-100 Health Reserves): questions, Misty scenarios, eight lessons Route 4 to Cerulean | Built, in review |
-| 4d-4i | Sections 3 to 8 in curriculum order (see 16-CURRICULUM-MAP.md) | Planned |
+| 4d | Section 3 Beyond IBNR (Lt. Surge; non-IBNR reserves, PDR paper 2007, ASOPs 5, 42, 7, 23, 41): questions, Surge scenarios, ten lessons Route 5 to Vermilion | Built, in review |
+| 4e-4i | Sections 4 to 8 in curriculum order (see 16-CURRICULUM-MAP.md) | Planned |
 | 4j | Town-map progress view, Elite Four mock exam, full playtest | Planned |
 
 ## Slice 4a: what a player meets from Pallet Town to Brock
@@ -116,13 +117,42 @@ Source: the GH201-100 Health Reserves study note (development method, Exhibits 1
 
 **Tested:** all eight lessons (wrong answer gives nothing, right gives the prize once); a Mt. Moon trainer draws from the Section 2 pool; Mt. Moon wild Zubat, Geodude and Paras ask their three questions and the capture quiz works; a Cerulean Gym trainer draws gym-tier questions; Misty runs both scenarios (two misses in a row trigger the Full Restore), the battle ends and the badge is set; GRADES shows the new block. ROM: 17.6 MB of 32 MB.
 
+## Slice 4d: Section 3, Beyond IBNR (Lt. Surge)
+
+Sources: the non-IBNR chapters of GH201-100 Health Reserves (active life reserves, provider liabilities, stabilization reserves, rebates, ACA and Part D accruals), the AAA Premium Deficiency Reserves paper (March 2007) with the stand-in GH201-407 supplement notes (SSAP 54R, ASC 944-60, ASOP 42 2018 PDR considerations, risk-sharing collectability), and ASOPs 5, 7, 23, 41 and 42, all via Phil's Study Map notes. Phil chose not to buy GH201-407; the supplement content is limited to what those public sources say.
+
+| Lesson | Spot | Prize |
+|---|---|---|
+| S3.L01 Non-IBNR Reserves Map | Route 5 Underground Path sign | Potion |
+| S3.L02 UPR and Contract Reserves | Route 6 Underground Path sign | Poke Ball |
+| S3.L03 Provider Liabilities | Vermilion Pokemon Center, hiker | Super Potion |
+| S3.L04 PDR: What and When | Vermilion Harbor sign | Repel |
+| S3.L05 PDR: Calculating | Vermilion house 3, letter | Great Ball |
+| S3.L06 PDR: Assumptions | Vermilion Gym sign | Paralyze Heal |
+| S3.L07 ASOP 5 Incurred Claims | Vermilion Mart, balding man | Antidote |
+| S3.L08 ASOP 42 Other Liabilities | Pokemon Fan Club, left rules sign | Awakening |
+| S3.L09 ASOP 7 Cash Flow Analysis | Pokemon Fan Club, right rules sign | Burn Heal |
+| S3.L10 ASOP 23 and 41 | Vermilion City sign | Escape Rope |
+
+No lesson sits on the S.S. Anne: the ship leaves for good after the captain scene, so anything there would be missable.
+
+| Tier | Count | Levels |
+|---|---|---|
+| Wild | 24 (3 each: Meowth, Pidgeotto, Butterfree, Beedrill, Diglett, Dugtrio, Drowzee, Raticate) | L1 |
+| Trainer | 35 | L2-L4 |
+| Gym, loose | 10 | L4-L6 |
+| Surge scenarios | 11 parts: Vermilion Health (3, Voltorb), S.S. Anne Mutual (3, Pikachu), Surge Health (5, Raichu) | L4-L6 |
+
+**Tested:** all ten lessons (wrong answer gives nothing, right gives the prize once, repeat gives nothing); a Route 6 trainer draws from the Section 3 pool; Diglett's Cave Diglett and Dugtrio ask their three questions each and the capture quiz works; a Vermilion Gym trainer draws gym-tier questions; Lt. Surge runs all three scenarios (two misses in a row trigger the Full Restore), the battle ends and the badge is set; GRADES shows the "3 Beyond IBNR" block. ROM: 18.2 MB of 32 MB.
+
 ## Decisions made while building (Claude's calls, open to change)
 
 - A missed scenario part is asked again instead of being swapped for another question.
 - The model "Exam answer" line is shown after the explanation only on trainer and gym questions that are not calculations (on wild questions and calculations it repeated the explanation).
 - Wild questions count toward a lesson's grade the same as harder ones, so a lesson can reach "mastered" on Route 1 questions alone. Weighting by tier is a backlog idea.
 - Flow of Funds gym-tier questions are asked in the Pewter Gym, before the player has practiced the block on Route 3. The museum lessons come first, but a player who skips the museum meets them cold.
-- Placement and prizes of all Section 1 and Section 2 lessons.
+- Placement and prizes of all Section 1, 2 and 3 lessons, including keeping Section 3 off the S.S. Anne.
+- A fast (critical) answer can finish a leader's Pokemon early, so the last part of a scenario is sometimes never asked (seen with Surge Health part e).
 - Section 2 keeps Spearow on its GH 101 bank, since it also lives on Routes 3 and 22.
 - Questions are kept to three lines on screen where possible, so R is not needed to read the ask. Dollar signs are written as K and M because the game font has no dollar sign.
 
