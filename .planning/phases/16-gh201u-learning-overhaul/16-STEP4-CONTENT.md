@@ -354,7 +354,7 @@ A scripted audit of the whole game against the content (full list: project files
 
 - **Leaders:** every gym leader has one scenario per Pokemon, the last one five parts (Brock 2, Misty 2, Surge 3, Erika 3, Koga 4, Sabrina 4, Blaine 4, Giovanni 5).
 - **Trainer maps:** 16 maps with trainers were in no section and fell back to Section 1: all on Sevii Islands 4 to 7 (post-game). Fixed: their trainers now ask a mixed review sample of every section's trainer and gym tiers. Tested on Five Island Resort Gorgeous (Swimmer Rayna: review pool of 100, a Medicaid question, a miss re-asked).
-- **Wild species:** 107 species have no 201-U bank and still ask GH 101 questions, which are not graded. Most are water and fishing encounters (Psyduck, Magikarp, Gyarados, Tentacool, Horsea, Krabby, Goldeen, Poliwag) plus Golbat and Spearow on land. Left open: see backlog.
+- **Wild species:** 107 species have no 201-U bank and still ask GH 101 questions, which are not graded. Most are water and fishing encounters (Psyduck, Magikarp, Gyarados, Tentacool, Horsea, Krabby, Goldeen, Poliwag) plus Golbat and Spearow on land. Closed on 2026-12-21, see "Wild species switch" below.
 - **Bug fixed:** two same-species foes in a row counted as one (slice 4k).
 
 What a headless run cannot judge, and only a real playthrough can: pacing between lessons and gyms, whether gym clocks feel fair, and question difficulty.
@@ -387,7 +387,6 @@ What a headless run cannot judge, and only a real playthrough can: pacing betwee
 - GRADES holds at most 96 topics (95 used). Any new topic needs the limit raised (it is part of the save layout).
 - Town map: per-route percent (needs results saved per map, a new save field); green and red percent colors like GRADES; open a place's weakest lesson from the map.
 - Mock exam: a score screen after the Champion (percent per section for the run); a timed mode closer to the real sitting; let the player pick the Elite Four order of sections.
-- Wild species with no 201-U bank (107, mostly water and fishing, plus Golbat and Spearow) ask ungraded GH 101 questions. Option: give them the wild tier of the section they are met in.
 - Numeric options are sorted, so the right answer sits in B or C more often (Section 4b: B 36, C 22, A 16, D 16; Section 5: B 21, C 16, D 13, A 9). Balance by picking distractors on both sides.
 - Keep the midterm overflow to 4a gym rows only.
 
@@ -396,6 +395,17 @@ What a headless run cannot judge, and only a real playthrough can: pacing betwee
 - Drop the unused GH 101 questions from the ROM once every section is filled.
 - Sort GRADES lessons weakest first.
 - A harder last question for each Route 3 trainer, drawn from the gym tier, so the block has a capstone after practice.
-- Give Spearow a bank of its own once a later block needs a Route 4 or Route 22 species.
 - Link a lesson to its GRADES row (open the lesson for a weak topic from the GRADES screen).
 - Shrink lesson images (shared tiles across cards) if ROM size ever matters.
+
+## Wild species switch (2026-12-21)
+
+Phil's call: the 107 wild species still on GH 101 questions switch to the section of the place where the player meets them, so their answers count toward GRADES.
+
+- `tools/quiz/assign_wild_sections.py` (game repo) reads the FireRed wild tables, `section_config.c` and the areas, and writes `data/questions/wild_extra_201u.json`. `build_201u.py` reads that file and gives each species three wild-tier questions of its pool. Hand-picked banks did not move.
+- A species goes to the earliest place the player can meet it. Fishing and water count from the point the method opens up: Old Rod is Section 3, Good Rod and Super Rod Section 5, Surf Section 7 (after Koga's badge, and Section 6 has no wild tier), Rock Smash Section 8. The Power Plant counts as Section 7 because it needs Surf.
+- Result: Section 1 gets 1 species (Spearow), Section 2 gets 4, Section 3 gets 3 (Magikarp, Shellder, Tentacool), RBC area 1 (Gengar), Section 5 gets 26, Section 7 gets 23, Section 8 gets 21.
+- The 28 Johto species (nearly all post-game) ask random questions from any section, three then the catch quiz. Phil's call: keep the post-game cheap. Before this the save did not track them, so they would have repeated one question and never been catchable. Their progress is 50 new bytes at the end of the save (`quizJohto`); older saves read them as zeros.
+- Checked: 131 wild species have a 201-U bank and the other 28 are the Johto ones. In headless runs Magikarp asked a Section 3 question that landed on its GRADES topic, and on a save from the previous build Sentret went through its random questions, was caught, and stopped appearing.
+- Not covered: scripted Articuno, Moltres and Mewtwo.
+- Left as is: the GH 101 questions are still in the ROM (trainer fallbacks use them); dropping them stays on the backlog.
