@@ -404,7 +404,8 @@ Phil's call: the 107 wild species still on GH 101 questions switch to the sectio
 
 - `tools/quiz/assign_wild_sections.py` (game repo) reads the FireRed wild tables, `section_config.c` and the areas, and writes `data/questions/wild_extra_201u.json`. `build_201u.py` reads that file and gives each species three wild-tier questions of its pool. Hand-picked banks did not move.
 - A species goes to the earliest place the player can meet it. Fishing and water count from the point the method opens up: Old Rod is Section 3, Good Rod and Super Rod Section 5, Surf Section 7 (after Koga's badge, and Section 6 has no wild tier), Rock Smash Section 8. The Power Plant counts as Section 7 because it needs Surf.
-- Result: Section 1 gets 1 species (Spearow), Section 2 gets 4, Section 3 gets 3 (Magikarp, Shellder, Tentacool), RBC area 1 (Gengar), Section 5 gets 26, Section 7 gets 23, Section 8 gets 25.
-- 24 species live only on Sevii Islands 4 to 7. They get a four-question mix of sections, like the trainers there.
-- Checked: all 159 FireRed wild species now have a 201-U bank. In a headless run a wild Magikarp asked a Section 3 question and a wild Unown a mixed one, and each answer landed on its GRADES topic.
+- Result: Section 1 gets 1 species (Spearow), Section 2 gets 4, Section 3 gets 3 (Magikarp, Shellder, Tentacool), RBC area 1 (Gengar), Section 5 gets 26, Section 7 gets 23, Section 8 gets 21.
+- The 28 Johto species (nearly all post-game) ask random questions from any section, three then the catch quiz. Phil's call: keep the post-game cheap. Before this the save did not track them, so they would have repeated one question and never been catchable. Their progress is 50 new bytes at the end of the save (`quizJohto`); older saves read them as zeros.
+- Checked: 131 wild species have a 201-U bank and the other 28 are the Johto ones. In headless runs Magikarp asked a Section 3 question that landed on its GRADES topic, and on a save from the previous build Sentret went through its random questions, was caught, and stopped appearing.
+- Not covered: scripted Articuno, Moltres and Mewtwo.
 - Left as is: the GH 101 questions are still in the ROM (trainer fallbacks use them); dropping them stays on the backlog.
