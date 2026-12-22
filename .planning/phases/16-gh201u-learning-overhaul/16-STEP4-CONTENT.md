@@ -409,3 +409,14 @@ Phil's call: the 107 wild species still on GH 101 questions switch to the sectio
 - Checked: 131 wild species have a 201-U bank and the other 28 are the Johto ones. In headless runs Magikarp asked a Section 3 question that landed on its GRADES topic, and on a save from the previous build Sentret went through its random questions, was caught, and stopped appearing.
 - Not covered: scripted Articuno, Moltres and Mewtwo.
 - Left as is: the GH 101 questions are still in the ROM (trainer fallbacks use them); dropping them stays on the backlog.
+
+## Lesson / Talk menu (2026-12-21)
+
+Phil's ask: every NPC or sign that has a lesson offers a quick choice between its original content and the learning content, so town hints and sign text are never lost.
+
+- All 95 lesson spots had replaced a vanilla script. Each now opens with a two-line menu: LESSON / TALK for people, LESSON / READ for signs and objects. The cursor starts on LESSON and B closes the menu.
+- TALK or READ runs the untouched vanilla script, side effects included: Fame Checker entries (Brock, Misty, Lt. Surge, Mr. Fuji), the museum fossil pictures, the Game Corner man turning back to his machine, and the Trainer School blackboard topics and notebook pages, whose scripts and text were restored.
+- The lesson branch no longer sets Fame Checker entries, and the Pewter Gym sign text is vanilla again.
+- Pattern for new lessons: `lessonmenu <label>_Talk, MULTICHOICE_LESSON_READ` after `lock`/`lockall` (macro in `asm/macros/event.inc`, notes in `tools/quiz/lessons/README.md`).
+- Checked in headless runs: the school blackboard (READ, LESSON, B), the school notebook (READ) and the Viridian Pokemon Center gentleman (TALK, LESSON). The other spots use the same generated pattern and were checked by the build only.
+
