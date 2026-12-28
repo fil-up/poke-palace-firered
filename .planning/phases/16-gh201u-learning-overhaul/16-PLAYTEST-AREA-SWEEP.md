@@ -3,7 +3,7 @@
 Asked by Phil before starting the real playthrough on a phone (RetroArch).
 An agent played the built ROM headless (mGBA core), in the order the player
 reaches things. Tools: `pokefirered/tools/quiz/playtest/` (README there).
-Game commit tested: `01eedf47abc6fa22241c6e23b5c05374300b8e13` (main with save protection + the two fixes below).
+Game commit tested: `f705f77aafe883531295f09bece24de7cf2653e2` (main with save protection + the two fixes below).
 
 ## Result by area
 
@@ -32,12 +32,13 @@ Abigail (Kindle Road, open water) and Biker William (Cycling Road slope).
    questions available." and ran as a plain battle. They now ask questions in
    a row (10 for legendaries and Snorlax, 5 for the others), then the catch.
    A wrong answer makes them flee, as legendaries already did.
+3. Gym leaders ask every part of their scenario (Phil's call, same day). Double
+   damage could faint a leader's Pokémon before the later parts were asked
+   (Brock's 5-part set often ended at part c). While parts are left, a hit
+   stops one half question short and the last part lands the knockout.
 
 ## Seen, not changed (Phil's call)
 
-- A fast right answer (double damage) or a mastered topic (double damage)
-  can knock out a gym leader's Pokémon before the later scenario parts are
-  asked. Brock's 5-part set often ends after part c.
 - Double battles: both Pokémon get the same question and the second answer
   decides the turn.
 - After a miss a regular trainer asks the same question again.
