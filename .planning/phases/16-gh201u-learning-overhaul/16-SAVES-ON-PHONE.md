@@ -19,9 +19,12 @@ The game side of this (what is protected and how it is tested) is in
 ## One-time setup in RetroArch
 
 1. **Use the mGBA core.** It is the one the saves are tested on.
-2. **Keep one file name for the ROM**, for example `pokefirered.gba`, forever.
-   RetroArch names the save after the ROM: `pokefirered.gba` uses
-   `pokefirered.srm`. A new build with a different file name starts with no save.
+2. **Keep one file name for the ROM**, for example `PokePalaceRed.gba`, forever.
+   RetroArch names the save after the ROM: `PokePalaceRed.gba` uses
+   `PokePalaceRed.srm`. A new build with a different file name starts with no save.
+   If you already saved under an older file name (the first build was called
+   `pokefirered.gba`), rename that save to match: `pokefirered.srm` becomes
+   `PokePalaceRed.srm`, in the same save folder. Then delete the old ROM.
 3. **Settings > Saving > SaveRAM Autosave Interval: 10 seconds.** By default
    RetroArch only writes the save file when you close the game, and phones
    kill apps in the background. With this on, an in-game save reaches the file
@@ -40,7 +43,7 @@ The game side of this (what is protected and how it is tested) is in
 1. In the game you have now: **START > SAVE**. If you were living on a save
    state, load it first, then do the in-game save.
 2. **Quick Menu > Close Content**, so the save file is fully written.
-3. **Back up the save:** copy `pokefirered.srm` somewhere safe (Files, iCloud,
+3. **Back up the save:** copy `PokePalaceRed.srm` somewhere safe (Files, iCloud,
    Drive) with the date in the name. Ten seconds, and it makes every update
    undoable.
 4. **Replace the ROM** with the new one, same file name, same folder.
@@ -58,7 +61,7 @@ What you may notice after an update:
 ## Putting a save file in by hand
 
 Close the game, copy the file into the save folder, and give it the ROM's
-name with `.srm` on the end (`pokefirered.srm`). A `.sav` from another GBA
+name with `.srm` on the end (`PokePalaceRed.srm`). A `.sav` from another GBA
 emulator is the same format: rename it to `.srm`.
 
 ## If something looks wrong
